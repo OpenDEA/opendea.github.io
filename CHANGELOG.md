@@ -4,6 +4,39 @@ Versions follow [SemVer](https://semver.org/) for the package as a whole:
 major = a new deliverable or a change of direction, minor = more coverage,
 patch = corrections.
 
+## [2.1.0] - 2026-11-30
+
+The plan document rebuilt on the token system, with the same light
+professional language as the prototype.
+
+### Added
+
+- `plan.css` + `js/plan.js` — page layout and interactions on tokens.css/ui.css:
+  - Sticky header with scroll-spy navigation and a reading-progress bar.
+  - **Interactive finding cards** — severity filter chips, hover lift, per-card
+    evidence lightbox.
+  - **Tabbed strategy cards** (Overview / Mockup / Walkthrough) with schematic
+    light-theme mockups: three-shell responsive set, semantic-zoom ladder,
+    fit before/after, guided starts, real path chips, inspector drawer +
+    mobile sheet, viewpoint cards and share URL.
+  - **Breakpoint explorer** — device switcher driving schematic shells and a
+    per-breakpoint spec, above the full responsive contract table.
+  - **Design-system showcase** — semantic colour swatches, Geist type
+    specimens, live UI-kit components, and the token guarantees table.
+  - **Live prototype embed** — the real prototype in a device frame
+    (desktop / tablet / mobile), lazy-loaded, with animated frame resizing.
+  - Animated counters, reveal-on-scroll; everything honours
+    `prefers-reduced-motion`.
+
+### Changed
+
+- Narrative reordered for flow: problem → strategy → contract → system →
+  live demo → roadmap → metrics, with a linked flow strip under the hero.
+- Roadmap items now carry "in prototype" badges where the prototype already
+  demonstrates the work.
+- README updated to describe the new plan page; "next step" is now
+  implementation PRs against `dea-web-viewer`.
+
 ## [2.0.0] - 2026-11-24
 
 Direction set for this version: white background, one consistent palette, a
