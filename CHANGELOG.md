@@ -4,6 +4,22 @@ Versions follow [SemVer](https://semver.org/) for the package as a whole:
 major = a new deliverable or a change of direction, minor = more coverage,
 patch = corrections.
 
+## [2.1.1] - 2026-11-30
+
+The site relocates to the OpenDEA org and becomes its root pages site.
+
+### Changed
+
+- Published from the `OpenDEA/opendea.github.io` repository, so the plan now
+  serves at <https://opendea.github.io/> and the prototype at
+  <https://opendea.github.io/prototype.html> (previously
+  `technehub-labs.github.io/dea-web-viewer-ux-plan/`).
+- README, page footer link and the hero eyebrow updated to the new home;
+  the page header brand now leads with OpenDEA.
+- Local folder (`dea-web-viewer-ux-plan`) and the NAS mirror bare repo keep
+  their names — only the origin remote and Pages location moved.
+- The former `technehub-labs/dea-web-viewer-ux-plan` repository is retired.
+
 ## [2.1.0] - 2026-11-30
 
 The plan document rebuilt on the token system, with the same light

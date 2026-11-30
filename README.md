@@ -1,21 +1,22 @@
 # DEA Web Viewer — UX Plan & Design Prototype
 
-Design work for the [DEA Web Viewer](https://technehub-labs.github.io/dea-web-viewer/):
-the audit and strategy plan, a token-driven design system, and a clickable
-prototype of the modernised viewer. Nothing here changes the viewer itself —
-it is the reference for implementing the plan in
+The root site of the **OpenDEA** org — <https://opendea.github.io/> — published
+from the [`OpenDEA/opendea.github.io`](https://github.com/OpenDEA/opendea.github.io)
+repository. Design work for the
+[DEA Web Viewer](https://technehub-labs.github.io/dea-web-viewer/): the audit
+and strategy plan, a token-driven design system, and a clickable prototype of
+the modernised viewer. Nothing here changes the viewer itself — it is the
+reference for implementing the plan in
 [`technehub-labs/dea-web-viewer`](https://github.com/technehub-labs/dea-web-viewer).
 
-**Current version: 2.1.0** — see [CHANGELOG.md](CHANGELOG.md).
+**Current version: 2.1.1** — see [CHANGELOG.md](CHANGELOG.md).
 
 ## View it
 
-Published on GitHub Pages:
-
 | URL | What it is |
 |---|---|
-| <https://technehub-labs.github.io/dea-web-viewer-ux-plan/> | The plan — audit, strategies, responsive blueprint, roadmap, metrics |
-| <https://technehub-labs.github.io/dea-web-viewer-ux-plan/prototype.html> | The interactive prototype — start here for the design |
+| <https://opendea.github.io/> | The plan — audit, strategies, responsive blueprint, roadmap, metrics |
+| <https://opendea.github.io/prototype.html> | The interactive prototype — start here for the design |
 
 Or run the same static files locally. Serve the folder over HTTP (fonts and
 embeds need it; opening from `file://` falls back to system fonts):
