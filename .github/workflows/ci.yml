@@ -1,3 +1,4 @@
+pyenv: cannot rehash: /Users/eaojnr/.pyenv/shims isn't writable
 name: OpenDEA portal validation
 
 on:
@@ -23,3 +24,18 @@ jobs:
         run: python -m compileall -q tools tests
       - name: Run reconciliation unit tests
         run: python -m unittest discover -s tests -v
+      - name: Generate inventory from authoritative sources
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python tools/reconcile_repositories.py --output-dir "$RUNNER_TEMP/reconciliation"
+          python -m json.tool "$RUNNER_TEMP/reconciliation/repository-inventory.json" > /dev/null
+      - name: Upload generated inventory evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: repository-reconciliation
+          path: |
+            ${{ runner.temp }}/reconciliation/repository-inventory.json
+            ${{ runner.temp }}/reconciliation/repository-reconciliation.md
+          if-no-files-found: error
+          retention-days: 7

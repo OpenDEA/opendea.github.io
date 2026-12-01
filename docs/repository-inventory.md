@@ -1,3 +1,4 @@
+pyenv: cannot rehash: /Users/eaojnr/.pyenv/shims isn't writable
 # Repository inventory and reconciliation
 
 The inventory is a generated projection for the OpenDEA portal. It is not an
@@ -22,15 +23,24 @@ are used to resolve repository aliases, including pending transfers.
 
 Each catalog record preserves graph entity identity, catalog-owned lifecycle
 fields, root-model allocation version, metamodel version, pointer source SHA,
-repository metadata and discrepancy classification.
+repository metadata and discrepancy classification. Source records identify
+the repository, path, ref, blob SHA, URL and read/parse status. Missing pointer
+files and invalid YAML are retained as explicit source records instead of being
+dropped from the scan. A failed request other than a not-found response aborts
+generation; it is never converted into an empty or successful inventory.
 
 ## Status semantics
 
 - unknown: no identity discrepancy was observed, but semantic conformance has not been run.
 - warning: a known discrepancy exists and must be displayed with qualification.
-- blocked: the canonical repository, pointer or entity allocation could not be established.
+- blocked: the canonical repository, pointer or entity allocation could not be established. Missing pointer files and malformed pointers have distinct issue codes.
 
-The generator deliberately does not emit verified or claim semantic conformance.
+The summary exposes `allocation_pin_matches_viewer`,
+`allocation_pin_differs_from_viewer` and
+`allocation_pin_comparisons_unavailable`; unavailable comparisons are not
+counted as matches or mismatches. Pin comparisons strip only an optional
+leading `v`; missing pins remain unavailable. The generator deliberately does not emit
+verified or claim semantic conformance.
 That requires the owning repository's validator and evidence for the exact refs
 being consumed.
 
