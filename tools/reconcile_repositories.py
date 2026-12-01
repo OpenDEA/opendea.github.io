@@ -155,6 +155,7 @@ def build_inventory(client):
     graph = json.loads(graph_file["content"])
     root_version_file = client.get_file(ORG, "dea-architecture-framework", "VERSION")
     root_model_file = client.get_file(ORG, "dea-architecture-framework", "model/opendeam-model.yaml")
+    portal_readme_file = client.get_file("OpenDEA", "opendea.github.io", "README.md")
     entities = graph.get("entities")
     if not isinstance(entities, list):
         raise RuntimeError("Viewer graph has no entities array")
@@ -203,6 +204,11 @@ def build_inventory(client):
             grouped.setdefault(name, []).append(entity)
 
     viewer_pin = graph.get("opendeam_model_pin")
+    readme_text = portal_readme_file.get("content", "") if portal_readme_file else ""
+    readme_counts = re.search(r"(\d+)\s+entities,\s*(\d+)\s+relationships", readme_text, re.IGNORECASE)
+    readme_claim = ({"entity_count": int(readme_counts.group(1)), "relationship_count": int(readme_counts.group(2)),
+                    "repository": "OpenDEA/opendea.github.io", "path": "README.md", "ref": "main",
+                    "blob_sha": portal_readme_file.get("sha")} if readme_counts and portal_readme_file else None)
     catalogs = []
     for short_name, graph_items in sorted(grouped.items()):
         declared = f"{ORG}/{short_name}"
@@ -294,6 +300,11 @@ def build_inventory(client):
             "root_model_repository": graph.get("opendeam_model_repo"),
             "root_model_version_file": ({ "path": "VERSION", "blob_sha": root_version_file.get("sha"), "declared_version": root_version_file.get("content", "").strip() } if root_version_file else None),
             "root_model_definition": ({ "path": "model/opendeam-model.yaml", "blob_sha": root_model_file.get("sha") } if root_model_file else None),
+            "portal_readme_claim": readme_claim,
+            "relationship_count_discrepancy": ({"viewer_graph": len(graph.get("relationships", [])),
+                "portal_readme": readme_claim["relationship_count"],
+                "difference": readme_claim["relationship_count"] - len(graph.get("relationships", []))}
+                if readme_claim else None),
             "metamodel_version": graph.get("metamodel_version"),
             "entity_count": len(entities),
             "relationship_count": len(graph.get("relationships", [])),
@@ -310,6 +321,9 @@ def build_inventory(client):
 
 
 def markdown_report(data):
+    root_version = (data.get("source", {}).get("root_model_version_file") or {}).get("declared_version", "unavailable")
+    readme_claim = data.get("source", {}).get("portal_readme_claim") or {}
+    relationship_delta = (data.get("source", {}).get("relationship_count_discrepancy") or {}).get("difference", "unknown")
     s = data["summary"]
     lines = [
         "# OpenDEA Repository and Publication Reconciliation", "",
@@ -320,6 +334,9 @@ def markdown_report(data):
         f"- Root-model pin declared by graph: {data['source']['viewer_root_model_pin'] or 'not declared'}",
         f"- Metamodel version declared by graph: {data['source']['metamodel_version'] or 'not declared'}",
         f"- Entities / relationships: **{data['source']['entity_count']} / {data['source']['relationship_count']}**", "",
+        f"- Root VERSION file: **{root_version}**",
+        f"- Portal README claim: **{readme_claim.get('entity_count', 'unknown')} entities / {readme_claim.get('relationship_count', 'unknown')} relationships**",
+        f"- README vs viewer graph relationship difference: **{relationship_delta}**",
         "## Summary", "",
         f"- Catalog references: **{s['catalog_references']}**",
         f"- Canonical repositories present: **{s['canonical_repositories_present']}**",
