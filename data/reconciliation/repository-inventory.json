@@ -1,0 +1,3659 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-01T14:39:48Z",
+  "source": {
+    "viewer_graph": {
+      "repository": "technehub-labs/dea-web-viewer",
+      "path": "public/data/entity-graph.json",
+      "ref": "main",
+      "blob_sha": "1a6f0509396c7612d099a1513a613ce1ff9a86d0",
+      "url": "https://github.com/technehub-labs/dea-web-viewer/blob/main/public/data/entity-graph.json"
+    },
+    "viewer_root_model_pin": "v0.9.1",
+    "root_model_repository": "technehub-labs/dea-architecture-framework",
+    "root_model_version_file": {
+      "repository": "technehub-labs/dea-architecture-framework",
+      "path": "VERSION",
+      "ref": "main",
+      "blob_sha": "f374f6662e9a1983e9b8a534a3295df618772ffe",
+      "declared_version": "0.9.1",
+      "url": "https://github.com/technehub-labs/dea-architecture-framework/blob/main/VERSION"
+    },
+    "root_model_definition": {
+      "repository": "technehub-labs/dea-architecture-framework",
+      "path": "model/opendeam-model.yaml",
+      "ref": "main",
+      "blob_sha": "07dd30cfdb9a6e2199ec80a2e268aaa8585aec9c",
+      "url": "https://github.com/technehub-labs/dea-architecture-framework/blob/main/model/opendeam-model.yaml"
+    },
+    "portal_readme_claim": {
+      "entity_count": 81,
+      "relationship_count": 135,
+      "repository": "OpenDEA/opendea.github.io",
+      "path": "README.md",
+      "ref": "main",
+      "blob_sha": "1c24bf96c9e41363104e98c1393a41fd1460d0bd",
+      "url": "https://github.com/OpenDEA/opendea.github.io/blob/main/README.md"
+    },
+    "relationship_count_discrepancy": {
+      "viewer_graph": 118,
+      "portal_readme": 135,
+      "difference": 17
+    },
+    "metamodel_version": "1.0.0",
+    "entity_count": 81,
+    "relationship_count": 118,
+    "catalog_pointer_sources_scanned": 52,
+    "catalog_pointer_files_found": 47,
+    "catalog_pointer_files_parsed": 47,
+    "catalog_pointer_files_missing": 5,
+    "catalog_pointer_parse_failures": 0,
+    "catalog_repositories_discovered_in_org": 52
+  },
+  "summary": {
+    "catalog_references": 48,
+    "canonical_repositories_present": 43,
+    "canonical_repositories_missing": 5,
+    "legacy_candidates": 4,
+    "pointers_parsed": 47,
+    "allocation_pin_matches_viewer": 0,
+    "allocation_pin_differs_from_viewer": 45,
+    "allocation_pin_comparisons_unavailable": 3,
+    "portal_states": {
+      "blocked": 7,
+      "warning": 41
+    }
+  },
+  "catalogs": [
+    {
+      "declared_repository": "technehub-labs/dea-catalog-actors",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-actors",
+      "graph_entity_ids": [
+        "dea:entity-actor"
+      ],
+      "graph_entity_names": [
+        "Actor"
+      ],
+      "graph_layers": [
+        "L3"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "scaffold"
+      ],
+      "catalog_name": "Actor",
+      "catalog_status": "scaffold",
+      "catalog_version": null,
+      "metamodel_version": "^0.2.1",
+      "conformance_status": "draft",
+      "allocation_entity_ids": [
+        "dea:entity-actor"
+      ],
+      "allocation_root_model_version": "v0.2.1",
+      "allocation_class_aliases": [
+        "AC"
+      ],
+      "allocation_layers": [
+        "L3"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-actors",
+        "default_branch": "main",
+        "updated_at": "2026-11-28T02:08:53Z",
+        "pushed_at": "2026-10-28T11:26:03Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-actors"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-actors",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "400af31e2faef0f4cebeed92291289c722b3caba",
+        "url": "https://github.com/technehub-labs/dea-catalog-actors/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-ai-ml-models",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-ai-ml-models",
+      "graph_entity_ids": [
+        "dea:entity-ai-ml-model"
+      ],
+      "graph_entity_names": [
+        "AI/ML Model"
+      ],
+      "graph_layers": [
+        "L4"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "AI/ML Model",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-ai-ml-model"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "AIM"
+      ],
+      "allocation_layers": [
+        "L4"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-ai-ml-models",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T13:29:01Z",
+        "pushed_at": "2026-11-15T04:34:50Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-ai-ml-models"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-ai-ml-models",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "96cf77d11d4e5c04e301a68251439cad1be68526",
+        "url": "https://github.com/technehub-labs/dea-catalog-ai-ml-models/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 0,
+        "canonical": 0,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": null,
+        "metamodel_version": "1.0.0",
+        "abbreviation": "AIM",
+        "catalog_name": "AI/ML Model",
+        "generated_at": "2026-11-08T12:48:54Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-api-contracts",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-api-contracts",
+      "graph_entity_ids": [
+        "dea:entity-api"
+      ],
+      "graph_entity_names": [
+        "API"
+      ],
+      "graph_layers": [
+        "L5"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "API",
+      "catalog_status": "active",
+      "catalog_version": "0.2.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-api"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "API"
+      ],
+      "allocation_layers": [
+        "L5"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-api-contracts",
+        "default_branch": "main",
+        "updated_at": "2026-11-12T08:58:19Z",
+        "pushed_at": "2026-11-12T07:58:06Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-api-contracts"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-api-contracts",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "0e09732a9c1addb8395b3851bdb4fade7b321b5d",
+        "url": "https://github.com/technehub-labs/dea-catalog-api-contracts/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 0,
+        "canonical": 0,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": null,
+        "metamodel_version": "1.0.0",
+        "abbreviation": "API",
+        "catalog_name": "API",
+        "generated_at": "2026-11-08T12:48:53Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-application-components",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-application-components",
+      "graph_entity_ids": [
+        "dea:entity-application-component",
+        "dea:entity-infrastructure-component",
+        "dea:entity-integration-component"
+      ],
+      "graph_entity_names": [
+        "Application Component",
+        "Infrastructure Component",
+        "Integration Component"
+      ],
+      "graph_layers": [
+        "L5"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Information System Component",
+      "catalog_status": "planned",
+      "catalog_version": null,
+      "metamodel_version": null,
+      "conformance_status": null,
+      "allocation_entity_ids": [],
+      "allocation_root_model_version": null,
+      "allocation_class_aliases": [],
+      "allocation_layers": [],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-application-components",
+        "default_branch": "main",
+        "updated_at": "2026-11-12T07:20:36Z",
+        "pushed_at": "2026-11-12T06:20:22Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-application-components"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-application-components",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "d856b0ec7a7838e5aa389a9f19bc66afb7c047e3",
+        "url": "https://github.com/technehub-labs/dea-catalog-application-components/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "blocked",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "graph_entity_not_found_in_pointer"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-blueprints",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-blueprints",
+      "graph_entity_ids": [
+        "dea:entity-blueprint"
+      ],
+      "graph_entity_names": [
+        "Blueprint"
+      ],
+      "graph_layers": [
+        "L2"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Blueprint",
+      "catalog_status": "planned",
+      "catalog_version": null,
+      "metamodel_version": null,
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-blueprint"
+      ],
+      "allocation_root_model_version": "v0.4.0",
+      "allocation_class_aliases": [
+        "BLU"
+      ],
+      "allocation_layers": [
+        "L2"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-blueprints",
+        "default_branch": "main",
+        "updated_at": "2026-10-16T02:47:04Z",
+        "pushed_at": "2026-10-16T02:47:01Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-blueprints"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-blueprints",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "e55380333ae3bb31cb9ef7f6171702f5ec062a74",
+        "url": "https://github.com/technehub-labs/dea-catalog-blueprints/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-business-capabilities",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-business-capabilities",
+      "graph_entity_ids": [
+        "dea:entity-capability"
+      ],
+      "graph_entity_names": [
+        "Business Capability"
+      ],
+      "graph_layers": [
+        "L3"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Business Capability",
+      "catalog_status": "populated",
+      "catalog_version": "1.0.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-capability"
+      ],
+      "allocation_root_model_version": "v0.2.1",
+      "allocation_class_aliases": [
+        "CAP"
+      ],
+      "allocation_layers": [
+        "L3"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-business-capabilities",
+        "default_branch": "main",
+        "updated_at": "2026-11-02T21:32:27Z",
+        "pushed_at": "2026-11-30T15:40:41Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-business-capabilities"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-business-capabilities",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "4cdfd0e39c16f9285a16e6b6137562ccd64d6aaf",
+        "url": "https://github.com/technehub-labs/dea-catalog-business-capabilities/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 43,
+        "canonical": 40,
+        "candidates": 3,
+        "retired": 0,
+        "research_files": 2,
+        "latest_modified": "2026-11-02",
+        "metamodel_version": "1.0.0",
+        "abbreviation": "BC",
+        "catalog_name": "Business Capability",
+        "generated_at": "2026-11-08T12:48:50Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-business-objects",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-business-objects",
+      "graph_entity_ids": [
+        "dea:entity-business-object"
+      ],
+      "graph_entity_names": [
+        "Business Object"
+      ],
+      "graph_layers": [
+        "L3"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "scaffold"
+      ],
+      "catalog_name": "Business Object",
+      "catalog_status": "scaffold",
+      "catalog_version": null,
+      "metamodel_version": null,
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-business-object"
+      ],
+      "allocation_root_model_version": "v0.2.1",
+      "allocation_class_aliases": [
+        "BO"
+      ],
+      "allocation_layers": [
+        "L3"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-business-objects",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T01:00:01Z",
+        "pushed_at": "2026-11-30T03:58:02Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-business-objects"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-business-objects",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "83f45f7b3a08e5fb9126a9bb3570b5a42ec6c912",
+        "url": "https://github.com/technehub-labs/dea-catalog-business-objects/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-change-initiatives",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-change-initiatives",
+      "graph_entity_ids": [
+        "dea:entity-change-initiative"
+      ],
+      "graph_entity_names": [
+        "Change Initiative"
+      ],
+      "graph_layers": [
+        "L3"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Change Initiative",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-change-initiative"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "CHI"
+      ],
+      "allocation_layers": [
+        "L3"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-change-initiatives",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T12:55:43Z",
+        "pushed_at": "2026-11-15T07:57:12Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-change-initiatives"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-change-initiatives",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "5bdbf6d184f06044f6637eb6a9ffcf56081ac8d4",
+        "url": "https://github.com/technehub-labs/dea-catalog-change-initiatives/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 0,
+        "canonical": 0,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": null,
+        "metamodel_version": "1.0.0",
+        "abbreviation": "CHI",
+        "catalog_name": "Change Initiative",
+        "generated_at": "2026-11-08T12:48:52Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-concepts",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-concepts",
+      "graph_entity_ids": [
+        "dea:entity-concept"
+      ],
+      "graph_entity_names": [
+        "Concept"
+      ],
+      "graph_layers": [],
+      "graph_dimensions": [
+        "semantic-dimension"
+      ],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Concept",
+      "catalog_status": "proposed",
+      "catalog_version": null,
+      "metamodel_version": null,
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-concept"
+      ],
+      "allocation_root_model_version": "v0.4.0",
+      "allocation_class_aliases": [
+        "CON"
+      ],
+      "allocation_layers": [],
+      "allocation_dimensions": [
+        "semantic-dimension"
+      ],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-concepts",
+        "default_branch": "main",
+        "updated_at": "2026-11-30T08:32:18Z",
+        "pushed_at": "2026-10-28T11:09:12Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-concepts"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-concepts",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "bf78ba445312538ce17846732838df5a39b4c9e4",
+        "url": "https://github.com/technehub-labs/dea-catalog-concepts/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-controls",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-controls",
+      "graph_entity_ids": [
+        "dea:entity-control"
+      ],
+      "graph_entity_names": [
+        "Control"
+      ],
+      "graph_layers": [
+        "L2"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Control",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-control"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "CTL"
+      ],
+      "allocation_layers": [
+        "L2"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-controls",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T11:45:55Z",
+        "pushed_at": "2026-10-30T11:45:52Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-controls"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-controls",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "6aed1a57c58deb825409aea20c88fd35dc0c887b",
+        "url": "https://github.com/technehub-labs/dea-catalog-controls/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 20,
+        "canonical": 20,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": "2026-10-30",
+        "metamodel_version": "1.0.0",
+        "abbreviation": "CTL",
+        "catalog_name": "Control",
+        "generated_at": "2026-11-08T12:48:51Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-data-entities",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-data-entities",
+      "graph_entity_ids": [
+        "dea:entity-data-entity"
+      ],
+      "graph_entity_names": [
+        "Data Entity"
+      ],
+      "graph_layers": [
+        "L4"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Data Entity",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-data-entity"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "DE"
+      ],
+      "allocation_layers": [
+        "L4"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-data-entities",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T11:36:08Z",
+        "pushed_at": "2026-10-30T11:36:05Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-data-entities"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-data-entities",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "d52ee28533cfed9a3db60f556dbdf95d7134ff2a",
+        "url": "https://github.com/technehub-labs/dea-catalog-data-entities/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 9,
+        "canonical": 9,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": "2026-10-30",
+        "metamodel_version": "1.0.0",
+        "abbreviation": "DE",
+        "catalog_name": "Data Entity",
+        "generated_at": "2026-11-08T12:48:51Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-data-products",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-data-products",
+      "graph_entity_ids": [
+        "dea:entity-data-product"
+      ],
+      "graph_entity_names": [
+        "Data Product"
+      ],
+      "graph_layers": [
+        "L4"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Data Product",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-data-product"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "DP"
+      ],
+      "allocation_layers": [
+        "L4"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-data-products",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T13:29:40Z",
+        "pushed_at": "2026-11-15T05:01:23Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-data-products"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-data-products",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "6b936f192f11e1866bdf4f60b9981e1061db0073",
+        "url": "https://github.com/technehub-labs/dea-catalog-data-products/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 0,
+        "canonical": 0,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": null,
+        "metamodel_version": "1.0.0",
+        "abbreviation": "DP",
+        "catalog_name": "Data Product",
+        "generated_at": "2026-11-08T12:48:55Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-digital-business-service-factory",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-digital-business-service-factory",
+      "graph_entity_ids": [
+        "dea:entity-business-service",
+        "dea:entity-solution-component"
+      ],
+      "graph_entity_names": [
+        "Business Service",
+        "Solution Component"
+      ],
+      "graph_layers": [
+        "L3"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "existing"
+      ],
+      "catalog_name": "Business Service",
+      "catalog_status": "existing",
+      "catalog_version": null,
+      "metamodel_version": "^0.2.1",
+      "conformance_status": "draft",
+      "allocation_entity_ids": [
+        "dea:entity-business-service",
+        "dea:entity-solution-component"
+      ],
+      "allocation_root_model_version": "v0.2.1",
+      "allocation_class_aliases": [
+        "BS",
+        "SC"
+      ],
+      "allocation_layers": [
+        "L3"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": false,
+      "canonical_repository": null,
+      "identity_state": "legacy_repository_candidate",
+      "legacy_candidates": [
+        "technehub-labs/dea-catalog-business-services"
+      ],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-business-services",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "dcd50c36656c1467f5c743c210dec57bd48a71a7",
+        "url": "https://github.com/technehub-labs/dea-catalog-business-services/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "blocked",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "canonical_repository_not_found_in_public_inventory",
+        "legacy_repository_candidate_found",
+        "allocation_pin_differs_from_viewer_root_pin",
+        "pointer_source_is_legacy_repository"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-digital-identities",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-digital-identities",
+      "graph_entity_ids": [
+        "dea:entity-digital-identity"
+      ],
+      "graph_entity_names": [
+        "Digital Identity"
+      ],
+      "graph_layers": [
+        "L4"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Digital Identity",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-digital-identity"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "DI"
+      ],
+      "allocation_layers": [
+        "L4"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-digital-identities",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T13:29:33Z",
+        "pushed_at": "2026-10-30T13:29:29Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-digital-identities"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-digital-identities",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "855de729b453e593187eb727fd294a707c814f59",
+        "url": "https://github.com/technehub-labs/dea-catalog-digital-identities/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 0,
+        "canonical": 0,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": null,
+        "metamodel_version": "1.0.0",
+        "abbreviation": "DI",
+        "catalog_name": "Digital Identity",
+        "generated_at": "2026-11-08T12:48:55Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-ecosystem-platforms",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-ecosystem-platforms",
+      "graph_entity_ids": [
+        "dea:entity-ecosystem-platform"
+      ],
+      "graph_entity_names": [
+        "Ecosystem Platform"
+      ],
+      "graph_layers": [
+        "L1"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Ecosystem Platform",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-ecosystem-platform"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "EP"
+      ],
+      "allocation_layers": [
+        "L1"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-ecosystem-platforms",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T12:56:09Z",
+        "pushed_at": "2026-11-15T07:14:34Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-ecosystem-platforms"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-ecosystem-platforms",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "20b651981781bafec18b4958521e5206a5edadde",
+        "url": "https://github.com/technehub-labs/dea-catalog-ecosystem-platforms/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 0,
+        "canonical": 0,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": null,
+        "metamodel_version": "1.0.0",
+        "abbreviation": "EP",
+        "catalog_name": "Ecosystem Platform",
+        "generated_at": "2026-11-08T12:48:53Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-event-streams",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-event-streams",
+      "graph_entity_ids": [
+        "dea:entity-event"
+      ],
+      "graph_entity_names": [
+        "Event"
+      ],
+      "graph_layers": [
+        "L4"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Event",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-event"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "EVT"
+      ],
+      "allocation_layers": [
+        "L4"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-event-streams",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T12:55:35Z",
+        "pushed_at": "2026-11-15T04:44:21Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-event-streams"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-event-streams",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "25645eb04a7b5f474fe247e7475557dcee52c080",
+        "url": "https://github.com/technehub-labs/dea-catalog-event-streams/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 0,
+        "canonical": 0,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": null,
+        "metamodel_version": "1.0.0",
+        "abbreviation": "EVT",
+        "catalog_name": "Event",
+        "generated_at": "2026-11-08T12:48:52Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-experiments",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-experiments",
+      "graph_entity_ids": [
+        "dea:entity-experiment"
+      ],
+      "graph_entity_names": [
+        "Experiment"
+      ],
+      "graph_layers": [
+        "L2"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Experiment",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-experiment"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "EXP"
+      ],
+      "allocation_layers": [
+        "L2"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-experiments",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T13:29:09Z",
+        "pushed_at": "2026-11-15T07:58:11Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-experiments"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-experiments",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "f1ec985c0beb1bce966cab9076f1109f0f632106",
+        "url": "https://github.com/technehub-labs/dea-catalog-experiments/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 0,
+        "canonical": 0,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": null,
+        "metamodel_version": "1.0.0",
+        "abbreviation": "EXP",
+        "catalog_name": "Experiment",
+        "generated_at": "2026-11-08T12:48:54Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-financial-resources",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-financial-resources",
+      "graph_entity_ids": [
+        "dea:entity-financial-resource"
+      ],
+      "graph_entity_names": [
+        "Financial Resource"
+      ],
+      "graph_layers": [
+        "L3"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "proposed"
+      ],
+      "catalog_name": "Financial Resource",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-financial-resource"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "FR"
+      ],
+      "allocation_layers": [
+        "L3"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-financial-resources",
+        "default_branch": "main",
+        "updated_at": "2026-11-08T15:07:12Z",
+        "pushed_at": "2026-11-15T07:24:13Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-financial-resources"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-financial-resources",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "3a5284306df901bd641fbb06af601e00a79f9e40",
+        "url": "https://github.com/technehub-labs/dea-catalog-financial-resources/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-guardrails",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-guardrails",
+      "graph_entity_ids": [
+        "dea:entity-guardrail"
+      ],
+      "graph_entity_names": [
+        "Guardrail"
+      ],
+      "graph_layers": [
+        "L2"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Guardrail",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-guardrail"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "GRD"
+      ],
+      "allocation_layers": [
+        "L2"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-guardrails",
+        "default_branch": "main",
+        "updated_at": "2026-11-08T15:07:10Z",
+        "pushed_at": "2026-11-29T09:26:50Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-guardrails"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-guardrails",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "8a3288374058fdcde27b561e19ee06cef161e02e",
+        "url": "https://github.com/technehub-labs/dea-catalog-guardrails/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-information-assets",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-information-assets",
+      "graph_entity_ids": [
+        "dea:entity-information-asset"
+      ],
+      "graph_entity_names": [
+        "Information Asset"
+      ],
+      "graph_layers": [
+        "L4"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "proposed"
+      ],
+      "catalog_name": "Information Asset",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-information-asset"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "IA"
+      ],
+      "allocation_layers": [
+        "L4"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-information-assets",
+        "default_branch": "main",
+        "updated_at": "2026-11-02T21:11:08Z",
+        "pushed_at": "2026-12-01T08:08:27Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-information-assets"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-information-assets",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "5eae7d81c7ecf9d2c5eb73855ff9de0b079934a7",
+        "url": "https://github.com/technehub-labs/dea-catalog-information-assets/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 25,
+        "canonical": 25,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": "2026-11-02",
+        "metamodel_version": "1.0.0",
+        "abbreviation": "IA",
+        "catalog_name": "Information Asset",
+        "generated_at": "2026-11-08T12:48:51Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-information-classes",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-information-classes",
+      "graph_entity_ids": [
+        "dea:entity-information-class"
+      ],
+      "graph_entity_names": [
+        "Information Class"
+      ],
+      "graph_layers": [
+        "L4"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Information Class",
+      "catalog_status": "planned",
+      "catalog_version": null,
+      "metamodel_version": null,
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-information-class"
+      ],
+      "allocation_root_model_version": "v0.2.1",
+      "allocation_class_aliases": [
+        "IC"
+      ],
+      "allocation_layers": [
+        "L4"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-information-classes",
+        "default_branch": "main",
+        "updated_at": "2026-12-01T08:04:50Z",
+        "pushed_at": "2026-12-01T08:13:06Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-information-classes"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-information-classes",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "d99b0c92d148fffee785f84a5413064c4ce88bcd",
+        "url": "https://github.com/technehub-labs/dea-catalog-information-classes/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-information-models",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-information-models",
+      "graph_entity_ids": [
+        "dea:entity-information-model"
+      ],
+      "graph_entity_names": [
+        "Information Model"
+      ],
+      "graph_layers": [
+        "L4"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Information Model",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-information-model"
+      ],
+      "allocation_root_model_version": "v0.9.0",
+      "allocation_class_aliases": [
+        "IM"
+      ],
+      "allocation_layers": [
+        "L4"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-information-models",
+        "default_branch": "main",
+        "updated_at": "2026-11-24T02:07:58Z",
+        "pushed_at": "2026-12-01T08:09:53Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-information-models"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-information-models",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "fbea2ae6ef6ae5ce7abaef95fcd5ae0cb7fcff8e",
+        "url": "https://github.com/technehub-labs/dea-catalog-information-models/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-information-system-components",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-information-system-components",
+      "graph_entity_ids": [
+        "dea:entity-information-system-component"
+      ],
+      "graph_entity_names": [
+        "Information System Component"
+      ],
+      "graph_layers": [
+        "L5"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Information System Component",
+      "catalog_status": "planned",
+      "catalog_version": null,
+      "metamodel_version": null,
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-information-system-component"
+      ],
+      "allocation_root_model_version": "v0.7.0",
+      "allocation_class_aliases": [
+        "ISC"
+      ],
+      "allocation_layers": [
+        "L5"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": false,
+      "canonical_repository": null,
+      "identity_state": "legacy_repository_candidate",
+      "legacy_candidates": [
+        "technehub-labs/dea-catalog-application-components"
+      ],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-application-components",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "d856b0ec7a7838e5aa389a9f19bc66afb7c047e3",
+        "url": "https://github.com/technehub-labs/dea-catalog-application-components/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "blocked",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "canonical_repository_not_found_in_public_inventory",
+        "legacy_repository_candidate_found",
+        "allocation_pin_differs_from_viewer_root_pin",
+        "pointer_source_is_legacy_repository"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-information-system-functions",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-information-system-functions",
+      "graph_entity_ids": [
+        "dea:entity-information-system-function"
+      ],
+      "graph_entity_names": [
+        "Information System Function"
+      ],
+      "graph_layers": [
+        "L5"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Information System Function",
+      "catalog_status": "planned",
+      "catalog_version": null,
+      "metamodel_version": null,
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-information-system-function"
+      ],
+      "allocation_root_model_version": "v0.7.0",
+      "allocation_class_aliases": [
+        "ISF"
+      ],
+      "allocation_layers": [
+        "L5"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": false,
+      "canonical_repository": null,
+      "identity_state": "legacy_repository_candidate",
+      "legacy_candidates": [
+        "technehub-labs/dea-catalog-system-functions"
+      ],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-system-functions",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "e9258194d0474eca81939fae3c2e6fbe52f277dc",
+        "url": "https://github.com/technehub-labs/dea-catalog-system-functions/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "blocked",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "canonical_repository_not_found_in_public_inventory",
+        "legacy_repository_candidate_found",
+        "allocation_pin_differs_from_viewer_root_pin",
+        "pointer_source_is_legacy_repository"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-information-system-integration-interfaces",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-information-system-integration-interfaces",
+      "graph_entity_ids": [
+        "dea:entity-integration-interface"
+      ],
+      "graph_entity_names": [
+        "Integration Interface"
+      ],
+      "graph_layers": [
+        "L5"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": null,
+      "catalog_status": null,
+      "catalog_version": null,
+      "metamodel_version": null,
+      "conformance_status": null,
+      "allocation_entity_ids": [],
+      "allocation_root_model_version": null,
+      "allocation_class_aliases": [],
+      "allocation_layers": [],
+      "allocation_dimensions": [],
+      "canonical_repository_present": false,
+      "canonical_repository": null,
+      "identity_state": "canonical_repository_not_found",
+      "legacy_candidates": [],
+      "pointer_found": false,
+      "pointer_source": null,
+      "catalog_summary_projection": null,
+      "portal_state": "blocked",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "canonical_repository_not_found_in_public_inventory",
+        "pointer_not_available"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-information-system-services",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-information-system-services",
+      "graph_entity_ids": [
+        "dea:entity-information-system-service"
+      ],
+      "graph_entity_names": [
+        "Information System Service"
+      ],
+      "graph_layers": [
+        "L5"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Information System Service",
+      "catalog_status": "populated",
+      "catalog_version": null,
+      "metamodel_version": null,
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-information-system-service"
+      ],
+      "allocation_root_model_version": "v0.7.0",
+      "allocation_class_aliases": [
+        "ISS"
+      ],
+      "allocation_layers": [
+        "L5"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-information-system-services",
+        "default_branch": "main",
+        "updated_at": "2026-12-01T08:10:14Z",
+        "pushed_at": "2026-12-01T08:10:50Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-information-system-services"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-information-system-services",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "bb7bfc51224f7b862fc3fe11a26db8ee4d80657e",
+        "url": "https://github.com/technehub-labs/dea-catalog-information-system-services/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-intangible-resources",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-intangible-resources",
+      "graph_entity_ids": [
+        "dea:entity-intangible-resource"
+      ],
+      "graph_entity_names": [
+        "Intangible Resource"
+      ],
+      "graph_layers": [
+        "L3"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "proposed"
+      ],
+      "catalog_name": "Intangible Resource",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-intangible-resource"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "INR"
+      ],
+      "allocation_layers": [
+        "L3"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-intangible-resources",
+        "default_branch": "main",
+        "updated_at": "2026-11-08T15:07:16Z",
+        "pushed_at": "2026-11-15T17:52:12Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-intangible-resources"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-intangible-resources",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "885ca229b7b8de5cec97454bfa9566e5ed987605",
+        "url": "https://github.com/technehub-labs/dea-catalog-intangible-resources/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-investment-initiatives",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-investment-initiatives",
+      "graph_entity_ids": [
+        "dea:entity-investment-initiative"
+      ],
+      "graph_entity_names": [
+        "Investment Initiative"
+      ],
+      "graph_layers": [
+        "L2"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Investment Initiative",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-investment-initiative"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "II"
+      ],
+      "allocation_layers": [
+        "L2"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-investment-initiatives",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T12:55:52Z",
+        "pushed_at": "2026-11-15T07:59:09Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-investment-initiatives"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-investment-initiatives",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "8b22df08374ce69d76e76ec150d4adb949028937",
+        "url": "https://github.com/technehub-labs/dea-catalog-investment-initiatives/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 0,
+        "canonical": 0,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": null,
+        "metamodel_version": "1.0.0",
+        "abbreviation": "II",
+        "catalog_name": "Investment Initiative",
+        "generated_at": "2026-11-08T12:48:53Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-journey-touchpoints",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-journey-touchpoints",
+      "graph_entity_ids": [
+        "dea:entity-journey-touchpoint"
+      ],
+      "graph_entity_names": [
+        "Journey Touchpoint"
+      ],
+      "graph_layers": [
+        "L1"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Journey Touchpoint",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-journey-touchpoint"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "JT"
+      ],
+      "allocation_layers": [
+        "L1"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-journey-touchpoints",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T12:56:01Z",
+        "pushed_at": "2026-10-30T12:55:58Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-journey-touchpoints"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-journey-touchpoints",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "f154d4a5794a1988c472ec6e097d30131c7cb4fc",
+        "url": "https://github.com/technehub-labs/dea-catalog-journey-touchpoints/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 0,
+        "canonical": 0,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": null,
+        "metamodel_version": "1.0.0",
+        "abbreviation": "JT",
+        "catalog_name": "Journey Touchpoint",
+        "generated_at": "2026-11-08T12:48:53Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-knowledge-assets",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-knowledge-assets",
+      "graph_entity_ids": [
+        "dea:entity-knowledge-asset"
+      ],
+      "graph_entity_names": [
+        "Knowledge Asset"
+      ],
+      "graph_layers": [
+        "L4"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "proposed"
+      ],
+      "catalog_name": "Knowledge Asset",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-knowledge-asset"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "KA"
+      ],
+      "allocation_layers": [
+        "L4"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-knowledge-assets",
+        "default_branch": "main",
+        "updated_at": "2026-11-08T15:07:06Z",
+        "pushed_at": "2026-10-30T11:56:48Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-knowledge-assets"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-knowledge-assets",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "bcde276b9a12efbb79c2cd4814319df12d0709fb",
+        "url": "https://github.com/technehub-labs/dea-catalog-knowledge-assets/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-metrics",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-metrics",
+      "graph_entity_ids": [
+        "dea:entity-metric"
+      ],
+      "graph_entity_names": [
+        "Performance Metric"
+      ],
+      "graph_layers": [],
+      "graph_dimensions": [
+        "measurement-dimension"
+      ],
+      "graph_allocation_statuses": [
+        "existing"
+      ],
+      "catalog_name": "Performance Metric",
+      "catalog_status": "existing",
+      "catalog_version": null,
+      "metamodel_version": null,
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-metric"
+      ],
+      "allocation_root_model_version": "v0.2.1",
+      "allocation_class_aliases": [
+        "MTR"
+      ],
+      "allocation_layers": [],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-metrics",
+        "default_branch": "main",
+        "updated_at": "2026-11-09T00:26:02Z",
+        "pushed_at": "2026-11-09T00:25:40Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-metrics"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-metrics",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "fbf277f83979aa0e674749f9696a7da859f815dd",
+        "url": "https://github.com/technehub-labs/dea-catalog-metrics/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-model-deployments",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-model-deployments",
+      "graph_entity_ids": [
+        "dea:entity-model-deployment",
+        "dea:entity-model-feedback-signal"
+      ],
+      "graph_entity_names": [
+        "Model Deployment",
+        "Model Feedback Signal"
+      ],
+      "graph_layers": [
+        "L4"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Model Deployment",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-model-deployment",
+        "dea:entity-model-feedback-signal"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "MDP",
+        "MFS"
+      ],
+      "allocation_layers": [
+        "L4"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-model-deployments",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T13:36:08Z",
+        "pushed_at": "2026-11-15T04:38:02Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-model-deployments"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-model-deployments",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "913e02420d0cc683e040aa641728630ccd2fc9dc",
+        "url": "https://github.com/technehub-labs/dea-catalog-model-deployments/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 0,
+        "canonical": 0,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": null,
+        "metamodel_version": "1.0.0",
+        "abbreviation": "MDP",
+        "catalog_name": "Model Deployment",
+        "generated_at": "2026-11-08T12:48:54Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-organizational-units",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-organizational-units",
+      "graph_entity_ids": [
+        "dea:entity-organizational-unit"
+      ],
+      "graph_entity_names": [
+        "Organizational Unit"
+      ],
+      "graph_layers": [
+        "L3"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "scaffold"
+      ],
+      "catalog_name": "Organizational Unit",
+      "catalog_status": "scaffold",
+      "catalog_version": null,
+      "metamodel_version": null,
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-organizational-unit"
+      ],
+      "allocation_root_model_version": "v0.2.1",
+      "allocation_class_aliases": [
+        "OU"
+      ],
+      "allocation_layers": [
+        "L3"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-organizational-units",
+        "default_branch": "main",
+        "updated_at": "2026-10-26T16:55:45Z",
+        "pushed_at": "2026-10-16T02:46:47Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-organizational-units"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-organizational-units",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "ed90e6b62a0adfa7f5633d01ff14880a412c3628",
+        "url": "https://github.com/technehub-labs/dea-catalog-organizational-units/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-patterns",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-patterns",
+      "graph_entity_ids": [
+        "dea:entity-architecture-pattern",
+        "dea:entity-technology"
+      ],
+      "graph_entity_names": [
+        "Architecture Pattern",
+        "Technology"
+      ],
+      "graph_layers": [
+        "L2",
+        "L5"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Architecture Pattern",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-architecture-pattern",
+        "dea:entity-technology"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "AP",
+        "TEC"
+      ],
+      "allocation_layers": [
+        "L2",
+        "L5"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-patterns",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T13:35:57Z",
+        "pushed_at": "2026-11-15T04:54:05Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-patterns"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-patterns",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "8bdbbe1b32769105f652cd9fb43f1b25f2fd3207",
+        "url": "https://github.com/technehub-labs/dea-catalog-patterns/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 0,
+        "canonical": 0,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": null,
+        "metamodel_version": "1.0.0",
+        "abbreviation": "AP",
+        "catalog_name": "Architecture Pattern",
+        "generated_at": "2026-11-08T12:48:53Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-physical-resources",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-physical-resources",
+      "graph_entity_ids": [
+        "dea:entity-physical-resource"
+      ],
+      "graph_entity_names": [
+        "Physical Resource"
+      ],
+      "graph_layers": [
+        "L3"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "proposed"
+      ],
+      "catalog_name": "Physical Resource",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-physical-resource"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "PHR"
+      ],
+      "allocation_layers": [
+        "L3"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-physical-resources",
+        "default_branch": "main",
+        "updated_at": "2026-11-08T15:07:17Z",
+        "pushed_at": "2026-10-30T13:43:13Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-physical-resources"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-physical-resources",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "3b690d716375fbca9c3ad2a7ed5a5f1bbc7fb9fe",
+        "url": "https://github.com/technehub-labs/dea-catalog-physical-resources/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-platform-services",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-platform-services",
+      "graph_entity_ids": [
+        "dea:entity-platform-service"
+      ],
+      "graph_entity_names": [
+        "Platform Service"
+      ],
+      "graph_layers": [
+        "L5"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Platform Service",
+      "catalog_status": "active",
+      "catalog_version": "0.2.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-platform-service"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "PS"
+      ],
+      "allocation_layers": [
+        "L5"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-platform-services",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T13:35:41Z",
+        "pushed_at": "2026-11-15T05:29:11Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-platform-services"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-platform-services",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "bf1c49470b6c7559bd74ed64a02e0347aa6574ed",
+        "url": "https://github.com/technehub-labs/dea-catalog-platform-services/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 0,
+        "canonical": 0,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": null,
+        "metamodel_version": "1.0.0",
+        "abbreviation": "ISS",
+        "catalog_name": "Information System Service",
+        "generated_at": "2026-11-08T12:48:53Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-processes",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-processes",
+      "graph_entity_ids": [
+        "dea:entity-business-process"
+      ],
+      "graph_entity_names": [
+        "Business Process"
+      ],
+      "graph_layers": [
+        "L3"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "existing"
+      ],
+      "catalog_name": "Business Process",
+      "catalog_status": "semantic-baseline (CR-BP-SPEC-BP-01)",
+      "catalog_version": "1.0.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-business-process"
+      ],
+      "allocation_root_model_version": "v0.6.0",
+      "allocation_class_aliases": [
+        "BP"
+      ],
+      "allocation_layers": [
+        "L3"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": false,
+      "canonical_repository": null,
+      "identity_state": "legacy_repository_candidate",
+      "legacy_candidates": [
+        "technehub-labs/dea-catalog-business-processes"
+      ],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-business-processes",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "cd052a320c65dfb6c1eeb98461d7dcf3825f6c26",
+        "url": "https://github.com/technehub-labs/dea-catalog-business-processes/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 3723,
+        "canonical": 3722,
+        "candidates": 0,
+        "retired": 1,
+        "research_files": 339,
+        "latest_modified": "2026-11-06",
+        "metamodel_version": "1.0.0",
+        "abbreviation": "BP",
+        "catalog_name": "Business Process",
+        "generated_at": "2026-11-08T12:48:50Z"
+      },
+      "portal_state": "blocked",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "canonical_repository_not_found_in_public_inventory",
+        "legacy_repository_candidate_found",
+        "allocation_pin_differs_from_viewer_root_pin",
+        "pointer_source_is_legacy_repository"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-regulations",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-regulations",
+      "graph_entity_ids": [
+        "dea:entity-regulation"
+      ],
+      "graph_entity_names": [
+        "Regulation"
+      ],
+      "graph_layers": [
+        "L2"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Regulation",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-regulation"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "REG"
+      ],
+      "allocation_layers": [
+        "L2"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-regulations",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T11:51:42Z",
+        "pushed_at": "2026-10-30T11:51:39Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-regulations"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-regulations",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "f881c88aca899de3ac4917c02c7df6a525fb7e68",
+        "url": "https://github.com/technehub-labs/dea-catalog-regulations/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 8,
+        "canonical": 8,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": "2026-10-30",
+        "metamodel_version": "1.0.0",
+        "abbreviation": "REG",
+        "catalog_name": "Regulation",
+        "generated_at": "2026-11-08T12:48:51Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-risk-register",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-risk-register",
+      "graph_entity_ids": [
+        "dea:entity-risk"
+      ],
+      "graph_entity_names": [
+        "Risk"
+      ],
+      "graph_layers": [
+        "L2"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Risk",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-risk"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "RSK"
+      ],
+      "allocation_layers": [
+        "L2"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-risk-register",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T12:55:26Z",
+        "pushed_at": "2026-11-15T05:09:06Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-risk-register"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-risk-register",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "814ab00e9101a7b28e327c645f1f10de8fc02107",
+        "url": "https://github.com/technehub-labs/dea-catalog-risk-register/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 0,
+        "canonical": 0,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": null,
+        "metamodel_version": "1.0.0",
+        "abbreviation": "RSK",
+        "catalog_name": "Risk",
+        "generated_at": "2026-11-08T12:48:52Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-roles",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-roles",
+      "graph_entity_ids": [
+        "dea:entity-role"
+      ],
+      "graph_entity_names": [
+        "Role"
+      ],
+      "graph_layers": [
+        "L3"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Role",
+      "catalog_status": "proposed",
+      "catalog_version": null,
+      "metamodel_version": null,
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-role"
+      ],
+      "allocation_root_model_version": "v0.3.0",
+      "allocation_class_aliases": [
+        "ROL"
+      ],
+      "allocation_layers": [
+        "L3"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-roles",
+        "default_branch": "main",
+        "updated_at": "2026-10-28T11:10:03Z",
+        "pushed_at": "2026-11-12T18:06:11Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-roles"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-roles",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "87360e6385666f12a4e25cf9974b6640665c811a",
+        "url": "https://github.com/technehub-labs/dea-catalog-roles/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-signals",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-signals",
+      "graph_entity_ids": [
+        "dea:entity-signal"
+      ],
+      "graph_entity_names": [
+        "Signal"
+      ],
+      "graph_layers": [
+        "L2"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Signal",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-signal"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "SIG"
+      ],
+      "allocation_layers": [
+        "L2"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-signals",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T13:29:23Z",
+        "pushed_at": "2026-10-30T13:29:19Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-signals"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-signals",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "2677309f46e00da37bb52d5d3184d0767710adc3",
+        "url": "https://github.com/technehub-labs/dea-catalog-signals/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 0,
+        "canonical": 0,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": null,
+        "metamodel_version": "1.0.0",
+        "abbreviation": "SIG",
+        "catalog_name": "Signal",
+        "generated_at": "2026-11-08T12:48:54Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-skills",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-skills",
+      "graph_entity_ids": [
+        "dea:entity-skill"
+      ],
+      "graph_entity_names": [
+        "Skill"
+      ],
+      "graph_layers": [
+        "L3"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Skill",
+      "catalog_status": "proposed",
+      "catalog_version": null,
+      "metamodel_version": null,
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-skill"
+      ],
+      "allocation_root_model_version": "v0.3.0",
+      "allocation_class_aliases": [
+        "SKL"
+      ],
+      "allocation_layers": [
+        "L3"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-skills",
+        "default_branch": "main",
+        "updated_at": "2026-11-12T17:01:49Z",
+        "pushed_at": "2026-11-15T17:39:43Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-skills"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-skills",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "6e716ea62c5302da21d6e780142092d61fd0163a",
+        "url": "https://github.com/technehub-labs/dea-catalog-skills/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-stakeholders",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-stakeholders",
+      "graph_entity_ids": [
+        "dea:entity-stakeholder"
+      ],
+      "graph_entity_names": [
+        "Stakeholder"
+      ],
+      "graph_layers": [
+        "L1"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "existing"
+      ],
+      "catalog_name": "Stakeholders",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-stakeholder"
+      ],
+      "allocation_root_model_version": "v0.9.0",
+      "allocation_class_aliases": [
+        "SH"
+      ],
+      "allocation_layers": [
+        "L1"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-stakeholders",
+        "default_branch": "main",
+        "updated_at": "2026-11-11T16:47:41Z",
+        "pushed_at": "2026-11-10T23:47:20Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-stakeholders"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-stakeholders",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "aea7148c512b44510c451cd329ad253cdc9ad69b",
+        "url": "https://github.com/technehub-labs/dea-catalog-stakeholders/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 11,
+        "canonical": 11,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": "2026-11-08",
+        "metamodel_version": "1.0.0",
+        "abbreviation": "SH",
+        "catalog_name": "Stakeholders",
+        "generated_at": "2026-11-08T12:48:51Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-strategic-objectives",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-strategic-objectives",
+      "graph_entity_ids": [
+        "dea:entity-strategic-objective"
+      ],
+      "graph_entity_names": [
+        "Strategic Objective"
+      ],
+      "graph_layers": [
+        "L2"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Strategic Objective",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-strategic-objective"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "SO"
+      ],
+      "allocation_layers": [
+        "L2"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-strategic-objectives",
+        "default_branch": "main",
+        "updated_at": "2026-10-30T12:55:17Z",
+        "pushed_at": "2026-11-15T07:29:11Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-strategic-objectives"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-strategic-objectives",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "271ea33bb4690607d8e091a6da71a74c1f5402e2",
+        "url": "https://github.com/technehub-labs/dea-catalog-strategic-objectives/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 0,
+        "canonical": 0,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": null,
+        "metamodel_version": "1.0.0",
+        "abbreviation": "SO",
+        "catalog_name": "Strategic Objective",
+        "generated_at": "2026-11-08T12:48:52Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-system-functions",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-system-functions",
+      "graph_entity_ids": [
+        "dea:entity-system-function"
+      ],
+      "graph_entity_names": [
+        "System Function"
+      ],
+      "graph_layers": [
+        "L5"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Information System Function",
+      "catalog_status": "planned",
+      "catalog_version": null,
+      "metamodel_version": null,
+      "conformance_status": null,
+      "allocation_entity_ids": [],
+      "allocation_root_model_version": null,
+      "allocation_class_aliases": [],
+      "allocation_layers": [],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-system-functions",
+        "default_branch": "main",
+        "updated_at": "2026-11-12T08:43:10Z",
+        "pushed_at": "2026-11-12T07:43:05Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-system-functions"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-system-functions",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "e9258194d0474eca81939fae3c2e6fbe52f277dc",
+        "url": "https://github.com/technehub-labs/dea-catalog-system-functions/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "blocked",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "graph_entity_not_found_in_pointer"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-technology-radar",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-technology-radar",
+      "graph_entity_ids": [
+        "dea:entity-technology-radar-entry"
+      ],
+      "graph_entity_names": [
+        "Technology Radar Entry"
+      ],
+      "graph_layers": [
+        "L2"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Technology Radar Entry",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-technology-radar-entry"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "TRE"
+      ],
+      "allocation_layers": [
+        "L2"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-technology-radar",
+        "default_branch": "main",
+        "updated_at": "2026-11-12T14:10:41Z",
+        "pushed_at": "2026-11-15T04:49:23Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-technology-radar"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-technology-radar",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "f749d8328e27bbd7ab08dc94b5fc56e418700ee0",
+        "url": "https://github.com/technehub-labs/dea-catalog-technology-radar/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": {
+        "entity_count": 0,
+        "canonical": 0,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": null,
+        "metamodel_version": "1.0.0",
+        "abbreviation": "TRE",
+        "catalog_name": "Technology Radar Entry",
+        "generated_at": "2026-11-08T12:48:54Z"
+      },
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-tenets",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-tenets",
+      "graph_entity_ids": [
+        "dea:entity-tenet"
+      ],
+      "graph_entity_names": [
+        "Tenet"
+      ],
+      "graph_layers": [
+        "L2"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Tenet",
+      "catalog_status": "active",
+      "catalog_version": "0.1.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-tenet"
+      ],
+      "allocation_root_model_version": "v0.8.0",
+      "allocation_class_aliases": [
+        "TNT"
+      ],
+      "allocation_layers": [
+        "L2"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-tenets",
+        "default_branch": "main",
+        "updated_at": "2026-11-08T15:07:03Z",
+        "pushed_at": "2026-10-30T12:56:23Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-tenets"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-tenets",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "ec3e13086c5ffe4294cf6507a4e2485f81ad080e",
+        "url": "https://github.com/technehub-labs/dea-catalog-tenets/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    },
+    {
+      "declared_repository": "technehub-labs/dea-catalog-value-streams",
+      "declared_repository_url": "https://github.com/technehub-labs/dea-catalog-value-streams",
+      "graph_entity_ids": [
+        "dea:entity-value-stream"
+      ],
+      "graph_entity_names": [
+        "Value Stream"
+      ],
+      "graph_layers": [
+        "L3"
+      ],
+      "graph_dimensions": [],
+      "graph_allocation_statuses": [
+        "planned"
+      ],
+      "catalog_name": "Value Stream",
+      "catalog_status": "planned",
+      "catalog_version": "1.0.0",
+      "metamodel_version": "1.0.0",
+      "conformance_status": null,
+      "allocation_entity_ids": [
+        "dea:entity-value-stream"
+      ],
+      "allocation_root_model_version": "v0.2.1",
+      "allocation_class_aliases": [
+        "VS"
+      ],
+      "allocation_layers": [
+        "L3"
+      ],
+      "allocation_dimensions": [],
+      "canonical_repository_present": true,
+      "canonical_repository": {
+        "name": "technehub-labs/dea-catalog-value-streams",
+        "default_branch": "main",
+        "updated_at": "2026-10-29T07:58:50Z",
+        "pushed_at": "2026-11-30T04:05:13Z",
+        "archived": false,
+        "html_url": "https://github.com/technehub-labs/dea-catalog-value-streams"
+      },
+      "identity_state": "canonical_repository_present",
+      "legacy_candidates": [],
+      "pointer_found": true,
+      "pointer_source": {
+        "repository": "technehub-labs/dea-catalog-value-streams",
+        "path": "metamodel-pointer.yaml",
+        "ref": "main",
+        "blob_sha": "6720e8770196ae7b01fd0cf8dc10ad421ac26029",
+        "url": "https://github.com/technehub-labs/dea-catalog-value-streams/blob/main/metamodel-pointer.yaml",
+        "status": "parsed",
+        "parse_error": null
+      },
+      "catalog_summary_projection": null,
+      "portal_state": "warning",
+      "semantic_conformance": "not_run",
+      "issues": [
+        "allocation_pin_differs_from_viewer_root_pin"
+      ]
+    }
+  ],
+  "pointer_sources": [
+    {
+      "repository": "technehub-labs/dea-catalog-actors",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "400af31e2faef0f4cebeed92291289c722b3caba",
+      "url": "https://github.com/technehub-labs/dea-catalog-actors/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-agent-foundry",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "154b4bd5d9ec929819755ab0033cf15996ce6476",
+      "url": "https://github.com/technehub-labs/dea-catalog-agent-foundry/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-ai-ml-models",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "96cf77d11d4e5c04e301a68251439cad1be68526",
+      "url": "https://github.com/technehub-labs/dea-catalog-ai-ml-models/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-api-contracts",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "0e09732a9c1addb8395b3851bdb4fade7b321b5d",
+      "url": "https://github.com/technehub-labs/dea-catalog-api-contracts/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-application-components",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "d856b0ec7a7838e5aa389a9f19bc66afb7c047e3",
+      "url": "https://github.com/technehub-labs/dea-catalog-application-components/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-blueprints",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "e55380333ae3bb31cb9ef7f6171702f5ec062a74",
+      "url": "https://github.com/technehub-labs/dea-catalog-blueprints/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-business-capabilities",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "4cdfd0e39c16f9285a16e6b6137562ccd64d6aaf",
+      "url": "https://github.com/technehub-labs/dea-catalog-business-capabilities/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-business-objects",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "83f45f7b3a08e5fb9126a9bb3570b5a42ec6c912",
+      "url": "https://github.com/technehub-labs/dea-catalog-business-objects/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-business-processes",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "cd052a320c65dfb6c1eeb98461d7dcf3825f6c26",
+      "url": "https://github.com/technehub-labs/dea-catalog-business-processes/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-business-services",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "dcd50c36656c1467f5c743c210dec57bd48a71a7",
+      "url": "https://github.com/technehub-labs/dea-catalog-business-services/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-change-initiatives",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "5bdbf6d184f06044f6637eb6a9ffcf56081ac8d4",
+      "url": "https://github.com/technehub-labs/dea-catalog-change-initiatives/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-concepts",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "bf78ba445312538ce17846732838df5a39b4c9e4",
+      "url": "https://github.com/technehub-labs/dea-catalog-concepts/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-controls",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "6aed1a57c58deb825409aea20c88fd35dc0c887b",
+      "url": "https://github.com/technehub-labs/dea-catalog-controls/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-data-entities",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "d52ee28533cfed9a3db60f556dbdf95d7134ff2a",
+      "url": "https://github.com/technehub-labs/dea-catalog-data-entities/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-data-products",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "6b936f192f11e1866bdf4f60b9981e1061db0073",
+      "url": "https://github.com/technehub-labs/dea-catalog-data-products/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-digital-identities",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "855de729b453e593187eb727fd294a707c814f59",
+      "url": "https://github.com/technehub-labs/dea-catalog-digital-identities/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-ecosystem-platforms",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "20b651981781bafec18b4958521e5206a5edadde",
+      "url": "https://github.com/technehub-labs/dea-catalog-ecosystem-platforms/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-event-streams",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "25645eb04a7b5f474fe247e7475557dcee52c080",
+      "url": "https://github.com/technehub-labs/dea-catalog-event-streams/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-experiments",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "f1ec985c0beb1bce966cab9076f1109f0f632106",
+      "url": "https://github.com/technehub-labs/dea-catalog-experiments/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-financial-resources",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "3a5284306df901bd641fbb06af601e00a79f9e40",
+      "url": "https://github.com/technehub-labs/dea-catalog-financial-resources/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-guardrails",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "8a3288374058fdcde27b561e19ee06cef161e02e",
+      "url": "https://github.com/technehub-labs/dea-catalog-guardrails/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-information-assets",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "5eae7d81c7ecf9d2c5eb73855ff9de0b079934a7",
+      "url": "https://github.com/technehub-labs/dea-catalog-information-assets/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-information-classes",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "d99b0c92d148fffee785f84a5413064c4ce88bcd",
+      "url": "https://github.com/technehub-labs/dea-catalog-information-classes/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-information-models",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "fbea2ae6ef6ae5ce7abaef95fcd5ae0cb7fcff8e",
+      "url": "https://github.com/technehub-labs/dea-catalog-information-models/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-information-system-services",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "bb7bfc51224f7b862fc3fe11a26db8ee4d80657e",
+      "url": "https://github.com/technehub-labs/dea-catalog-information-system-services/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-infrastructure-components",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": null,
+      "url": "https://github.com/technehub-labs/dea-catalog-infrastructure-components/blob/main/metamodel-pointer.yaml",
+      "status": "missing",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-intangible-resources",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "885ca229b7b8de5cec97454bfa9566e5ed987605",
+      "url": "https://github.com/technehub-labs/dea-catalog-intangible-resources/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-integration-interfaces",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "adb7c42867b4cabccf17411812d645c79df40062",
+      "url": "https://github.com/technehub-labs/dea-catalog-integration-interfaces/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-investment-initiatives",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "8b22df08374ce69d76e76ec150d4adb949028937",
+      "url": "https://github.com/technehub-labs/dea-catalog-investment-initiatives/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-journey-touchpoints",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "f154d4a5794a1988c472ec6e097d30131c7cb4fc",
+      "url": "https://github.com/technehub-labs/dea-catalog-journey-touchpoints/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-knowledge-assets",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "bcde276b9a12efbb79c2cd4814319df12d0709fb",
+      "url": "https://github.com/technehub-labs/dea-catalog-knowledge-assets/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-metrics",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "fbf277f83979aa0e674749f9696a7da859f815dd",
+      "url": "https://github.com/technehub-labs/dea-catalog-metrics/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-model-deployments",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "913e02420d0cc683e040aa641728630ccd2fc9dc",
+      "url": "https://github.com/technehub-labs/dea-catalog-model-deployments/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-ontologies",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": null,
+      "url": "https://github.com/technehub-labs/dea-catalog-ontologies/blob/main/metamodel-pointer.yaml",
+      "status": "missing",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-organizational-units",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "ed90e6b62a0adfa7f5633d01ff14880a412c3628",
+      "url": "https://github.com/technehub-labs/dea-catalog-organizational-units/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-patterns",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "8bdbbe1b32769105f652cd9fb43f1b25f2fd3207",
+      "url": "https://github.com/technehub-labs/dea-catalog-patterns/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-physical-resources",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "3b690d716375fbca9c3ad2a7ed5a5f1bbc7fb9fe",
+      "url": "https://github.com/technehub-labs/dea-catalog-physical-resources/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-platform-services",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "bf1c49470b6c7559bd74ed64a02e0347aa6574ed",
+      "url": "https://github.com/technehub-labs/dea-catalog-platform-services/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-reference-architecture",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": null,
+      "url": "https://github.com/technehub-labs/dea-catalog-reference-architecture/blob/main/metamodel-pointer.yaml",
+      "status": "missing",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-references",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": null,
+      "url": "https://github.com/technehub-labs/dea-catalog-references/blob/main/metamodel-pointer.yaml",
+      "status": "missing",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-regulations",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "f881c88aca899de3ac4917c02c7df6a525fb7e68",
+      "url": "https://github.com/technehub-labs/dea-catalog-regulations/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-risk-register",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "814ab00e9101a7b28e327c645f1f10de8fc02107",
+      "url": "https://github.com/technehub-labs/dea-catalog-risk-register/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-roles",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "87360e6385666f12a4e25cf9974b6640665c811a",
+      "url": "https://github.com/technehub-labs/dea-catalog-roles/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-signals",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "2677309f46e00da37bb52d5d3184d0767710adc3",
+      "url": "https://github.com/technehub-labs/dea-catalog-signals/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-skills",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "6e716ea62c5302da21d6e780142092d61fd0163a",
+      "url": "https://github.com/technehub-labs/dea-catalog-skills/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-solution-hub",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": null,
+      "url": "https://github.com/technehub-labs/dea-catalog-solution-hub/blob/main/metamodel-pointer.yaml",
+      "status": "missing",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-stakeholders",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "aea7148c512b44510c451cd329ad253cdc9ad69b",
+      "url": "https://github.com/technehub-labs/dea-catalog-stakeholders/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-strategic-objectives",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "271ea33bb4690607d8e091a6da71a74c1f5402e2",
+      "url": "https://github.com/technehub-labs/dea-catalog-strategic-objectives/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-system-functions",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "e9258194d0474eca81939fae3c2e6fbe52f277dc",
+      "url": "https://github.com/technehub-labs/dea-catalog-system-functions/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-technology-radar",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "f749d8328e27bbd7ab08dc94b5fc56e418700ee0",
+      "url": "https://github.com/technehub-labs/dea-catalog-technology-radar/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-tenets",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "ec3e13086c5ffe4294cf6507a4e2485f81ad080e",
+      "url": "https://github.com/technehub-labs/dea-catalog-tenets/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    },
+    {
+      "repository": "technehub-labs/dea-catalog-value-streams",
+      "path": "metamodel-pointer.yaml",
+      "ref": "main",
+      "blob_sha": "6720e8770196ae7b01fd0cf8dc10ad421ac26029",
+      "url": "https://github.com/technehub-labs/dea-catalog-value-streams/blob/main/metamodel-pointer.yaml",
+      "status": "parsed",
+      "parse_error": null
+    }
+  ]
+}
