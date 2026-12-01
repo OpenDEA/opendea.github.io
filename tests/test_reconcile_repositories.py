@@ -42,6 +42,12 @@ catalog:
         self.assertEqual({x["entity_id"] for x in allocation_entities(pointer)},
                          {"dea:entity-parent", "dea:entity-child", "dea:entity-legacy"})
 
+    def test_legacy_ids_are_matched_as_allocation_aliases(self):
+        pointer = {"metamodel": {"entity_id": "dea:PerformanceMetric", "version": "v0.2.1",
+                                 "legacy_ids": ["dea:entity-metric", "Metric"]}}
+        ids = {x["entity_id"] for x in allocation_entities(pointer)}
+        self.assertIn("dea:entity-metric", ids)
+
     def test_missing_canonical_is_blocked(self):
         state, issues = classify_record(False, ["technehub-labs/dea-catalog-legacy"],
                                         True, True, "v0.7.0", "v0.9.1")
