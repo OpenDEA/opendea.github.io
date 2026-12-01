@@ -216,6 +216,10 @@ def build_inventory(client):
         legacy_names = sorted({s["repository"] for s in legacy})
         state, issues = classify_record(bool(canonical), legacy_names, bool(pointer),
                                         entity_match, allocation_pin, viewer_pin)
+        if source and pointer and source["repository"] != declared:
+            issues.append("pointer_source_is_legacy_repository")
+            if state == "unknown":
+                state = "warning"
         identity = source.get("identity") if source else {}
         summary_projection = next((e.get("catalog_summary") for e in graph_items
                                     if isinstance(e.get("catalog_summary"), dict)), None)
