@@ -336,7 +336,7 @@ def markdown_report(data):
         f"- Entities / relationships: **{data['source']['entity_count']} / {data['source']['relationship_count']}**", "",
         f"- Root VERSION file: **{root_version}**",
         f"- Portal README claim: **{readme_claim.get('entity_count', 'unknown')} entities / {readme_claim.get('relationship_count', 'unknown')} relationships**",
-        f"- README vs viewer graph relationship difference: **{relationship_delta}**",
+        f"- README vs viewer graph relationship difference: **{relationship_delta}**", "",
         "## Summary", "",
         f"- Catalog references: **{s['catalog_references']}**",
         f"- Canonical repositories present: **{s['canonical_repositories_present']}**",
