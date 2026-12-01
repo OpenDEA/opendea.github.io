@@ -1,4 +1,3 @@
-pyenv: cannot rehash: /Users/eaojnr/.pyenv/shims isn't writable
 # Repository inventory and reconciliation
 
 The inventory is a generated projection for the OpenDEA portal. It is not an

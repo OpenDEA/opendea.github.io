@@ -1,4 +1,3 @@
-pyenv: cannot rehash: /Users/eaojnr/.pyenv/shims isn't writable
 #!/usr/bin/env python3
 """Generate a provenance-aware inventory of OpenDEA catalog repositories."""
 from __future__ import annotations
