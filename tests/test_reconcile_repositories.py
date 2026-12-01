@@ -223,6 +223,17 @@ catalog:
         with self.assertRaisesRegex(RuntimeError, "Required viewer graph not found"):
             build_inventory(client)
 
+    def test_missing_root_model_sources_fail_closed(self):
+        client = FakeClient()
+        client.files.pop(("technehub-labs", "dea-architecture-framework", "VERSION"))
+        with self.assertRaisesRegex(RuntimeError, "Required root model VERSION file not found"):
+            build_inventory(client)
+
+        client = FakeClient()
+        client.files.pop(("technehub-labs", "dea-architecture-framework", "model/opendeam-model.yaml"))
+        with self.assertRaisesRegex(RuntimeError, "Required root model definition not found"):
+            build_inventory(client)
+
     def test_github_not_found_is_missing_but_forbidden_fails(self):
         client = GitHubClient()
         not_found = HTTPError("https://api.github.com/file", 404, "Not Found", {}, io.BytesIO(b""))

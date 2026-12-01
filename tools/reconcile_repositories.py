@@ -182,6 +182,10 @@ def build_inventory(client):
     root_version_file = client.get_file(ORG, ROOT_MODEL_REPO, "VERSION")
     root_model_file = client.get_file(ORG, ROOT_MODEL_REPO, "model/opendeam-model.yaml")
     portal_readme_file = client.get_file("OpenDEA", "opendea.github.io", "README.md")
+    if not root_version_file:
+        raise RuntimeError("Required root model VERSION file not found")
+    if not root_model_file:
+        raise RuntimeError("Required root model definition not found")
     entities = graph.get("entities")
     if not isinstance(entities, list):
         raise RuntimeError("Viewer graph has no entities array")

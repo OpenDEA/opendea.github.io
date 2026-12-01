@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - .github/workflows/reconcile-repositories.yml
+      - README.md
       - docs/repository-inventory.md
       - tests/test_reconcile_repositories.py
       - tools/reconcile_repositories.py
