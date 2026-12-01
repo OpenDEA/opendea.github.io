@@ -70,10 +70,10 @@ def full_repo_name(value):
     if not isinstance(value, str) or not value.strip():
         return None
     value = value.strip()
-    match = re.search(r"github\\.com[:/]([^/\\s]+)/([^/\\s]+?)(?:\\.git)?(?:[/\\s?#]|$)", value)
+    match = re.search(r"github\.com[:/]([^/\s]+)/([^/\s]+?)(?:\.git)?(?:[/\s?#]|$)", value)
     if match:
         return match.group(1) + "/" + match.group(2)
-    return value if re.fullmatch(r"[^/\\s]+/[^/\\s]+", value) else None
+    return value if re.fullmatch(r"[^/\s]+/[^/\s]+", value) else None
 
 
 def parse_pointer(content):
@@ -145,6 +145,8 @@ def build_inventory(client):
     if not graph_file:
         raise RuntimeError("Required viewer graph not found")
     graph = json.loads(graph_file["content"])
+    root_version_file = client.get_file(ORG, "dea-architecture-framework", "VERSION")
+    root_model_file = client.get_file(ORG, "dea-architecture-framework", "model/opendeam-model.yaml")
     entities = graph.get("entities")
     if not isinstance(entities, list):
         raise RuntimeError("Viewer graph has no entities array")
@@ -278,6 +280,8 @@ def build_inventory(client):
                              "url": f"https://github.com/{ORG}/{VIEWER_REPO}/blob/main/{GRAPH_PATH}"},
             "viewer_root_model_pin": viewer_pin,
             "root_model_repository": graph.get("opendeam_model_repo"),
+            "root_model_version_file": ({ "path": "VERSION", "blob_sha": root_version_file.get("sha"), "declared_version": root_version_file.get("content", "").strip() } if root_version_file else None),
+            "root_model_definition": ({ "path": "model/opendeam-model.yaml", "blob_sha": root_model_file.get("sha") } if root_model_file else None),
             "metamodel_version": graph.get("metamodel_version"),
             "entity_count": len(entities),
             "relationship_count": len(graph.get("relationships", [])),
