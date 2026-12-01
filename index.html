@@ -2,742 +2,211 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#ffffff">
-  <title>DEA Web Viewer — UX Plan &amp; Design System</title>
-  <meta name="description" content="Plan, design tokens and interactive prototype for the DEA Web Viewer: light professional design system, responsive shell, interactive cards and live demos.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the OpenDEA architecture, its authoritative source repositories, and the catalog ecosystem.">
+  <meta name="theme-color" content="#f7f9fa">
+  <title>OpenDEA — Architecture Portal</title>
   <link rel="stylesheet" href="fonts.css">
   <link rel="stylesheet" href="tokens.css">
-  <link rel="stylesheet" href="ui.css">
-  <link rel="stylesheet" href="plan.css">
+  <link rel="stylesheet" href="portal.css">
+  <script src="portal.js" defer></script>
 </head>
 <body>
-<a class="sr-only" href="#audit">Skip to content</a>
-<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
-
-<!-- ═══ Header ═══ -->
-<header class="p-header" id="pHeader">
-  <div class="p-header__in">
-    <a class="p-brand" href="#top">
-      <span class="p-brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 16.4 12 8l4 8.4"/><circle cx="8" cy="16.6" r="1.7"/><circle cx="12" cy="8" r="1.7"/><circle cx="16" cy="16.6" r="1.7"/></svg></span>
-      <span class="p-brand__name">DEA Web Viewer</span>
-      <span class="p-brand__ver">plan v2.1</span>
-    </a>
-    <nav class="p-nav" id="pNav" aria-label="Sections">
-      <a href="#audit">Audit</a>
-      <a href="#strategies">Strategies</a>
-      <a href="#responsive">Responsive</a>
-      <a href="#system">Design system</a>
-      <a href="#live">Live demo</a>
-      <a href="#roadmap">Roadmap</a>
-      <a href="#metrics">Metrics</a>
-    </nav>
-    <div class="p-header__cta">
-      <button class="icon-btn mobile-only" data-action="contents" aria-label="Contents" aria-haspopup="dialog"><i class="ico" data-icon="list"></i></button>
-      <a class="btn btn--primary btn--sm" href="prototype.html" target="_blank" rel="noopener"><i class="ico" data-icon="workflow"></i><span>Open prototype</span></a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#overview" aria-label="OpenDEA Architecture Portal home">
+        <span class="brand-mark" aria-hidden="true">OD</span>
+        <span class="brand-name">OpenDEA</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-context">Architecture Portal</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#overview">Overview</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#foundations">Foundations</a>
+        <a href="#repositories">Repositories</a>
+        <a href="#catalogs">Catalogs</a>
+        <a href="#relationships">Relationships</a>
+        <a href="#explorer">Explorer</a>
+        <a href="#resources">Resources</a>
+      </nav>
     </div>
-  </div>
-</header>
+  </header>
 
-<main class="p-main" id="top">
-
-  <!-- ═══ Hero ═══ -->
-  <section class="hero">
-    <div>
-      <span class="hero__eyebrow overline"><i class="ico" data-icon="sparkles"></i>OpenDEA · Design review · November 2026</span>
-      <h1>A calmer way to see<br><span class="dim">the whole enterprise model.</span></h1>
-      <p class="hero__lede">A light, professional redesign of the DEA Web Viewer — navigation that never hides, canvases that fit before you touch them, and one token-driven system across plan and product. Responsive is a requirement, not a phase.</p>
-      <div class="hero__cta">
-        <a class="btn btn--primary btn--lg" href="#strategies"><i class="ico" data-icon="route"></i>Explore the five strategies</a>
-        <a class="btn btn--lg" href="#live"><i class="ico" data-icon="mouse-pointer-2"></i>Try the live prototype</a>
-      </div>
-      <div class="hero__chips">
-        <span class="chip chip--static"><span class="chip__dot" style="--dot: var(--brand)"></span>Subject&nbsp;<b>&nbsp;dea-web-viewer</b></span>
-        <span class="chip chip--static">Reviewed&nbsp;<b>&nbsp;v1.0.0 · 81 entities · 135 relationships</b></span>
-        <span class="chip chip--static"><span class="chip__dot" style="--dot: var(--danger-solid)"></span>10 findings · 3 P0</span>
-        <span class="chip chip--static"><span class="chip__dot" style="--dot: var(--success-solid)"></span>Verified at 390 → 2560 px</span>
-      </div>
-    </div>
-    <div class="hero__visual" aria-hidden="true">
-      <div class="mk">
-        <div class="mk__chrome"><span class="mk__brand"></span><span class="mk__bname">DEA Web Viewer</span><span class="mk__search"></span><span class="mk__actions"><span class="mk__act mk__act--on"></span><span class="mk__act"></span></span></div>
-        <div class="mk__body">
-          <div class="mk__rail">
-            <span class="mk__rl">Explore</span><span class="mk__ri is-on"><i></i>Canvas</span><span class="mk__ri"><i></i>Matrix</span>
-            <span class="mk__rl">Analyze</span><span class="mk__ri"><i></i>Traceability</span><span class="mk__ri"><i></i>Coverage</span>
-            <span class="mk__rl">Apply</span><span class="mk__ri"><i></i>Catalogs</span><span class="mk__ri"><i></i>Viewpoints</span>
+  <main id="main">
+    <section class="hero" id="overview" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-mark"></span>Open Digital Enterprise Architecture</p>
+          <h1 id="hero-title">Understand the architecture.<br><span>Find its sources.</span></h1>
+          <p class="hero-lede">OpenDEA brings the architecture model, its foundations, and the repository ecosystem into one place. The source repositories define the content; this portal helps you navigate it.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#architecture">Explore the architecture <span aria-hidden="true">↘</span></a>
+            <a class="button button-secondary" href="https://technehub-labs.github.io/dea-web-viewer/" target="_blank" rel="noopener noreferrer">Open the DEA Web Viewer <span aria-hidden="true">↗</span></a>
           </div>
-          <div class="mk__canvas">
-            <div class="mk__lane ln1" style="margin-top:10px"><div class="mk__lanehead"><i></i><b>L1</b><span>Ecosystem &amp; Value Network</span><em>6</em></div><div class="mk__dots"><i></i><i class="mk__pulse" style="color: var(--layer-1)"></i><i></i><i></i></div></div>
-            <div class="mk__lane ln3"><div class="mk__lanehead"><i></i><b>L3</b><span>Business Operating Model</span><em>21</em></div><div class="mk__dots"><i></i><i class="mk__pulse" style="color: var(--layer-3); animation-delay: .9s"></i><i></i><i></i><i></i></div></div>
-            <div class="mk__lane ln5"><div class="mk__lanehead"><i></i><b>L5</b><span>Technology &amp; Execution</span><em>11</em></div><div class="mk__dots"><i></i><i></i><i class="mk__pulse" style="color: var(--layer-5); animation-delay: 1.6s"></i><i></i></div></div>
-            <div class="mk__fit">Fit <b>82%</b> · + − ⟲</div>
-          </div>
+          <p class="hero-source">Root architecture source <a href="https://github.com/technehub-labs/dea-architecture-framework/blob/main/model/opendeam-model.yaml" target="_blank" rel="noopener noreferrer">OpenDEAM model</a><span aria-hidden="true">·</span> version <strong id="model-version">loading</strong></p>
         </div>
-        <div class="mk__status"><span><b>81</b> entities</span><span><b>135</b> relationships</span><span style="margin-left:auto">dea-metamodel@1.0.0</span></div>
-      </div>
-      <p class="mk-cap">The target: whole model, one glance, every screen</p>
-    </div>
-  </section>
-
-  <!-- narrative flow -->
-  <div class="flow" aria-label="How this document flows">
-    <a class="flow__step" href="#audit"><b>01</b>Problem</a><span class="flow__arrow"><i class="ico" data-icon="arrow-right"></i></span>
-    <a class="flow__step" href="#strategies"><b>02</b>Strategy</a><span class="flow__arrow"><i class="ico" data-icon="arrow-right"></i></span>
-    <a class="flow__step" href="#responsive"><b>03</b>Contract</a><span class="flow__arrow"><i class="ico" data-icon="arrow-right"></i></span>
-    <a class="flow__step" href="#system"><b>04</b>System</a><span class="flow__arrow"><i class="ico" data-icon="arrow-right"></i></span>
-    <a class="flow__step" href="#live"><b>05</b>Live demo</a><span class="flow__arrow"><i class="ico" data-icon="arrow-right"></i></span>
-    <a class="flow__step" href="#roadmap"><b>06</b>Roadmap</a><span class="flow__arrow"><i class="ico" data-icon="arrow-right"></i></span>
-    <a class="flow__step" href="#metrics"><b>07</b>Metrics</a>
-  </div>
-
-  <!-- ═══ 1 · Audit ═══ -->
-  <section class="section" id="audit">
-    <div class="sec-head reveal"><span class="sec-num">§1</span><h2 class="sec-title">Current state — what the evidence shows</h2></div>
-    <p class="sec-sub reveal">Every finding below was reproduced live on the deployed viewer (v1.0.0) at five viewport widths and cross-checked against the source (<code class="mono">src/App.tsx</code>, <code class="mono">src/lib/url-state.ts</code>, components).</p>
-
-    <div class="kpi-row">
-      <div class="kpi-card reveal" style="--kpi-accent: var(--danger-solid)"><span class="overline kpi-card__label">Findings</span><div class="kpi-card__value"><span data-count-to="10">0</span></div><div class="kpi-card__note">reproduced on the live site, none speculative</div></div>
-      <div class="kpi-card reveal" style="--kpi-accent: var(--danger-solid)"><span class="overline kpi-card__label">P0 blockers</span><div class="kpi-card__value"><span data-count-to="3">0</span></div><div class="kpi-card__note">unreachable views · no mobile layout · dead deep links</div></div>
-      <div class="kpi-card reveal"><span class="overline kpi-card__label">Viewports tested</span><div class="kpi-card__value"><span data-count-to="5">0</span><small> widths</small></div><div class="kpi-card__note">390 · 768 · 1180 · 1440 · 1920 · 2560</div></div>
-      <div class="kpi-card reveal"><span class="overline kpi-card__label">Views audited</span><div class="kpi-card__value"><span data-count-to="7">0</span><small> / 7</small></div><div class="kpi-card__note">each captured and source-checked</div></div>
-    </div>
-
-    <div class="findings-bar reveal" role="group" aria-label="Filter findings by severity">
-      <button class="chip chip--select" data-filter="all" aria-pressed="true">All <span class="chip__count">10</span></button>
-      <button class="chip chip--select" data-filter="P0" aria-pressed="false"><span class="badge badge--p0 badge--dot">P0</span> Blockers <span class="chip__count">3</span></button>
-      <button class="chip chip--select" data-filter="P1" aria-pressed="false"><span class="badge badge--p1 badge--dot">P1</span> Major <span class="chip__count">3</span></button>
-      <button class="chip chip--select" data-filter="P2" aria-pressed="false"><span class="badge badge--p2 badge--dot">P2</span> Polish <span class="chip__count">4</span></button>
-      <span class="findings-bar__count" id="fCount">showing 10 of 10</span>
-    </div>
-
-    <div class="findings-grid" id="findingsGrid">
-      <article class="f-card reveal" data-sev="P0">
-        <div class="f-card__top"><span class="f-card__id">F-01</span><span class="badge badge--p0">P0</span><span class="f-card__where mono">Header.tsx</span></div>
-        <h3 class="f-card__title">Two of seven views are unreachable by mouse</h3>
-        <p class="f-card__body">The search combobox renders on top of the Coverage and Viewpoints tabs at 1440, 1920 and 2560 px. DOM rects confirm it: at 2560 the search box spans x 1414–1606 while Coverage sits at 1438–1546.</p>
-        <button class="f-card__more" data-action="ev" data-img="assets/08-coverage-2560.png" data-cap="F-10 · Coverage — captured at 2560 via keyboard only"><i class="ico" data-icon="image"></i>Related evidence</button>
-      </article>
-      <article class="f-card reveal" data-sev="P0">
-        <div class="f-card__top"><span class="f-card__id">F-02</span><span class="badge badge--p0">P0</span><span class="f-card__where mono">index.css · Header.tsx</span></div>
-        <h3 class="f-card__title">No responsive layout below desktop</h3>
-        <p class="f-card__body">At 390 px the header stacks ~250 px tall, all tabs but one are truncated away, and a “Press Esc” hint floats over a touch screen. Six of seven views are unreachable on a phone.</p>
-        <button class="f-card__more" data-action="ev" data-img="assets/10-mobile-390.png" data-cap="F-02 · Mobile 390×844 — header consumes the page, one truncated tab"><i class="ico" data-icon="image"></i>Evidence</button>
-      </article>
-      <article class="f-card reveal" data-sev="P0">
-        <div class="f-card__top"><span class="f-card__id">F-03</span><span class="badge badge--p0">P0</span><span class="f-card__where mono">App.tsx:65 · url-state.ts</span></div>
-        <h3 class="f-card__title">Deep links don’t restore the view</h3>
-        <p class="f-card__body"><code class="mono">?view=interactive</code> is parsed but never applied — <code class="mono">activeView</code> boots as <code class="mono">'canonical-svg'</code> and the URL is then rewritten back. Every shared link lands on the same default screen.</p>
-      </article>
-      <article class="f-card reveal" data-sev="P1">
-        <div class="f-card__top"><span class="f-card__id">F-04</span><span class="badge badge--p1">P1</span><span class="f-card__where mono">CanonicalSvgView.tsx</span></div>
-        <h3 class="f-card__title">The first screen is blank</h3>
-        <p class="f-card__body">The canonical SVG loads at 100 % zoom with the diagram off-viewport, and “Reset view” restores that same state instead of fitting content. First impression: a white void.</p>
-        <button class="f-card__more" data-action="ev" data-img="assets/01-canonical-blank-1440.png" data-cap="F-04 · Canonical SVG as loaded — 1440×900, 100 % zoom"><i class="ico" data-icon="image"></i>Evidence</button>
-      </article>
-      <article class="f-card reveal" data-sev="P1">
-        <div class="f-card__top"><span class="f-card__id">F-05</span><span class="badge badge--p1">P1</span><span class="f-card__where mono">TraceabilityPathFinder.tsx</span></div>
-        <h3 class="f-card__title">Traceability opens on a dead end</h3>
-        <p class="f-card__body">Random defaults (Collaboration Agreement → Threshold) produce “No paths found” as the first-run experience, with no presets, examples, or next actions.</p>
-        <button class="f-card__more" data-action="ev" data-img="assets/05-traceability-no-paths-1440.png" data-cap="F-05 · Traceability first run — zero guidance"><i class="ico" data-icon="image"></i>Evidence</button>
-      </article>
-      <article class="f-card reveal" data-sev="P1">
-        <div class="f-card__top"><span class="f-card__id">F-06</span><span class="badge badge--p1">P1</span><span class="f-card__where mono">InteractiveCanvas.tsx</span></div>
-        <h3 class="f-card__title">The canvas drowns in always-on labels</h3>
-        <p class="f-card__body">Edge names and multiplicity chips render at every zoom level, cards clip at the right edge, and the layer legend overlaps cards. Dense — but unreadable.</p>
-        <button class="f-card__more" data-action="ev" data-img="assets/03-interactive-1440.png" data-cap="F-06 · Interactive canvas — label soup at 65 % zoom"><i class="ico" data-icon="image"></i>Evidence</button>
-      </article>
-      <article class="f-card reveal" data-sev="P2">
-        <div class="f-card__top"><span class="f-card__id">F-07</span><span class="badge badge--p2">P2</span><span class="f-card__where mono">App.tsx (header)</span></div>
-        <h3 class="f-card__title">A permanent “Press Esc” hint</h3>
-        <p class="f-card__body">Floats top-right on every view — even when no drawer is open, and even on touch devices where Esc does not exist.</p>
-      </article>
-      <article class="f-card reveal" data-sev="P2">
-        <div class="f-card__top"><span class="f-card__id">F-08</span><span class="badge badge--p2">P2</span><span class="f-card__where mono">App.tsx onSelectEntity</span></div>
-        <h3 class="f-card__title">Inconsistent inspection flow</h3>
-        <p class="f-card__body">Selecting from Matrix jumps to Interactive; from Catalogs it jumps to Canonical SVG. The drawer exists only as a desktop right panel — no mobile equivalent.</p>
-      </article>
-      <article class="f-card reveal" data-sev="P2">
-        <div class="f-card__top"><span class="f-card__id">F-09</span><span class="badge badge--p2">P2</span><span class="f-card__where mono">MetamodelMatrix.tsx</span></div>
-        <h3 class="f-card__title">Matrix relationship cards clip</h3>
-        <p class="f-card__body">The relationship list truncates below the fold with small click targets — even though the cross-layer matrix is the strongest view in the suite.</p>
-      </article>
-      <article class="f-card reveal" data-sev="P2">
-        <div class="f-card__top"><span class="f-card__id">F-10</span><span class="badge badge--p2">P2</span><span class="f-card__where mono">CoverageDashboard.tsx</span></div>
-        <h3 class="f-card__title">Coverage is hidden yet strong</h3>
-        <p class="f-card__body">The best programme-health dashboard is unreachable by clicking (F-01), and its status bar reads as an alarm (66 planned, drawn in red).</p>
-        <button class="f-card__more" data-action="ev" data-img="assets/08-coverage-2560.png" data-cap="F-10 · Coverage dashboard — strong content, hidden door"><i class="ico" data-icon="image"></i>Evidence</button>
-      </article>
-    </div>
-
-    <div class="callout reveal">
-      <i class="ico" data-icon="info"></i>
-      <span><b>The responsiveness verdict:</b> today the viewer is a desktop-only tool whose desktop layout is itself broken at common widths. F-01 + F-02 share one root cause — the header is a single non-wrapping flex row that lets the search box paint over the tablist. The strategies below therefore start with the shell (S1) before touching any canvas.</span>
-    </div>
-
-    <h3 class="sec-title reveal" style="font-size: var(--text-2xl); margin-top: var(--space-10)">Evidence gallery</h3>
-    <p class="sec-sub reveal">Captured live from the deployed viewer during the audit. Click any image to enlarge.</p>
-    <div class="ev-grid">
-      <figure class="ev reveal" data-action="ev" data-img="assets/01-canonical-blank-1440.png" data-cap="F-04 · Canonical SVG as loaded — the landing screen is a white void (1440×900)"><img loading="lazy" src="assets/01-canonical-blank-1440.png" alt="Canonical SVG view blank at 1440"><figcaption><b>F-04 · The landing screen is a white void</b><span>canonical svg · 1440×900 · 100 % zoom</span></figcaption></figure>
-      <figure class="ev reveal" data-action="ev" data-img="assets/10-mobile-390.png" data-cap="F-02 · Mobile 390×844 — stacked header, one truncated tab, Esc hint on touch"><img loading="lazy" src="assets/10-mobile-390.png" alt="Mobile 390: stacked header, one truncated tab"><figcaption><b>F-02 · Mobile has effectively no navigation</b><span>390×844 · header ~250 px</span></figcaption></figure>
-      <figure class="ev reveal" data-action="ev" data-img="assets/03-interactive-1440.png" data-cap="F-06 · Interactive canvas — label soup, legend overlap, clipped cards"><img loading="lazy" src="assets/03-interactive-1440.png" alt="Interactive canvas dense with labels"><figcaption><b>F-06 · Label soup on the canvas</b><span>interactive · 1440×900 · 65 % zoom</span></figcaption></figure>
-      <figure class="ev reveal" data-action="ev" data-img="assets/05-traceability-no-paths-1440.png" data-cap="F-05 · Traceability — random defaults, zero guidance"><img loading="lazy" src="assets/05-traceability-no-paths-1440.png" alt="Traceability first run shows No paths"><figcaption><b>F-05 · First-run dead end</b><span>traceability · 1440×900</span></figcaption></figure>
-      <figure class="ev reveal" data-action="ev" data-img="assets/07-canonical-blank-1920.png" data-cap="F-04 · Same blank canvas at 1920×1080 — not a small-screen fluke"><img loading="lazy" src="assets/07-canonical-blank-1920.png" alt="Canonical SVG blank even at 1920"><figcaption><b>F-04 · Not a small-screen fluke</b><span>canonical svg · 1920×1080</span></figcaption></figure>
-      <figure class="ev reveal" data-action="ev" data-img="assets/08-coverage-2560.png" data-cap="F-10 · Coverage — reachable only via keyboard at 2560"><img loading="lazy" src="assets/08-coverage-2560.png" alt="Coverage dashboard captured at 2560"><figcaption><b>F-10 · Strong content, hidden door</b><span>coverage · 2560×1080</span></figcaption></figure>
-    </div>
-    <div class="rule"></div>
-  </section>
-
-  <!-- ═══ 2 · Strategies ═══ -->
-  <section class="section" id="strategies">
-    <div class="sec-head reveal"><span class="sec-num">§2</span><h2 class="sec-title">Five strategies — each with a live walkthrough</h2></div>
-    <p class="sec-sub reveal">Each card pairs the problem (finding IDs) with a schematic mockup and a concrete user journey. Every strategy is demonstrated by the <a href="#live">interactive prototype</a>.</p>
-
-    <div class="strat-grid">
-
-      <!-- S1 -->
-      <article class="strat reveal" id="s1">
-        <div class="strat__head">
-          <span class="strat__badge">S1</span><h3 class="strat__title">One shell, every screen</h3>
-          <div class="strat__meters"><span class="meter">Impact <span class="meter__bar"><i style="width:88%"></i></span></span><span class="meter">Effort <span class="meter__bar" style="--m-fill: var(--amber-500)"><i style="width:58%"></i></span></span></div>
-        </div>
-        <div class="strat__tabs seg" role="tablist" aria-label="S1 sections">
-          <button class="seg__btn" role="tab" aria-pressed="true" data-tab="s1-a">Overview</button>
-          <button class="seg__btn" role="tab" aria-pressed="false" data-tab="s1-b">Mockup</button>
-          <button class="seg__btn" role="tab" aria-pressed="false" data-tab="s1-c">Walkthrough</button>
-        </div>
-        <div class="strat__panel-wrap">
-          <div class="strat__panel" data-panel="s1-a">
-            <p class="strat__goal">Replace the single-row header with a shell that reflows by breakpoint: a labelled icon rail on desktop, a compact rail on tablet, a bottom tab bar on mobile — and a header that can never paint over navigation again.</p>
-            <div class="fixrow"><span class="overline">Fixes</span><span class="badge badge--p0">F-01</span><span class="badge badge--p0">F-02</span><span class="badge badge--p2">F-07</span><span class="overline" style="margin-left:auto">Code</span><span class="mono" style="color:var(--text-secondary)">Header.tsx · index.css</span></div>
-          </div>
-          <div class="strat__panel" data-panel="s1-b" hidden>
-            <div class="mk-wrap mk-wrap--row">
-              <div>
-                <div class="mk" style="width:400px">
-                  <div class="mk__chrome"><span class="mk__brand"></span><span class="mk__bname">DEA Web Viewer</span><span class="mk__search"></span><span class="mk__kbd"></span><span class="mk__actions"><span class="mk__act"></span><span class="mk__act"></span></span></div>
-                  <div class="mk__body">
-                    <div class="mk__rail"><span class="mk__rl">Explore</span><span class="mk__ri is-on"><i></i>Canvas</span><span class="mk__ri"><i></i>Matrix</span><span class="mk__rl">Analyze</span><span class="mk__ri"><i></i>Traceability</span><span class="mk__ri"><i></i>Coverage</span><span class="mk__rl">Apply</span><span class="mk__ri"><i></i>Catalogs</span><span class="mk__ri"><i></i>Viewpoints</span></div>
-                    <div class="mk__canvas"><div class="mk__lane ln2"><div class="mk__lanehead"><i></i><b>L2</b><span>Strategic &amp; Governance</span><em>17</em></div><div class="mk__dots"><i></i><i></i><i></i></div></div><div class="mk__lane ln3"><div class="mk__lanehead"><i></i><b>L3</b><span>Business Operating Model</span><em>21</em></div><div class="mk__dots"><i></i><i></i><i></i><i></i></div></div><div class="mk__fit">Fit <b>78%</b></div></div>
-                  </div>
-                  <div class="mk__status"><span><b>81</b> entities · <b>135</b> relationships</span></div>
-                </div>
-                <p class="mk-cap">Desktop ≥1180 — labelled rail, grouped</p>
-              </div>
-              <div>
-                <div class="mk" style="width:230px">
-                  <div class="mk__chrome"><span class="mk__brand"></span><span class="mk__bname">DEA</span><span class="mk__search"></span><span class="mk__act"></span></div>
-                  <div class="mk__body">
-                    <div class="mk__rail mk__rail--compact"><span class="mk__ri is-on"><i></i></span><span class="mk__ri"><i></i></span><span class="mk__ri"><i></i></span><span class="mk__ri"><i></i></span><span class="mk__ri"><i></i></span><span class="mk__ri"><i></i></span></div>
-                    <div class="mk__canvas"><div class="mk__lane ln3"><div class="mk__lanehead"><i></i><b>L3</b><span>Operating model</span><em>21</em></div><div class="mk__dots"><i></i><i></i><i></i></div></div><div class="mk__fit">Fit <b>64%</b></div></div>
-                  </div>
-                  <div class="mk__status"><span><b>81</b> ent · <b>135</b> rel</span></div>
-                </div>
-                <p class="mk-cap">Tablet 768–1179 — compact rail</p>
-              </div>
-              <div>
-                <div class="mk" style="width:190px">
-                  <div class="mk__chrome"><span class="mk__brand"></span><span class="mk__bname">DEA</span><span class="mk__actions" style="margin-left:auto"><span class="mk__act mk__act--on"></span><span class="mk__act"></span></span></div>
-                  <div class="mk__body"><div class="mk__canvas" style="min-height:104px"><div class="mk__lane ln3"><div class="mk__lanehead"><i></i><b>L3</b><em>21</em></div><div class="mk__dots"><i></i><i></i><i></i></div></div><div class="mk__fit">Fit <b>41%</b></div></div></div>
-                  <div class="mk__bottomnav"><span class="mk__bn"><i></i>Home</span><span class="mk__bn is-on"><i></i>Canvas</span><span class="mk__bn"><i></i>Matrix</span><span class="mk__bn"><i></i>Trace</span><span class="mk__bn"><i></i>More</span></div>
-                </div>
-                <p class="mk-cap">Mobile &lt;768 — bottom bar + More sheet</p>
-              </div>
-            </div>
-          </div>
-          <div class="strat__panel" data-panel="s1-c" hidden>
-            <ol class="walk">
-              <li>On a 1440 laptop, Emma opens the viewer. The views live in a left rail grouped <b>Explore / Analyze / Apply</b> — nothing can overlap them because navigation owns its own column. <span class="where">fixes F-01 · Header.tsx → shell component</span></li>
-              <li>She taps <b>Coverage</b> — first click, no keyboard tricks. The rail highlights; the dashboard renders. <span class="where">reaches the view hidden today</span></li>
-              <li>She narrows the window to 390 px. The rail folds into a bottom tab bar (4 views + More); the header shrinks to one 48 px row. <span class="where">fixes F-02 · breakpoint CSS</span></li>
-              <li><b>More</b> opens a sheet listing every view with descriptions; search becomes a full-screen overlay with large touch targets. <span class="where">mobile nav parity</span></li>
-              <li>The floating “Press Esc” hint is gone — every panel carries a visible ✕; keyboard hints appear only on keyboard devices. <span class="where">fixes F-07</span></li>
-            </ol>
-          </div>
-        </div>
-      </article>
-
-      <!-- S2 -->
-      <article class="strat reveal" id="s2">
-        <div class="strat__head">
-          <span class="strat__badge">S2</span><h3 class="strat__title">Show the shape first</h3>
-          <div class="strat__meters"><span class="meter">Impact <span class="meter__bar"><i style="width:88%"></i></span></span><span class="meter">Effort <span class="meter__bar" style="--m-fill: var(--amber-500)"><i style="width:34%"></i></span></span></div>
-        </div>
-        <div class="strat__tabs seg" role="tablist" aria-label="S2 sections">
-          <button class="seg__btn" role="tab" aria-pressed="true" data-tab="s2-a">Overview</button>
-          <button class="seg__btn" role="tab" aria-pressed="false" data-tab="s2-b">Mockup</button>
-          <button class="seg__btn" role="tab" aria-pressed="false" data-tab="s2-c">Walkthrough</button>
-        </div>
-        <div class="strat__panel-wrap">
-          <div class="strat__panel" data-panel="s2-a">
-            <p class="strat__goal">Every canvas computes its viewBox from content on load and on resize, then reveals detail by zoom: structure at a distance, names mid-range, attributes up close, edge labels only on demand.</p>
-            <div class="fixrow"><span class="overline">Fixes</span><span class="badge badge--p1">F-04</span><span class="badge badge--p1">F-06</span><span class="overline" style="margin-left:auto">Code</span><span class="mono" style="color:var(--text-secondary)">CanonicalSvgView · InteractiveCanvas</span></div>
-          </div>
-          <div class="strat__panel" data-panel="s2-b" hidden>
-            <div class="ladder">
-              <div class="rung"><div class="rung__canvas">
-                <div class="mk__lane ln1"><div class="mk__lanehead"><i></i><b>L1</b><em>6</em></div><div class="mk__dots"><i></i><i></i><i></i><i></i></div></div>
-                <div class="mk__lane ln2"><div class="mk__lanehead"><i></i><b>L2</b><em>17</em></div><div class="mk__dots"><i></i><i></i><i></i><i></i></div></div>
-                <div class="mk__lane ln3"><div class="mk__lanehead"><i></i><b>L3</b><em>21</em></div><div class="mk__dots"><i></i><i></i><i></i><i></i><i></i></div></div>
-              </div><div class="rung__cap"><span>Structure</span><b>&lt; 0.70×</b></div></div>
-              <div class="rung"><div class="rung__canvas">
-                <div class="mk__lane ln2"><div class="mk__lanehead"><i></i><b>L2</b><em>17</em></div><div class="mk__dots"><i></i><span class="mk__name">Strategic Objective</span><i></i><span class="mk__name">Control</span><i></i></div></div>
-                <div class="mk__lane ln3"><div class="mk__lanehead"><i></i><b>L3</b><em>21</em></div><div class="mk__dots"><i></i><span class="mk__name">Business Capability</span><i></i><span class="mk__name">Business Process</span><i></i><i></i></div></div>
-                <div class="mk__lane ln5"><div class="mk__lanehead"><i></i><b>L5</b><em>11</em></div><div class="mk__dots"><i></i><span class="mk__name">System Function</span><i></i></div></div>
-              </div><div class="rung__cap"><span>Names</span><b>0.70 – 1.35×</b></div></div>
-              <div class="rung"><div class="rung__canvas">
-                <div class="mk__ecard" style="margin-bottom:5px"><span class="tag" data-layer="L3">CAP</span><span>Business Capability</span></div>
-                <div class="mk__ecard" style="margin-bottom:5px"><span class="tag" data-layer="L3">BP</span><span>Business Process</span></div>
-                <div class="mk__ecard" style="margin-bottom:5px"><span class="tag" data-layer="L3">BO</span><span>Business Object</span></div>
-                <div class="mk__ecard"><span class="tag" data-layer="L5">APC</span><span>Application Component</span></div>
-              </div><div class="rung__cap"><span>Detail</span><b>&gt; 1.35×</b></div></div>
-            </div>
-            <div class="fitpair" style="margin-top: var(--space-5)">
-              <div>
-                <div class="mk mk--void" style="width:280px">
-                  <div class="mk__chrome"><span class="mk__brand"></span><span class="mk__bname">Today</span></div>
-                  <div class="mk__canvas" style="min-height:120px; display:flex; flex-direction:column; justify-content:flex-end; align-items:center"><span class="mk__offchip">100 % · diagram off-screen</span><span class="mk__sliver" style="margin-top:6px"></span></div>
-                </div>
-                <p class="mk-cap">Before — F-04, the white void</p>
-              </div>
-              <div>
-                <div class="mk" style="width:280px">
-                  <div class="mk__chrome"><span class="mk__brand"></span><span class="mk__bname">Proposed</span></div>
-                  <div class="mk__canvas"><div class="mk__lane ln1"><div class="mk__lanehead"><i></i><b>L1</b><em>6</em></div><div class="mk__dots"><i></i><i></i><i></i></div></div><div class="mk__lane ln3"><div class="mk__lanehead"><i></i><b>L3</b><em>21</em></div><div class="mk__dots"><i></i><i></i><i></i><i></i></div></div><div class="mk__lane ln5"><div class="mk__lanehead"><i></i><b>L5</b><em>11</em></div><div class="mk__dots"><i></i><i></i></div></div><div class="mk__fit">Fit <b>78%</b> · + − ⟲</div></div>
-                </div>
-                <p class="mk-cap">After — fit-on-load, minimap, zoom affordances</p>
-              </div>
-            </div>
-          </div>
-          <div class="strat__panel" data-panel="s2-c" hidden>
-            <ol class="walk">
-              <li>Emma opens the viewer. Instead of a white void, the entire metamodel fits the viewport — six lane bands, 81 entities, edges without text. She sees the <em>shape</em> before touching anything. <span class="where">fixes F-04 · viewBox = content bbox on load + resize</span></li>
-              <li>Zoom out: bands and dots only. Zoom to ~1×: names fade in. Past 1.35×: status, building blocks and in/out counts appear. Detail arrives as she earns it. <span class="where">fixes F-06 · semantic zoom tiers</span></li>
-              <li>She hovers an edge: only that edge lights up, with its label and multiplicity in a single chip. The always-on label soup is gone. <span class="where">fixes F-06 · hover-scoped labels</span></li>
-              <li>She resizes to half-screen: the canvas refits automatically — same on a tablet in portrait. <span class="where">responsive refit on ResizeObserver</span></li>
-              <li>On mobile, one finger pans, pinch zooms; below 0.70× the canvas switches to the structure tier automatically. <span class="where">touch + tier coupling</span></li>
-            </ol>
-          </div>
-        </div>
-      </article>
-
-      <!-- S3 -->
-      <article class="strat reveal" id="s3">
-        <div class="strat__head">
-          <span class="strat__badge">S3</span><h3 class="strat__title">Never a dead end</h3>
-          <div class="strat__meters"><span class="meter">Impact <span class="meter__bar"><i style="width:66%"></i></span></span><span class="meter">Effort <span class="meter__bar" style="--m-fill: var(--amber-500)"><i style="width:34%"></i></span></span></div>
-        </div>
-        <div class="strat__tabs seg" role="tablist" aria-label="S3 sections">
-          <button class="seg__btn" role="tab" aria-pressed="true" data-tab="s3-a">Overview</button>
-          <button class="seg__btn" role="tab" aria-pressed="false" data-tab="s3-b">Mockup</button>
-          <button class="seg__btn" role="tab" aria-pressed="false" data-tab="s3-c">Walkthrough</button>
-        </div>
-        <div class="strat__panel-wrap">
-          <div class="strat__panel" data-panel="s3-a">
-            <p class="strat__goal">Every first-run and empty state offers a next action: a landing overview with guided starts, traceability presets with known-good pairs, and empty states written as invitations.</p>
-            <div class="fixrow"><span class="overline">Fixes</span><span class="badge badge--p1">F-05</span><span class="badge badge--p1">F-04</span><span class="overline" style="margin-left:auto">Code</span><span class="mono" style="color:var(--text-secondary)">TraceabilityPathFinder · new Overview</span></div>
-          </div>
-          <div class="strat__panel" data-panel="s3-b" hidden>
-            <div class="starts" style="max-width:720px; margin:0 auto">
-              <span class="starts__t"><span class="starts__ic"><i class="ico" data-icon="search"></i></span><b>Find an entity</b><span>Names, aliases and descriptions</span></span>
-              <span class="starts__t"><span class="starts__ic"><i class="ico" data-icon="target"></i></span><b>OpenDEA Core</b><span>The 9 anchor entities</span></span>
-              <span class="starts__t"><span class="starts__ic"><i class="ico" data-icon="route"></i></span><b>Trace a path</b><span>Objective → application component</span></span>
-              <span class="starts__t"><span class="starts__ic"><i class="ico" data-icon="users"></i></span><b>Pick a viewpoint</b><span>7 persona scopes</span></span>
-            </div>
-            <p class="mk-cap" style="margin: var(--space-3) 0 var(--space-5)">Landing = fitted canvas + one row of guided starts</p>
-            <div class="pathstrip" style="max-width:760px; margin:0 auto">
-              <span class="pchip" data-layer="L2"><span class="mono">SO</span>Strategic Objective</span><span class="parr"><i class="ico" data-icon="arrow-right"></i><small>drives</small></span>
-              <span class="pchip" data-layer="L2"><span class="mono">II</span>Investment Initiative</span><span class="parr"><i class="ico" data-icon="arrow-right"></i><small>funds</small></span>
-              <span class="pchip" data-layer="L3"><span class="mono">CAP</span>Business Capability</span><span class="parr"><i class="ico" data-icon="arrow-right"></i><small>implemented by</small></span>
-              <span class="pchip" data-layer="L3"><span class="mono">BP</span>Business Process</span><span class="parr"><i class="ico" data-icon="arrow-right"></i><small>automated by</small></span>
-              <span class="pchip" data-layer="L5"><span class="mono">APC</span>Application Component</span>
-            </div>
-            <p class="mk-cap">Preset “Objective to application” — a real path from the synced model, 5 hops</p>
-            <div class="pathstrip" style="max-width:760px; margin: var(--space-3) auto 0">
-              <span class="chip chip--static" style="--dot: var(--warning-solid)"><span class="chip__dot"></span>No path CA → THR</span>
-              <span style="color:var(--text-tertiary); font-size: var(--text-sm)">closest connectable pairs:</span>
-              <span class="pchip" data-layer="L3"><span class="mono">BO</span>Business Object</span>
-              <span class="pchip" data-layer="L4"><span class="mono">DE</span>Data Entity</span>
-              <span class="pchip" data-layer="L4"><span class="mono">INF</span>Information</span>
-            </div>
-            <p class="mk-cap">Helpful empty state — suggestions instead of “No paths found”</p>
-          </div>
-          <div class="strat__panel" data-panel="s3-c" hidden>
-            <ol class="walk">
-              <li>Emma lands on the overview: fitted model behind, four guided starts in front. She taps <b>Trace a path</b>. <span class="where">fixes the F-04 first impression with action</span></li>
-              <li>Traceability opens with the preset applied — source and target pre-filled from a known-good pair. Success on the first try. <span class="where">fixes F-05</span></li>
-              <li>She experiments with an unconnected pair. The empty state offers the reverse path, one-hop alternatives and shared descendants — each one tap away. <span class="where">helpful empties</span></li>
-              <li>Each path chip deep-links into the canvas with the entity selected and the path edges highlighted — a trace becomes a tour. <span class="where">pairs with S4</span></li>
-            </ol>
-          </div>
-        </div>
-      </article>
-
-      <!-- S4 -->
-      <article class="strat reveal" id="s4">
-        <div class="strat__head">
-          <span class="strat__badge">S4</span><h3 class="strat__title">One inspection loop</h3>
-          <div class="strat__meters"><span class="meter">Impact <span class="meter__bar"><i style="width:66%"></i></span></span><span class="meter">Effort <span class="meter__bar" style="--m-fill: var(--amber-500)"><i style="width:58%"></i></span></span></div>
-        </div>
-        <div class="strat__tabs seg" role="tablist" aria-label="S4 sections">
-          <button class="seg__btn" role="tab" aria-pressed="true" data-tab="s4-a">Overview</button>
-          <button class="seg__btn" role="tab" aria-pressed="false" data-tab="s4-b">Mockup</button>
-          <button class="seg__btn" role="tab" aria-pressed="false" data-tab="s4-c">Walkthrough</button>
-        </div>
-        <div class="strat__panel-wrap">
-          <div class="strat__panel" data-panel="s4-a">
-            <p class="strat__goal">A single inspector serves every view and every device: right drawer on desktop, drag-handle bottom sheet on mobile, with consistent tabs (Overview / Relations / Impact / Catalog) and “continue in…” actions that keep context when switching views.</p>
-            <div class="fixrow"><span class="overline">Fixes</span><span class="badge badge--p2">F-07</span><span class="badge badge--p2">F-08</span><span class="overline" style="margin-left:auto">Code</span><span class="mono" style="color:var(--text-secondary)">EntityDrawer.tsx → Inspector</span></div>
-          </div>
-          <div class="strat__panel" data-panel="s4-b" hidden>
-            <div class="ins-mock">
-              <div>
-                <div class="ins-stage">
-                  <div class="mk__lane ln3" style="left:14px; top:14px; right:150px"><div class="mk__lanehead"><i></i><b>L3</b><em>21</em></div><div class="mk__dots"><i></i><i class="mk__pulse" style="color: var(--layer-3)"></i><i></i></div></div>
-                  <div class="mk__lane ln4" style="left:14px; bottom:14px; right:150px"><div class="mk__lanehead"><i></i><b>L4</b><em>12</em></div><div class="mk__dots"><i></i><i></i></div></div>
-                  <div class="ins-drawer">
-                    <div class="ins-drawer__top"><span class="tag" data-layer="L3">CAP</span><b>Business Capability</b><span style="color:var(--text-tertiary)">✕</span></div>
-                    <div class="ins-tabs"><span class="on">Overview</span><span>Relations</span><span>Impact</span><span>Catalog</span></div>
-                    <div class="ins-row"><i style="background: var(--trace-up)"></i>2 upstream drivers</div>
-                    <div class="ins-row"><i style="background: var(--trace-down)"></i>5 downstream consumers</div>
-                    <div class="ins-row"><i style="background: var(--brand-ring)"></i>Realises 4 components</div>
-                    <div class="ins-foot"><span class="pri">Trace impact</span><span class="sec">In Matrix</span></div>
-                  </div>
-                </div>
-                <p class="mk-cap">Desktop — overlay drawer with matching colour legend</p>
-              </div>
-              <div>
-                <div class="sheet-mock">
-                  <div class="sheet-mock__grab"></div>
-                  <div class="sheet-mock__head"><span class="tag" data-layer="L3">CAP</span><b>Business Capability</b><span style="color:var(--text-tertiary)">✕</span></div>
-                  <div class="sheet-mock__rows">
-                    <div class="ins-row"><i style="background: var(--trace-up)"></i>2 upstream · <i style="background: var(--trace-down); margin-left:4px"></i>5 downstream</div>
-                    <div class="ins-row" style="justify-content:center; gap:8px"><span class="mono" style="color:var(--brand)">Trace</span>·<span class="mono">Matrix</span>·<span class="mono">Catalog ↗</span></div>
-                  </div>
-                  <div class="sheet-mock__foot"><span class="pri" style="background:var(--brand); color:var(--on-brand); border-radius:6px">Trace impact</span><span class="sec" style="box-shadow: inset 0 0 0 1px var(--border-default); color:var(--text-secondary); border-radius:6px">Copy link</span></div>
-                </div>
-                <p class="mk-cap">Mobile — bottom sheet, drag to expand / dismiss</p>
-              </div>
-            </div>
-          </div>
-          <div class="strat__panel" data-panel="s4-c" hidden>
-            <ol class="walk">
-              <li>Emma clicks <b>Business Capability</b> on the canvas. The drawer opens with an impact legend that matches the canvas colours — amber upstream, teal downstream. No hunting for a legend. <span class="where">fixes F-08 (consistency)</span></li>
-              <li><b>Impact</b> runs the BFS trace; the canvas highlights and the drawer lists counts per hop. <span class="where">replaces the per-canvas toggle</span></li>
-              <li><b>In Matrix</b> opens the matrix at this entity’s row/column pair — context survives the jump. <span class="where">“continue in…” everywhere</span></li>
-              <li>On her phone, the same tap opens a bottom sheet: peek shows title + counts, a drag expands the full inspector. <span class="where">mobile parity</span></li>
-              <li>The floating Esc hint no longer exists — ✕ and drag-dismiss are the closers. <span class="where">fixes F-07</span></li>
-            </ol>
-          </div>
-        </div>
-      </article>
-
-      <!-- S5 -->
-      <article class="strat reveal" id="s5">
-        <div class="strat__head">
-          <span class="strat__badge">S5</span><h3 class="strat__title">URLs that work, personas that travel</h3>
-          <div class="strat__meters"><span class="meter">Impact <span class="meter__bar"><i style="width:88%"></i></span></span><span class="meter">Effort <span class="meter__bar" style="--m-fill: var(--amber-500)"><i style="width:34%"></i></span></span></div>
-        </div>
-        <div class="strat__tabs seg" role="tablist" aria-label="S5 sections">
-          <button class="seg__btn" role="tab" aria-pressed="true" data-tab="s5-a">Overview</button>
-          <button class="seg__btn" role="tab" aria-pressed="false" data-tab="s5-b">Mockup</button>
-          <button class="seg__btn" role="tab" aria-pressed="false" data-tab="s5-c">Walkthrough</button>
-        </div>
-        <div class="strat__panel-wrap">
-          <div class="strat__panel" data-panel="s5-a">
-            <p class="strat__goal">Make the URL a trustworthy state container (fix the <code class="mono">?view=</code> hydration bug first), then promote Viewpoints to previewable persona landing pages with one-tap sharing.</p>
-            <div class="fixrow"><span class="overline">Fixes</span><span class="badge badge--p0">F-03</span><span class="badge badge--p2">F-10</span><span class="overline" style="margin-left:auto">Code</span><span class="mono" style="color:var(--text-secondary)">App.tsx:65 · url-state · ViewpointGenerator</span></div>
-          </div>
-          <div class="strat__panel" data-panel="s5-b" hidden>
-            <div class="vp-mocks">
-              <div class="vp-m"><span class="vp-m__aud">Technology leadership</span><span class="vp-m__name">CTO</span><div class="vp-m__scope"><i style="flex:2; background: var(--layer-4)"></i><i style="flex:3; background: var(--layer-5)"></i><i style="flex:1; background: var(--layer-3)"></i></div><span class="vp-m__meta"><b>2</b> entities · L4, L5, L3 · Technology</span><div class="vp-m__acts"><span class="pri">Apply</span><span class="sec">Copy link</span></div></div>
-              <div class="vp-m"><span class="vp-m__aud">Process &amp; capability design</span><span class="vp-m__name">Business Analyst</span><div class="vp-m__scope"><i style="flex:1; background: var(--layer-1)"></i><i style="flex:2; background: var(--layer-2)"></i><i style="flex:3; background: var(--layer-3)"></i></div><span class="vp-m__meta"><b>11</b> entities · L1–L3 · Business</span><div class="vp-m__acts"><span class="pri">Apply</span><span class="sec">Copy link</span></div></div>
-              <div class="vp-m"><span class="vp-m__aud">Anyone learning the metamodel</span><span class="vp-m__name">OpenDEA Core</span><div class="vp-m__scope"><i style="flex:1; background: var(--layer-1)"></i><i style="flex:1; background: var(--layer-2)"></i><i style="flex:1; background: var(--layer-3)"></i><i style="flex:1; background: var(--layer-4)"></i><i style="flex:1; background: var(--layer-5)"></i></div><span class="vp-m__meta"><b>8</b> entities · all layers · Core</span><div class="vp-m__acts"><span class="pri">Apply</span><span class="sec">Copy link</span></div></div>
-            </div>
-            <div class="urlpill"><i class="ico" data-icon="link"></i><span>…/prototype.html<b>?entity=CAP&amp;trace=1&amp;tab=impact</b></span><i class="ico" data-icon="copy" style="margin-left:auto; color: var(--text-tertiary)"></i></div>
-            <p class="mk-cap">Scope bars preview each persona · copy-link URLs actually restore state once F-03 is fixed</p>
-          </div>
-          <div class="strat__panel" data-panel="s5-c" hidden>
-            <ol class="walk">
-              <li>Emma filters to L2 + L4, selects an entity, hits <b>Copy link</b>. A colleague lands on the <em>same view, filters and selection</em> — today they’d land on the default screen with the URL silently rewritten. <span class="where">fixes F-03</span></li>
-              <li>She opens <b>Viewpoints</b> — one click from the rail (S1). Cards preview each persona’s scope, so choosing is visual. <span class="where">fixes F-10’s “strong content, hidden door”</span></li>
-              <li>Applying <b>Business Analyst</b> snaps layers + membership, updates the URL, and re-ranks the guided starts for her persona. <span class="where">persona-aware landing</span></li>
-              <li>She pastes a viewpoint link into the team wiki with <code class="mono">?embed=1</code>: chrome-less canvas with a tiny attribution bar. <span class="where">embed mode</span></li>
-            </ol>
-          </div>
-        </div>
-      </article>
-    </div>
-    <div class="rule"></div>
-  </section>
-
-  <!-- ═══ 3 · Responsive ═══ -->
-  <section class="section" id="responsive">
-    <div class="sec-head reveal"><span class="sec-num">§3</span><h2 class="sec-title">Responsive blueprint — the contract</h2></div>
-    <p class="sec-sub reveal">The acceptance checklist for “works as responsive web design”. Switch the device to see each shell; the full component contract follows.</p>
-    <div class="bp-explorer reveal">
-      <div class="bp-stage">
-        <div class="seg" role="group" aria-label="Choose a breakpoint" id="bpSeg">
-          <button class="seg__btn" aria-pressed="true" data-bp="mobile"><i class="ico" data-icon="smartphone"></i>Mobile · 390</button>
-          <button class="seg__btn" aria-pressed="false" data-bp="tablet"><i class="ico" data-icon="tablet"></i>Tablet · 834</button>
-          <button class="seg__btn" aria-pressed="false" data-bp="desktop"><i class="ico" data-icon="monitor"></i>Desktop · 1440</button>
-        </div>
-        <div class="bp-frame" data-frame="mobile">
-          <div class="mk" style="width:230px; margin:0 auto">
-            <div class="mk__chrome"><span class="mk__brand"></span><span class="mk__bname">DEA</span><span class="mk__actions" style="margin-left:auto"><span class="mk__act mk__act--on"></span><span class="mk__act"></span></span></div>
-            <div class="mk__body"><div class="mk__canvas" style="min-height:96px"><div class="mk__lane ln3"><div class="mk__lanehead"><i></i><b>L3</b><em>21</em></div><div class="mk__dots"><i></i><i></i><i></i></div></div><div class="mk__fit">Fit <b>41%</b></div></div></div>
-            <div class="mk__bottomnav"><span class="mk__bn"><i></i>Home</span><span class="mk__bn is-on"><i></i>Canvas</span><span class="mk__bn"><i></i>Matrix</span><span class="mk__bn"><i></i>Trace</span><span class="mk__bn"><i></i>More</span></div>
-          </div>
-        </div>
-        <div class="bp-frame" data-frame="tablet" hidden>
-          <div class="mk" style="width:420px; margin:0 auto">
-            <div class="mk__chrome"><span class="mk__brand"></span><span class="mk__bname">DEA</span><span class="mk__search"></span><span class="mk__act"></span></div>
-            <div class="mk__body">
-              <div class="mk__rail mk__rail--compact"><span class="mk__ri is-on"><i></i></span><span class="mk__ri"><i></i></span><span class="mk__ri"><i></i></span><span class="mk__ri"><i></i></span><span class="mk__ri"><i></i></span><span class="mk__ri"><i></i></span></div>
-              <div class="mk__canvas" style="min-height:110px"><div class="mk__lane ln2"><div class="mk__lanehead"><i></i><b>L2</b><span>Strategic &amp; Governance</span><em>17</em></div><div class="mk__dots"><i></i><i></i><i></i></div></div><div class="mk__lane ln3"><div class="mk__lanehead"><i></i><b>L3</b><span>Business Operating Model</span><em>21</em></div><div class="mk__dots"><i></i><i></i><i></i><i></i></div></div><div class="mk__fit">Fit <b>64%</b></div></div>
-            </div>
-            <div class="mk__status"><span><b>81</b> ent · <b>135</b> rel</span></div>
-          </div>
-        </div>
-        <div class="bp-frame" data-frame="desktop" hidden>
-          <div class="mk" style="width:100%; max-width:560px; margin:0 auto">
-            <div class="mk__chrome"><span class="mk__brand"></span><span class="mk__bname">DEA Web Viewer</span><span class="mk__search"></span><span class="mk__kbd"></span><span class="mk__actions"><span class="mk__act mk__act--on"></span><span class="mk__act"></span></span></div>
-            <div class="mk__body">
-              <div class="mk__rail"><span class="mk__rl">Explore</span><span class="mk__ri is-on"><i></i>Canvas</span><span class="mk__ri"><i></i>Matrix</span><span class="mk__rl">Analyze</span><span class="mk__ri"><i></i>Traceability</span><span class="mk__ri"><i></i>Coverage</span><span class="mk__rl">Apply</span><span class="mk__ri"><i></i>Catalogs</span><span class="mk__ri"><i></i>Viewpoints</span></div>
-              <div class="mk__canvas" style="min-height:130px"><div class="mk__lane ln1"><div class="mk__lanehead"><i></i><b>L1</b><span>Ecosystem &amp; Value Network</span><em>6</em></div><div class="mk__dots"><i></i><i></i><i></i></div></div><div class="mk__lane ln3"><div class="mk__lanehead"><i></i><b>L3</b><span>Business Operating Model</span><em>21</em></div><div class="mk__dots"><i></i><i></i><i></i><i></i></div></div><div class="mk__fit">Fit <b>78%</b></div></div>
-            </div>
-            <div class="mk__status"><span><b>81</b> entities · <b>135</b> relationships</span></div>
-          </div>
-        </div>
-        <div class="bp-spec" id="bpSpec" aria-live="polite"></div>
-      </div>
-      <div class="tscroll">
-        <table class="table" id="bpTable">
-          <thead><tr><th>Component</th><th>Mobile &lt;768</th><th>Tablet 768–1179</th><th>Desktop ≥1180</th></tr></thead>
-          <tbody>
-            <tr data-bp="mobile"><td><b>Navigation</b></td><td><b>Bottom tab bar</b> (4 + More sheet)</td><td>Icon rail; expandable overlay with labels</td><td><b>Labelled rail</b>, grouped Explore / Analyze / Apply</td></tr>
-            <tr data-bp="mobile"><td><b>Header</b></td><td>One 48 px row: brand · search icon · actions</td><td>Brand · inline search · overflow</td><td>Brand · full search · Export / Share / Help</td></tr>
-            <tr data-bp="mobile"><td><b>Search</b></td><td>Full-screen overlay, ≥44 px rows</td><td>Inline field</td><td>Inline field + ⌘K palette</td></tr>
-            <tr data-bp="mobile"><td><b>Filters</b></td><td><b>Filters</b> button + active-count badge → sheet</td><td>Scrollable chip rows</td><td>Full chip rows + scope menu</td></tr>
-            <tr data-bp="mobile"><td><b>Canvas</b></td><td>Fit-on-load · pinch zoom · structure tier &lt;0.70×</td><td>Fit-on-load · toolbar top-right</td><td>Fit-on-load · minimap · hover edge labels</td></tr>
-            <tr data-bp="mobile"><td><b>Matrix</b></td><td>Sticky first column, horizontal scroll with fade hint</td><td>Sticky first column</td><td>Full table + cell detail card</td></tr>
-            <tr data-bp="mobile"><td><b>Entity inspector</b></td><td><b>Bottom sheet</b> — drag peek → full</td><td>Right drawer 320 px</td><td>Overlay drawer 384 px</td></tr>
-            <tr data-bp="mobile"><td><b>Touch targets</b></td><td colspan="3">≥44 px on coarse pointers; keyboard hints hidden on touch (pointer:coarse)</td></tr>
-            <tr data-bp="mobile"><td><b>Deep links</b></td><td colspan="3">All widths: URL restores view, selection, trace, filters, zoom and dialogs — sharing = state</td></tr>
-          </tbody>
-        </table>
-        <div class="callout reveal" style="background: var(--warning-soft); box-shadow: inset 0 0 0 1px var(--warning-line)">
-          <i class="ico" data-icon="circle-help" style="color: var(--warning-ink)"></i>
-          <span><b style="color: var(--warning-ink)">Non-negotiables:</b> 7/7 views clickable at every width from 360 px to 2560 px · no horizontal page scroll on mobile · every canvas fits its content on load · touch targets ≥44 px · the URL never lies about the state it will restore.</span>
+        <div class="hero-visual" aria-label="Five architecture layers with the ECF shown as an independent classification framework">
+          <div class="visual-heading"><span>THE OPENDEA MODEL</span><span class="live-dot">SOURCE-LED</span></div>
+          <ol class="layer-stack">
+            <li class="layer-row layer-1"><span class="layer-code">L1</span><span>Ecosystem &amp; Value Network</span><span class="layer-index">01</span></li>
+            <li class="layer-row layer-2"><span class="layer-code">L2</span><span>Strategic &amp; Governance</span><span class="layer-index">02</span></li>
+            <li class="layer-row layer-3"><span class="layer-code">L3</span><span>Business Operating Model</span><span class="layer-index">03</span></li>
+            <li class="layer-row layer-4"><span class="layer-code">L4</span><span>Digital &amp; Intelligence</span><span class="layer-index">04</span></li>
+            <li class="layer-row layer-5"><span class="layer-code">L5</span><span>Technology &amp; Execution</span><span class="layer-index">05</span></li>
+          </ol>
+          <div class="ecf-strip"><span class="ecf-symbol" aria-hidden="true">7×7</span><span><strong>Enterprise Concept Framework</strong><small>Orthogonal classification context</small></span><span class="orthogonal-tag">SEPARATE</span></div>
+          <p class="visual-footnote">Architecture layers describe the model. Repository tiers describe where source projects sit in the ecosystem.</p>
         </div>
       </div>
-    </div>
-    <div class="rule"></div>
-  </section>
+      <div class="container hero-proof" aria-live="polite">
+        <div><strong id="inventory-reference-count">—</strong><span>graph-declared catalog references</span></div>
+        <div><strong id="inventory-generated-at">Loading inventory</strong><span>latest repository reconciliation</span></div>
+        <a href="#catalogs">View inventory evidence <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
 
-  <!-- ═══ 4 · Design system ═══ -->
-  <section class="section" id="system">
-    <div class="sec-head reveal"><span class="sec-num">§4</span><h2 class="sec-title">The design system — one source of truth</h2></div>
-    <p class="sec-sub reveal">Every colour, size and duration on this page and in the prototype resolves to a token in <code class="mono"><a href="tokens.css">tokens.css</a></code>. Components consume <em>semantic</em> roles — never raw hex, never magic numbers. This page is rendered with the same kit, so what you see here is what the product uses.</p>
-    <div class="sys-grid">
-      <div class="sys-card reveal">
-        <h3>Semantic colour</h3>
-        <div class="sw-grid">
-          <span class="sw"><i style="--sw-c:#FFFFFF"></i><b>canvas</b><code>#FFFFFF</code></span>
-          <span class="sw"><i style="--sw-c:#F7F9FA"></i><b>app</b><code>#F7F9FA</code></span>
-          <span class="sw"><i style="--sw-c:#F0F3F5"></i><b>sunken</b><code>#F0F3F5</code></span>
-          <span class="sw"><i style="--sw-c:#141C23"></i><b>inverse</b><code>#141C23</code></span>
-          <span class="sw"><i style="--sw-c:#0F766E"></i><b>brand</b><code>#0F766E</code></span>
-          <span class="sw"><i style="--sw-c:#141C23"></i><b>text-1</b><code>#141C23</code></span>
-          <span class="sw"><i style="--sw-c:#55636E"></i><b>text-2</b><code>#55636E</code></span>
-          <span class="sw"><i style="--sw-c:#66757F"></i><b>text-3</b><code>#66757F</code></span>
-          <span class="sw"><i style="--sw-c:#15803D"></i><b>success</b><code>#15803D</code></span>
-          <span class="sw"><i style="--sw-c:#B45309"></i><b>warning</b><code>#B45309</code></span>
-          <span class="sw"><i style="--sw-c:#B42318"></i><b>danger</b><code>#B42318</code></span>
-          <span class="sw"><i style="--sw-c:#1D4ED8"></i><b>info</b><code>#1D4ED8</code></span>
+    <section class="section" id="architecture" aria-labelledby="architecture-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">01 / Architecture</p><h2 id="architecture-title">Five layers. One model.</h2></div>
+          <p>The root architecture model defines the layers and their semantics. ECF adds a separate coordinate system for classifying concepts across domains and stages.</p>
         </div>
-        <p class="sys-note">Layer hues and inks come from the metamodel’s own published palette (<code class="mono">color / dark_color</code> in entity-graph.json) — the viewer consumes the model’s identity rather than inventing one.</p>
-        <div class="sw-grid" style="margin-top: var(--space-3)">
-          <span class="sw"><i style="--sw-c:#2DD4BF"></i><b>L1</b><code>#2DD4BF</code></span>
-          <span class="sw"><i style="--sw-c:#FBBF24"></i><b>L2</b><code>#FBBF24</code></span>
-          <span class="sw"><i style="--sw-c:#38BDF8"></i><b>L3</b><code>#38BDF8</code></span>
-          <span class="sw"><i style="--sw-c:#A78BFA"></i><b>L4</b><code>#A78BFA</code></span>
-          <span class="sw"><i style="--sw-c:#FB7185"></i><b>L5</b><code>#FB7185</code></span>
-          <span class="sw"><i style="--sw-c:#9CA3AF"></i><b>L6</b><code>#9CA3AF</code></span>
+        <div class="architecture-grid">
+          <article class="architecture-card layer-card-1"><span class="big-layer-code">L1</span><div><h3>Ecosystem &amp; Value Network</h3><p>External actors, partnerships, and the exchange of value around an enterprise.</p></div></article>
+          <article class="architecture-card layer-card-2"><span class="big-layer-code">L2</span><div><h3>Strategic &amp; Governance</h3><p>Intent, direction, decisions, and the rules that guide the enterprise.</p></div></article>
+          <article class="architecture-card layer-card-3"><span class="big-layer-code">L3</span><div><h3>Business Operating Model</h3><p>Capabilities, services, processes, and the information they use.</p></div></article>
+          <article class="architecture-card layer-card-4"><span class="big-layer-code">L4</span><div><h3>Digital &amp; Intelligence</h3><p>Data, applications, and digital intelligence that enable operations.</p></div></article>
+          <article class="architecture-card layer-card-5"><span class="big-layer-code">L5</span><div><h3>Technology &amp; Execution</h3><p>Technology components and infrastructure that realize the architecture.</p></div></article>
+          <article class="architecture-card ecf-card"><span class="big-layer-code ecf-code">7×7</span><div><p class="card-kicker">ORTHOGONAL FRAMEWORK</p><h3>Enterprise Concept Framework</h3><p>ECF contextualizes concepts through Domain × Stage coordinates. It is not an architecture layer or a repository tier.</p><a href="https://github.com/technehub-labs/dea-metaframework" target="_blank" rel="noopener noreferrer">Explore ECF source ↗</a></div></article>
+        </div>
+        <div class="source-bar"><span class="source-bar-label">Normative source</span><a href="https://github.com/technehub-labs/dea-architecture-framework" target="_blank" rel="noopener noreferrer">technehub-labs/dea-architecture-framework</a><span>Layers, building blocks, entity allocation, and relationships.</span></div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="relationships" aria-labelledby="relationships-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">02 / Relationships</p><h2 id="relationships-title">Trace the links in the model.</h2></div>
+          <p>Relationship types and endpoints belong to the root architecture model. The DEA Web Viewer makes those source-defined links explorable; this portal does not redefine them.</p>
+        </div>
+        <div class="relationship-card">
+          <div class="relationship-stat"><strong id="relationship-count">—</strong><span>relationships in the published viewer graph</span></div>
+          <div class="relationship-copy"><p>The count is sourced from the generated inventory's viewer graph and shown with its source commit. Use the viewer to follow relationships between architecture entities.</p><a class="button button-primary" href="https://technehub-labs.github.io/dea-web-viewer/" target="_blank" rel="noopener noreferrer">Explore model relationships <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div class="source-bar"><span class="source-bar-label">Relationship authority</span><a href="https://github.com/technehub-labs/dea-architecture-framework" target="_blank" rel="noopener noreferrer">dea-architecture-framework</a><span>Definitions live in the root model; the viewer graph is a derived publication.</span></div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="foundations" aria-labelledby="foundations-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">03 / Foundations</p><h2 id="foundations-title">Sources own their meaning.</h2></div>
+          <p>Each repository has a defined authority. The portal links to those sources and keeps derived publications visibly separate.</p>
+        </div>
+        <div class="foundation-grid">
+          <a class="foundation-card" href="https://github.com/technehub-labs/dea-architecture-framework" target="_blank" rel="noopener noreferrer">
+            <span class="foundation-type">ROOT MODEL · T0</span><h3>Architecture framework</h3><p>Defines OpenDEA's architecture layers, building blocks, entity allocations, and relationships.</p><span class="card-link">Open source repository ↗</span>
+          </a>
+          <a class="foundation-card" href="https://github.com/technehub-labs/dea-metamodel" target="_blank" rel="noopener noreferrer">
+            <span class="foundation-type">CANONICAL SEMANTICS · T1</span><h3>DEA metamodel</h3><p>Owns formal entity and relationship definitions, schemas, specifications, and conformance material.</p><span class="card-link">Open source repository ↗</span>
+          </a>
+          <a class="foundation-card" href="https://github.com/technehub-labs/dea-concepts-model" target="_blank" rel="noopener noreferrer">
+            <span class="foundation-type">GOVERNED CONCEPTS · T1</span><h3>Concepts model</h3><p>Publishes governed concept definitions and their verified links to the architecture and ECF.</p><span class="card-link">Open source repository ↗</span>
+          </a>
+          <a class="foundation-card" href="https://github.com/technehub-labs/dea-metaframework" target="_blank" rel="noopener noreferrer">
+            <span class="foundation-type">ECF · ORTHOGONAL</span><h3>Enterprise Concept Framework</h3><p>Owns the 7×7 Domain × Stage coordinate system used as classification context.</p><span class="card-link">Open source repository ↗</span>
+          </a>
+        </div>
+        <p class="derived-note"><span class="derived-mark" aria-hidden="true">↗</span><span><strong>Published viewer artefacts are derived.</strong> The published graph and diagram consumed by the viewer are useful evidence, with provenance back to their owning model.</span><a href="https://github.com/technehub-labs/technehub-labs.github.io/tree/main/metamodel" target="_blank" rel="noopener noreferrer">View publication source ↗</a></p>
+      </div>
+    </section>
+
+    <section class="section" id="repositories" aria-labelledby="repositories-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">04 / Repository ecosystem</p><h2 id="repositories-title">Follow the source stack.</h2></div>
+          <p>Tiers describe repository roles. They do not change the five architecture layers. The ECF remains an independent framework.</p>
+        </div>
+        <div class="tier-grid">
+          <article class="tier-card"><span class="tier-code">T0</span><div><h3>Root architecture model</h3><p>The normative OpenDEAM model and its allocation rules.</p><a href="https://github.com/technehub-labs/dea-architecture-framework" target="_blank" rel="noopener noreferrer">dea-architecture-framework ↗</a></div></article>
+          <article class="tier-card"><span class="tier-code">T1</span><div><h3>Foundations and metamodel</h3><p>Canonical semantics, concepts, schemas, and the ECF framework.</p><a href="#foundations">View foundational sources ↓</a></div></article>
+          <article class="tier-card"><span class="tier-code">T2</span><div><h3>Reference catalogs</h3><p>Catalog repositories own their content, status, and model allocations.</p><a href="#catalogs">Browse reconciled catalogs ↓</a></div></article>
+          <article class="tier-card"><span class="tier-code">T3</span><div><h3>Tooling and applications</h3><p>Viewers and tools consume published model artefacts.</p><a href="https://github.com/technehub-labs/dea-web-viewer" target="_blank" rel="noopener noreferrer">dea-web-viewer ↗</a></div></article>
+        </div>
+        <div class="tier-callout"><span class="tier-callout-icon" aria-hidden="true">7×7</span><p><strong>ECF is orthogonal to T0–T3.</strong> It provides classification context rather than occupying a repository tier or architecture layer.</p><a href="https://github.com/technehub-labs/dea-metaframework" target="_blank" rel="noopener noreferrer">ECF authority ↗</a></div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="catalogs" aria-labelledby="catalogs-title">
+      <div class="container">
+        <div class="section-heading inventory-heading">
+          <div><p class="eyebrow">05 / Repository inventory</p><h2 id="catalogs-title">Catalogs, with evidence.</h2></div>
+          <div><p>This generated inventory reconciles graph-declared catalog references with public repositories and owner-maintained pointer files. It reports identity and pin discrepancies; it does not claim semantic conformance.</p><div class="report-actions"><a class="report-link" href="data/reconciliation/repository-inventory.json">Download inventory JSON ↓</a><a class="report-link" href="data/reconciliation/repository-reconciliation.md">Read reconciliation report ↓</a><a class="report-link" href="https://github.com/OpenDEA/opendea.github.io/actions/workflows/reconcile-repositories.yml" target="_blank" rel="noopener noreferrer">Refresh workflow ↗</a></div></div>
+        </div>
+        <div class="inventory-summary" id="inventory-summary" aria-live="polite">
+          <div class="summary-card"><span>Graph references</span><strong id="summary-references">—</strong></div>
+          <div class="summary-card"><span>Canonical repositories present</span><strong id="summary-present">—</strong></div>
+          <div class="summary-card"><span>Pointer files parsed</span><strong id="summary-pointers">—</strong></div>
+          <div class="summary-card summary-card-alert"><span>Allocation pins differ</span><strong id="summary-pin-differences">—</strong></div>
+        </div>
+        <div class="inventory-tools">
+          <label class="search-field"><span class="visually-hidden">Search catalogs</span><input id="catalog-search" type="search" placeholder="Search repositories or entities" autocomplete="off"><span aria-hidden="true">⌕</span></label>
+          <label class="filter-field"><span class="visually-hidden">Filter by reconciliation state</span><select id="state-filter"><option value="">All reconciliation states</option><option value="blocked">Blocked</option><option value="warning">Warning</option><option value="unknown">Unknown</option></select></label>
+          <p id="inventory-count" aria-live="polite">Loading records…</p>
+        </div>
+        <div class="table-wrap">
+          <table class="inventory-table">
+            <caption class="visually-hidden">Catalog repository references and evidence from the latest reconciliation inventory</caption>
+            <thead><tr><th scope="col">Catalog repository</th><th scope="col">Architecture entities</th><th scope="col">Owner status</th><th scope="col">Root-model pin</th><th scope="col">Reconciliation</th><th scope="col">Pointer evidence</th></tr></thead>
+            <tbody id="inventory-rows"><tr><td colspan="6" class="table-message">Loading repository inventory…</td></tr></tbody>
+          </table>
+        </div>
+        <p class="inventory-footnote" id="inventory-provenance">Inventory provenance will appear here when the generated file loads.</p>
+        <p class="inventory-error" id="inventory-error" role="status" hidden>Repository inventory is unavailable. Use the authoritative source repositories and the refresh workflow above.</p>
+        <p class="inventory-empty" id="inventory-empty" role="status" hidden>No catalog references match these filters.</p>
+        <div class="status-legend"><span class="status-pill status-blocked">Blocked</span><span>Repository, pointer, or entity allocation could not be established.</span><span class="status-pill status-warning">Warning</span><span>A known discrepancy needs review.</span><span class="status-pill status-unknown">Unknown</span><span>No identity discrepancy observed; semantic conformance has not run.</span></div>
+      </div>
+    </section>
+
+    <section class="section explorer-section" id="explorer" aria-labelledby="explorer-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">06 / Explorer</p><h2 id="explorer-title">Explore with the DEA Web Viewer.</h2></div>
+          <div><p>The viewer is the interactive visualization engine. It consumes published model artefacts; architecture definitions and catalog metadata remain with their source repositories.</p><a class="report-link" href="https://technehub-labs.github.io/dea-web-viewer/" target="_blank" rel="noopener noreferrer">Open full-screen viewer ↗</a></div>
+        </div>
+        <div class="viewer-frame">
+          <iframe src="https://technehub-labs.github.io/dea-web-viewer/" title="DEA Web Viewer, interactive architecture exploration" loading="lazy" referrerpolicy="no-referrer"></iframe>
+        </div>
+        <p class="viewer-fallback">If the embedded viewer is unavailable, <a href="https://technehub-labs.github.io/dea-web-viewer/" target="_blank" rel="noopener noreferrer">open the DEA Web Viewer directly ↗</a>.</p>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="resources" aria-labelledby="resources-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">07 / Resources</p><h2 id="resources-title">Read the decisions and specifications.</h2></div>
+          <p>Change requests explain portal responsibilities and inventory boundaries. Normative model details remain in their owning repositories.</p>
+        </div>
+        <div class="resource-list">
+          <a href="https://github.com/OpenDEA/opendea.github.io/blob/main/change-requests/CR-OP-001.md" target="_blank" rel="noopener noreferrer"><span>CR-OP-001</span><strong>OpenDEA Architecture Portal</strong><span class="resource-arrow">↗</span></a>
+          <a href="https://github.com/OpenDEA/opendea.github.io/blob/main/change-requests/CR-OP-002.md" target="_blank" rel="noopener noreferrer"><span>CR-OP-002</span><strong>Repository Inventory and Provenance</strong><span class="resource-arrow">↗</span></a>
+          <a href="https://github.com/OpenDEA/opendea.github.io/blob/main/docs/repository-inventory.md" target="_blank" rel="noopener noreferrer"><span>GUIDE</span><strong>Inventory contract and status semantics</strong><span class="resource-arrow">↗</span></a>
+          <a href="prototype.html"><span>PROTOTYPE</span><strong>Original viewer UX prototype</strong><span class="resource-arrow">↗</span></a>
+          <a href="https://github.com/technehub-labs/dea-architecture-framework/blob/main/model/opendeam-model.yaml" target="_blank" rel="noopener noreferrer"><span>NORMATIVE</span><strong>OpenDEAM root model</strong><span class="resource-arrow">↗</span></a>
         </div>
       </div>
-      <div class="sys-card reveal">
-        <h3>Type — Geist &amp; Geist Mono</h3>
-        <div class="type-spec">
-          <div><small>display · 52/700 · −2.2%</small><span style="font-size:34px; font-weight:700; letter-spacing:-.022em">The whole model</span></div>
-          <div><small>title · 24/700 · −2.2%</small><span style="font-size:24px; font-weight:700; letter-spacing:-.022em">A calmer canvas</span></div>
-          <div><small>heading · 20/600 · −1.1%</small><span style="font-size:20px; font-weight:600; letter-spacing:-.011em">Six lanes, one glance</span></div>
-          <div><small>body · 14/400</small><span style="font-size:14px">Relationships flow one way, and structure arrives before detail.</span></div>
-          <div><small>overline · 10/500 · caps</small><span class="overline">Programme health</span></div>
-          <div><small>mono · Geist Mono</small><span class="mono" style="font-size:13px; color: var(--text-secondary)">CAP · 135 relationships · 0.78×</span></div>
-        </div>
-        <p class="sys-note">Self-hosted variable fonts (SIL OFL 1.1) — ~84 KB for the whole weight range, no third-party requests.</p>
-      </div>
-      <div class="sys-card reveal">
-        <h3>Components — live, not screenshots</h3>
-        <div class="comp-demo">
-          <div class="comp-demo__row">
-            <button class="btn btn--primary btn--sm">Primary</button>
-            <button class="btn btn--sm">Default</button>
-            <button class="btn btn--soft btn--sm">Soft</button>
-            <button class="btn btn--ghost btn--sm">Ghost</button>
-          </div>
-          <div class="comp-demo__row">
-            <span class="chip chip--select" aria-pressed="true"><span class="chip__dot" style="--dot: var(--layer-3)"></span>L3 · 21</span>
-            <span class="chip chip--toggle" aria-pressed="false"><span class="chip__dot" style="--dot: var(--layer-5)"></span>L5 · 11</span>
-            <span class="badge badge--brand badge--dot">core</span>
-            <span class="badge" data-status="existing">existing</span>
-            <span class="badge" data-status="planned">planned</span>
-          </div>
-          <div class="comp-demo__row">
-            <span class="tag" data-layer="L1">CA</span><span class="tag" data-layer="L3">CAP</span><span class="tag" data-layer="L5">APC</span>
-            <span class="kbd">⌘</span><span class="kbd">K</span>
-            <span class="field" style="width:170px"><i class="ico" data-icon="search"></i><input placeholder="Search entities…" aria-label="Component sample field"></span>
-            <button class="switch" role="switch" aria-checked="true" aria-label="Component sample switch"></button>
-          </div>
-          <div class="comp-demo__row">
-            <div class="seg"><button class="seg__btn" aria-pressed="true">Overview</button><button class="seg__btn" aria-pressed="false">Mockup</button><button class="seg__btn" aria-pressed="false">Walkthrough</button></div>
-          </div>
-        </div>
-        <p class="sys-note">These are the real kit classes (<code class="mono">ui.css</code>) — interactive, focusable, keyboard-accessible.</p>
-      </div>
-      <div class="sys-card reveal">
-        <h3>Why tokens</h3>
-        <p class="strat__goal" style="margin-bottom: var(--space-3)">Change one line in <code class="mono">tokens.css</code> and the plan, the UI kit and the prototype move together. That is the whole point: consistency you can enforce, not hope for.</p>
-        <div class="tscroll"><table class="table">
-          <thead><tr><th>Guarantee</th><th>Standard</th><th>Checked</th></tr></thead>
-          <tbody>
-            <tr><td>Text contrast</td><td>≥ 4.5:1 on white</td><td class="mono" style="color: var(--success-ink)">per token</td></tr>
-            <tr><td>Line &amp; edge contrast</td><td>≥ 3:1 on white</td><td class="mono" style="color: var(--success-ink)">per token</td></tr>
-            <tr><td>Spacing</td><td>4 px grid only</td><td class="mono" style="color: var(--success-ink)">--space-*</td></tr>
-            <tr><td>Radius</td><td>controls 6 · cards 8 · dialogs 16</td><td class="mono" style="color: var(--success-ink)">--radius-*</td></tr>
-            <tr><td>Motion</td><td>120 / 180 / 260 ms, reduced-motion honoured</td><td class="mono" style="color: var(--success-ink)">--dur-*, --ease-*</td></tr>
-          </tbody>
-        </table></div>
-      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#overview">OpenDEA <span>Architecture Portal</span></a>
+      <p>Source repositories define. The portal connects. The viewer visualizes.</p>
+      <a href="https://github.com/OpenDEA/opendea.github.io" target="_blank" rel="noopener noreferrer">Portal repository ↗</a>
     </div>
-    <div class="rule"></div>
-  </section>
-
-  <!-- ═══ 5 · Live demo ═══ -->
-  <section class="section" id="live">
-    <div class="sec-head reveal"><span class="sec-num">§5</span><h2 class="sec-title">The prototype, live</h2></div>
-    <p class="sec-sub reveal">This is not a video — it’s the real prototype running on the synced metamodel, embedded at three device widths. Pan, zoom, filter, inspect. Everything you read about above is in here.</p>
-    <div class="live reveal">
-      <div class="live__bar">
-        <div class="seg" role="group" aria-label="Choose an embedded device" id="liveSeg">
-          <button class="seg__btn" aria-pressed="true" data-live="desktop"><i class="ico" data-icon="monitor"></i>Desktop</button>
-          <button class="seg__btn" aria-pressed="false" data-live="tablet"><i class="ico" data-icon="tablet"></i>Tablet</button>
-          <button class="seg__btn" aria-pressed="false" data-live="mobile"><i class="ico" data-icon="smartphone"></i>Mobile</button>
-        </div>
-        <span class="live__cap" id="liveCap"></span>
-      </div>
-      <div class="live__frame-wrap">
-        <div class="live__frame" id="liveFrame">
-          <iframe id="liveIframe" title="DEA Web Viewer prototype, embedded" loading="lazy" referrerpolicy="no-referrer"></iframe>
-          <div class="live__skeleton" id="liveSkeleton"><span class="spin" aria-hidden="true"></span><span>Loading the prototype…</span></div>
-        </div>
-        <p class="live__hint">Interactive — drag to pan, scroll to zoom, click entities. <a href="prototype.html" target="_blank" rel="noopener">Open it full-screen <i class="ico" data-icon="arrow-up-right"></i></a></p>
-      </div>
-    </div>
-    <div class="rule"></div>
-  </section>
-
-  <!-- ═══ 6 · Roadmap ═══ -->
-  <section class="section" id="roadmap">
-    <div class="sec-head reveal"><span class="sec-num">§6</span><h2 class="sec-title">Roadmap — three phases, blockers first</h2></div>
-    <p class="sec-sub reveal">Sequenced so each phase ships value on its own and unblocks the next. Items marked <span class="badge badge--brand">in prototype</span> are already demonstrated by the interactive prototype — implementation is porting, not inventing.</p>
-    <div class="phase-grid">
-      <div class="phase reveal">
-        <span class="phase__tag">PHASE 0</span><h3>Stop the bleeding</h3><p class="phase__sub">days · no new components</p>
-        <ul>
-          <li><b>Deep-link hydration</b> — apply view + q on boot <span class="fid">F-03 · App.tsx</span><span class="inp"><span class="badge badge--brand">in prototype</span></span></li>
-          <li><b>Fit-on-load</b> for the canonical SVG; Reset = fit <span class="fid">F-04</span><span class="inp"><span class="badge badge--brand">in prototype</span></span></li>
-          <li><b>Header overlap fix</b> — nav can never be painted over <span class="fid">F-01</span></li>
-          <li><b>Remove the permanent Esc hint</b> <span class="fid">F-07</span><span class="inp"><span class="badge badge--brand">in prototype</span></span></li>
-          <li><b>Traceability defaults</b> — open on a known-good pair <span class="fid">F-05</span><span class="inp"><span class="badge badge--brand">in prototype</span></span></li>
-        </ul>
-      </div>
-      <div class="phase phase--1 reveal">
-        <span class="phase__tag">PHASE 1</span><h3>Responsive shell + inspection loop</h3><p class="phase__sub">1–2 weeks</p>
-        <ul>
-          <li><b>S1 shell</b> — rail + bottom nav + breakpoint contract <span class="fid">F-01 · F-02</span><span class="inp"><span class="badge badge--brand">in prototype</span></span></li>
-          <li><b>S4 inspector</b> — unified drawer / bottom sheet, “continue in…” <span class="fid">F-08</span><span class="inp"><span class="badge badge--brand">in prototype</span></span></li>
-          <li><b>S3 guided starts</b> — presets, suggestions, landing cards <span class="fid">F-05</span><span class="inp"><span class="badge badge--brand">in prototype</span></span></li>
-          <li><b>Filter bars</b> — scrollable chips → Filters sheet on mobile</li>
-        </ul>
-      </div>
-      <div class="phase phase--2 reveal">
-        <span class="phase__tag">PHASE 2</span><h3>Canvas craft + persona surfaces</h3><p class="phase__sub">2–4 weeks</p>
-        <ul>
-          <li><b>S2 semantic zoom</b> — tier system + hover-scoped edge labels <span class="fid">F-06</span><span class="inp"><span class="badge badge--brand">in prototype</span></span></li>
-          <li><b>Minimap + resize refit</b> across canvas views<span class="inp"><span class="badge badge--brand">in prototype</span></span></li>
-          <li><b>S5 viewpoints gallery</b> — previews, copy-link, persona landing <span class="fid">F-10</span><span class="inp"><span class="badge badge--brand">in prototype</span></span></li>
-          <li><b>Embed mode</b> <code class="mono">?embed=1</code> for docs and wikis</li>
-          <li><b>Matrix upgrades</b> — sticky first column, mobile scroll fade <span class="fid">F-09</span></li>
-        </ul>
-      </div>
-    </div>
-    <div class="rule"></div>
-  </section>
-
-  <!-- ═══ 7 · Metrics ═══ -->
-  <section class="section" id="metrics">
-    <div class="sec-head reveal"><span class="sec-num">§7</span><h2 class="sec-title">How we’ll know it worked</h2></div>
-    <p class="sec-sub reveal">Acceptance is measurable — and every metric is checkable with the same scripted-browser pass used for the audit.</p>
-    <div class="metric-grid">
-      <div class="metric-card reveal"><div class="metric-card__value"><span data-count-to="7">0</span><small> / 7</small></div><div class="metric-card__name">Views clickable at every width</div><div class="metric-card__delta">today: <b>4 / 7 at 1440 · 5 / 7 at 1920+</b></div></div>
-      <div class="metric-card reveal"><div class="metric-card__value">&lt; 1<small> s</small></div><div class="metric-card__name">To see the whole model</div><div class="metric-card__delta">today: <b>impossible without manual zoom</b></div></div>
-      <div class="metric-card reveal"><div class="metric-card__value"><span data-count-to="100">0</span><small> %</small></div><div class="metric-card__name">Deep links restore fully</div><div class="metric-card__delta">today: <b>0 % — the view param is ignored</b></div></div>
-      <div class="metric-card reveal"><div class="metric-card__value"><span data-count-to="3">0</span><small> / 3</small></div><div class="metric-card__name">First-run journeys succeed</div><div class="metric-card__delta">open · trace a path · inspect on mobile — no docs needed</div></div>
-      <div class="metric-card reveal"><div class="metric-card__value">≥ <span data-count-to="44">0</span><small> px</small></div><div class="metric-card__name">Touch targets on coarse pointers</div><div class="metric-card__delta">today: <b>keyboard-only affordances on touch</b></div></div>
-      <div class="metric-card reveal"><div class="metric-card__value"><span data-count-to="0">0</span></div><div class="metric-card__name">Overlapping header elements</div><div class="metric-card__delta">today: <b>3 tabs covered at 1440</b> — DOM-rect checked in CI</div></div>
-    </div>
-  </section>
-</main>
-
-<footer class="p-footer">
-  <div class="p-footer__in">
-    <span>DEA Web Viewer — UX Plan &amp; Design System · <span class="mono">v2.1.0</span> · evidence captured live from viewer v1.0.0</span>
-    <span><a href="https://github.com/OpenDEA/opendea.github.io" target="_blank" rel="noopener">repository</a> · <a href="prototype.html" target="_blank" rel="noopener">prototype</a> · <a href="tokens.css">tokens.css</a> · Geist fonts under SIL OFL 1.1</span>
-  </div>
-</footer>
-
-<!-- ═══ Dialogs ═══ -->
-<dialog class="dialog" id="dlgLightbox" aria-label="Evidence image">
-  <div class="dialog__panel" style="width: min(980px, calc(100vw - 32px))">
-    <button class="icon-btn dialog__close" data-close aria-label="Close"><i class="ico" data-icon="x"></i></button>
-    <div class="dialog__body--flush" style="padding: var(--space-3)">
-      <img id="lightboxImg" src="" alt="" style="display:block; width:100%; border-radius: var(--radius-lg); background: var(--bg-sunken)">
-    </div>
-    <div class="dialog__foot"><span class="dialog__foot-note" id="lightboxCap"></span><button class="btn" data-close>Close</button></div>
-  </div>
-</dialog>
-
-<dialog class="sheet" id="dlgContents" aria-label="Contents">
-  <div class="sheet__panel">
-    <div class="sheet__grab"></div>
-    <div class="sheet__head"><h2 class="sheet__title">Contents</h2><button class="icon-btn" data-close aria-label="Close"><i class="ico" data-icon="x"></i></button></div>
-    <div class="sheet__body">
-      <div class="menu__sep"></div>
-      <a class="menu__item" href="#audit">§1 · Audit — what the evidence shows</a>
-      <a class="menu__item" href="#strategies">§2 · Five strategies</a>
-      <a class="menu__item" href="#responsive">§3 · Responsive blueprint</a>
-      <a class="menu__item" href="#system">§4 · Design system</a>
-      <a class="menu__item" href="#live">§5 · Live demo</a>
-      <a class="menu__item" href="#roadmap">§6 · Roadmap</a>
-      <a class="menu__item" href="#metrics">§7 · Metrics</a>
-    </div>
-  </div>
-</dialog>
-
-<script src="js/icons.js"></script>
-<script src="js/plan.js" defer></script>
+  </footer>
 </body>
 </html>

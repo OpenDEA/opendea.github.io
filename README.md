@@ -1,74 +1,46 @@
-# DEA Web Viewer — UX Plan & Design Prototype
+# OpenDEA Architecture Portal
 
-The root site of the **OpenDEA** org — <https://opendea.github.io/> — published
-from the [`OpenDEA/opendea.github.io`](https://github.com/OpenDEA/opendea.github.io)
-repository. Design work for the
-[DEA Web Viewer](https://technehub-labs.github.io/dea-web-viewer/): the audit
-and strategy plan, a token-driven design system, and a clickable prototype of
-the modernised viewer. Nothing here changes the viewer itself — it is the
-reference for implementing the plan in
-[`technehub-labs/dea-web-viewer`](https://github.com/technehub-labs/dea-web-viewer).
+The OpenDEA portal at <https://opendea.github.io/> connects the architecture model, its foundational sources, repository catalogues, and the interactive DEA Web Viewer. Source repositories own architecture definitions and catalog content; this site presents those sources and their generated provenance.
 
-**Current version: 2.1.1** — see [CHANGELOG.md](CHANGELOG.md).
+## Site routes
 
-## View it
-
-| URL | What it is |
+| URL | Purpose |
 |---|---|
-| <https://opendea.github.io/> | The plan — audit, strategies, responsive blueprint, roadmap, metrics |
-| <https://opendea.github.io/prototype.html> | The interactive prototype — start here for the design |
+| <https://opendea.github.io/> | Architecture overview, foundations, repository tiers, generated inventory, relationships, and resources |
+| <https://opendea.github.io/prototype.html> | Original DEA Web Viewer UX prototype, retained as a separate route |
+| <https://technehub-labs.github.io/dea-web-viewer/> | Interactive visualization engine consuming published model artefacts |
 
-Or run the same static files locally. Serve the folder over HTTP (fonts and
-embeds need it; opening from `file://` falls back to system fonts):
+The portal presents L1–L5 architecture layers separately from T0–T3 repository tiers. The 7×7 Enterprise Concept Framework is an orthogonal classification framework. The viewer visualizes model data but does not own its semantics.
 
-```bash
-cd dea-web-viewer-ux-plan && python3 -m http.server 8791 --bind 127.0.0.1
+## Run locally
+
+This is a static site. Serve the repository root over HTTP so the inventory JSON and embedded viewer can load:
+
+```sh
+python3 -m http.server 8791 --bind 127.0.0.1
 ```
 
-## What's inside
+Then open <http://127.0.0.1:8791/>.
 
-| Path | Role |
-|---|---|
-| `index.html`, `plan.css`, `js/plan.js` | **The plan** — light professional layout: interactive finding cards, tabbed strategy cards with schematic mockups, breakpoint explorer, design-system showcase, and a live embedded prototype |
-| `tokens.css` | **Design tokens** — the single source of truth for colour, type, space, shape, elevation, motion |
-| `fonts.css`, `assets/fonts/` | Geist + Geist Mono, self-hosted (SIL OFL 1.1) |
-| `ui.css` | UI kit built only from tokens: buttons, chips, tags, badges, fields, tabs, dialogs, sheets, menus, toasts |
-| `prototype.html`, `prototype.css`, `js/app-*.js` | The interactive prototype: responsive shell, white canvas, inspector, command palette, dialogs, six views |
-| `js/data.js`, `js/icons.js` | Generated — the real synced metamodel, and icon data from the viewer's own lucide version |
-| `tools/build-assets.py` | Regenerates the two generated files from a local `dea-web-viewer` checkout |
-| `assets/*.png` | Evidence screenshots of the current viewer, captured for the audit |
+## Repository inventory
 
-### The token rule
+`data/reconciliation/repository-inventory.json` and `repository-reconciliation.md` are generated from the current viewer graph, the authoritative root-model repository, and public catalog pointer files. They preserve source refs and blob SHAs. The inventory reports observed identity and allocation discrepancies; it does not claim semantic conformance.
 
-Components consume **semantic** tokens (`--text-primary`, `--bg-canvas`,
-`--brand`, `--layer-3-ink`…), never primitives and never literals. Change a
-token in `tokens.css` and the plan, the UI kit and the prototype change
-together. Layer hues and their ink colours come from the metamodel's own
-published palette; every text token clears 4.5:1 on white and every line or
-edge clears 3:1 (figures are noted in the file).
+An earlier viewer UX plan README contained a relationship count that disagreed with the published graph. The dated [reconciliation baseline](docs/repository-reconciliation-baseline.md) preserves that discrepancy and its source evidence; use the generated inventory for the current graph count.
 
-### Keep the data current
+Regenerate with Python 3 and PyYAML installed. Set `GITHUB_TOKEN` to a token permitted to read the public source repositories to avoid unauthenticated API rate limits:
 
-The prototype renders the real model (81 entities, 135 relationships). After
-the viewer's CI sync pulls a new metamodel:
-
-```bash
-python3 -I tools/build-assets.py /path/to/dea-web-viewer
+```sh
+python3 -m pip install PyYAML==6.0.2
+python3 tools/reconcile_repositories.py --output-dir data/reconciliation
 ```
 
-## State of the work
+The `OpenDEA portal validation` workflow runs reconciliation tests and generates a CI evidence artifact. The `Reconcile OpenDEA repository inventory` workflow refreshes the published files after generator changes and on its scheduled run. See [the inventory contract](docs/repository-inventory.md) and [CR-OP-002](change-requests/CR-OP-002.md).
 
-- **Done and verified** — tokens, UI kit, the prototype at desktop, tablet and
-  phone widths (shell, canvas with semantic zoom, inspector, command palette,
-  export/share/shortcuts, six views), and the plan document rebuilt on the
-  same tokens: light professional layout, interactive finding cards, tabbed
-  strategy cards, a breakpoint explorer, a design-system showcase, and the
-  prototype embedded live at three device widths.
-- **Next** — port the proven designs into `technehub-labs/dea-web-viewer`
-  itself, following the roadmap phases as PRs.
+## Main source authorities
 
-## Licences
-
-Geist and Geist Mono are licensed under the SIL Open Font License 1.1
-(`assets/fonts/Geist-OFL.txt`). Icon path data is from
-[Lucide](https://lucide.dev) (ISC).
+- Root architecture: [dea-architecture-framework](https://github.com/technehub-labs/dea-architecture-framework)
+- Canonical semantics and schemas: [dea-metamodel](https://github.com/technehub-labs/dea-metamodel)
+- Governed concepts: [dea-concepts-model](https://github.com/technehub-labs/dea-concepts-model)
+- Enterprise Concept Framework: [dea-metaframework](https://github.com/technehub-labs/dea-metaframework)
+- Visualization engine: [dea-web-viewer](https://github.com/technehub-labs/dea-web-viewer)
