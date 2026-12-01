@@ -78,6 +78,10 @@ class PortalContractTest(unittest.TestCase):
         self.assertIn("viewer is the interactive visualization engine", self.markup)
         self.assertIn("does not claim semantic conformance", self.markup)
         self.assertIn("https://technehub-labs.github.io/dea-web-viewer/", self.markup)
+        self.assertIn(
+            "https://github.com/OpenDEA/opendea.github.io/blob/main/data/reconciliation/repository-reconciliation.md",
+            self.markup,
+        )
 
     def test_inventory_snapshot_has_consistent_schema_and_provenance(self):
         inventory = self.inventory
