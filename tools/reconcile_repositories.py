@@ -13,6 +13,7 @@ import yaml
 API = "https://api.github.com"
 ORG = "technehub-labs"
 VIEWER_REPO = "dea-web-viewer"
+ROOT_MODEL_REPO = "dea-architecture-framework"
 GRAPH_PATH = "public/data/entity-graph.json"
 POINTER_PATH = "metamodel-pointer.yaml"
 USER_AGENT = "opendea-repository-reconciliation/1.0"
@@ -129,14 +130,18 @@ def pointer_identity(pointer, source_repo):
 
 
 def classify_record(canonical_exists, legacy_candidates, pointer_found,
-                    entity_match, allocation_pin, viewer_pin):
+                    entity_match, allocation_pin, viewer_pin, pointer_status=None):
     issues = []
     if not canonical_exists:
         issues.append("canonical_repository_not_found_in_public_inventory")
         if legacy_candidates:
             issues.append("legacy_repository_candidate_found")
     if not pointer_found:
-        issues.append("pointer_not_available")
+        pointer_issue = {
+            "missing": "pointer_file_not_found",
+            "parse_error": "pointer_yaml_parse_error",
+        }.get(pointer_status, "pointer_not_available")
+        issues.append(pointer_issue)
     if entity_match is False:
         issues.append("graph_entity_not_found_in_pointer")
     if allocation_pin and viewer_pin and allocation_pin.lstrip("v") != viewer_pin.lstrip("v"):
@@ -148,29 +153,66 @@ def classify_record(canonical_exists, legacy_candidates, pointer_found,
     return "unknown", ["semantic_conformance_not_run"]
 
 
+def summarize_catalogs(catalogs, viewer_pin):
+    counts = Counter(x["portal_state"] for x in catalogs)
+    pin_values = [x.get("allocation_root_model_version") for x in catalogs]
+    comparable = [pin for pin in pin_values if pin and viewer_pin]
+    return {
+        "catalog_references": len(catalogs),
+        "canonical_repositories_present": sum(bool(x["canonical_repository_present"]) for x in catalogs),
+        "canonical_repositories_missing": sum(not x["canonical_repository_present"] for x in catalogs),
+        "legacy_candidates": sum(bool(x["legacy_candidates"]) for x in catalogs),
+        "pointers_parsed": sum(bool(x["pointer_found"]) for x in catalogs),
+        "allocation_pin_matches_viewer": sum(
+            pin.lstrip("v") == viewer_pin.lstrip("v") for pin in comparable
+        ),
+        "allocation_pin_differs_from_viewer": sum(
+            pin.lstrip("v") != viewer_pin.lstrip("v") for pin in comparable
+        ),
+        "allocation_pin_comparisons_unavailable": len(catalogs) - len(comparable),
+        "portal_states": dict(sorted(counts.items())),
+    }
+
+
 def build_inventory(client):
     graph_file = client.get_file(ORG, VIEWER_REPO, GRAPH_PATH)
     if not graph_file:
         raise RuntimeError("Required viewer graph not found")
     graph = json.loads(graph_file["content"])
-    root_version_file = client.get_file(ORG, "dea-architecture-framework", "VERSION")
-    root_model_file = client.get_file(ORG, "dea-architecture-framework", "model/opendeam-model.yaml")
+    root_version_file = client.get_file(ORG, ROOT_MODEL_REPO, "VERSION")
+    root_model_file = client.get_file(ORG, ROOT_MODEL_REPO, "model/opendeam-model.yaml")
     portal_readme_file = client.get_file("OpenDEA", "opendea.github.io", "README.md")
+    if not root_version_file:
+        raise RuntimeError("Required root model VERSION file not found")
+    if not root_model_file:
+        raise RuntimeError("Required root model definition not found")
     entities = graph.get("entities")
     if not isinstance(entities, list):
         raise RuntimeError("Viewer graph has no entities array")
+    relationships = graph.get("relationships")
+    if not isinstance(relationships, list):
+        raise RuntimeError("Viewer graph has no relationships array")
 
     repos = client.list_org_repositories()
     repo_by_name = {r.get("name"): r for r in repos}
     catalog_names = sorted(n for n in repo_by_name if n and n.startswith("dea-catalog-"))
 
     # Scan all catalog repositories so explicit legacy/canonical aliases can be resolved.
-    sources, pointer_by_repo = [], {}
+    sources, pointer_by_repo, pointer_source_by_repo = [], {}, {}
     for name in catalog_names:
         repo_meta = repo_by_name[name]
         branch = repo_meta.get("default_branch") or "main"
         file_data = client.get_file(ORG, name, POINTER_PATH, branch)
         if not file_data:
+            source = {
+                "repository": f"{ORG}/{name}", "path": POINTER_PATH, "ref": branch,
+                "blob_sha": None,
+                "url": f"https://github.com/{ORG}/{name}/blob/{branch}/{POINTER_PATH}",
+                "pointer": None, "identity": None, "allocation_entities": [],
+                "parse_error": None, "status": "missing",
+            }
+            sources.append(source)
+            pointer_source_by_repo[name] = source
             continue
         try:
             pointer = parse_pointer(file_data["content"])
@@ -180,6 +222,7 @@ def build_inventory(client):
                 "url": file_data.get("html_url") or f"https://github.com/{ORG}/{name}/blob/{branch}/{POINTER_PATH}",
                 "pointer": pointer, "identity": pointer_identity(pointer, f"{ORG}/{name}"),
                 "allocation_entities": allocation_entities(pointer), "parse_error": None,
+                "status": "parsed",
             }
             pointer_by_repo[name] = source
         except (ValueError, yaml.YAMLError) as exc:
@@ -187,8 +230,9 @@ def build_inventory(client):
                       "ref": branch, "blob_sha": file_data.get("sha"),
                       "url": file_data.get("html_url"), "pointer": None,
                       "identity": None, "allocation_entities": [],
-                      "parse_error": str(exc)}
+                      "parse_error": str(exc), "status": "parse_error"}
         sources.append(source)
+        pointer_source_by_repo[name] = source
 
     alias_index = {}
     for source in sources:
@@ -208,7 +252,9 @@ def build_inventory(client):
     readme_counts = re.search(r"(\d+)\s+entities,\s*(\d+)\s+relationships", readme_text, re.IGNORECASE)
     readme_claim = ({"entity_count": int(readme_counts.group(1)), "relationship_count": int(readme_counts.group(2)),
                     "repository": "OpenDEA/opendea.github.io", "path": "README.md", "ref": "main",
-                    "blob_sha": portal_readme_file.get("sha")} if readme_counts and portal_readme_file else None)
+                    "blob_sha": portal_readme_file.get("sha"),
+                    "url": "https://github.com/OpenDEA/opendea.github.io/blob/main/README.md"}
+                   if readme_counts and portal_readme_file else None)
     catalogs = []
     for short_name, graph_items in sorted(grouped.items()):
         declared = f"{ORG}/{short_name}"
@@ -219,6 +265,8 @@ def build_inventory(client):
                   and s.get("identity", {}).get("catalog_repo") == declared]
         if source is None and legacy:
             source = legacy[0]
+        elif source is None:
+            source = pointer_source_by_repo.get(short_name)
 
         pointer = source.get("pointer") if source else None
         allocations = source.get("allocation_entities", []) if source else []
@@ -229,7 +277,8 @@ def build_inventory(client):
         allocation_pin = allocation.get("version")
         legacy_names = sorted({s["repository"] for s in legacy})
         state, issues = classify_record(bool(canonical), legacy_names, bool(pointer),
-                                        entity_match, allocation_pin, viewer_pin)
+                                        entity_match, allocation_pin, viewer_pin,
+                                        source.get("status") if source else None)
         if source and pointer and source["repository"] != declared:
             issues.append("pointer_source_is_legacy_repository")
             if state == "unknown":
@@ -268,27 +317,17 @@ def build_inventory(client):
             "pointer_found": bool(pointer),
             "pointer_source": ({
                 "repository": source["repository"], "path": source["path"],
-                "ref": source["ref"], "blob_sha": source["blob_sha"], "url": source["url"],
-            } if source and pointer else None),
+                "ref": source["ref"], "blob_sha": source.get("blob_sha"),
+                "url": source.get("url"), "status": source["status"],
+                "parse_error": source.get("parse_error"),
+            } if source else None),
             "catalog_summary_projection": summary_projection,
             "portal_state": state,
             "semantic_conformance": "not_run",
             "issues": issues,
         })
 
-    counts = Counter(x["portal_state"] for x in catalogs)
-    summary = {
-        "catalog_references": len(catalogs),
-        "canonical_repositories_present": sum(bool(x["canonical_repository_present"]) for x in catalogs),
-        "canonical_repositories_missing": sum(not x["canonical_repository_present"] for x in catalogs),
-        "legacy_candidates": sum(bool(x["legacy_candidates"]) for x in catalogs),
-        "pointers_parsed": sum(bool(x["pointer_found"]) for x in catalogs),
-        "allocation_pin_matches_viewer_root": sum(bool(x["allocation_root_model_version"] and viewer_pin and
-            x["allocation_root_model_version"].lstrip("v") == viewer_pin.lstrip("v")) for x in catalogs),
-        "allocation_pin_differs_from_viewer_root": sum(bool(x["allocation_root_model_version"] and viewer_pin and
-            x["allocation_root_model_version"].lstrip("v") != viewer_pin.lstrip("v")) for x in catalogs),
-        "portal_states": dict(sorted(counts.items())),
-    }
+    summary = summarize_catalogs(catalogs, viewer_pin)
     return {
         "schema_version": "1.0.0",
         "generated_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
@@ -298,24 +337,39 @@ def build_inventory(client):
                              "url": f"https://github.com/{ORG}/{VIEWER_REPO}/blob/main/{GRAPH_PATH}"},
             "viewer_root_model_pin": viewer_pin,
             "root_model_repository": graph.get("opendeam_model_repo"),
-            "root_model_version_file": ({ "path": "VERSION", "blob_sha": root_version_file.get("sha"), "declared_version": root_version_file.get("content", "").strip() } if root_version_file else None),
-            "root_model_definition": ({ "path": "model/opendeam-model.yaml", "blob_sha": root_model_file.get("sha") } if root_model_file else None),
+            "root_model_version_file": ({
+                "repository": f"{ORG}/{ROOT_MODEL_REPO}", "path": "VERSION", "ref": "main",
+                "blob_sha": root_version_file.get("sha"),
+                "declared_version": root_version_file.get("content", "").strip(),
+                "url": f"https://github.com/{ORG}/{ROOT_MODEL_REPO}/blob/main/VERSION",
+            } if root_version_file else None),
+            "root_model_definition": ({
+                "repository": f"{ORG}/{ROOT_MODEL_REPO}",
+                "path": "model/opendeam-model.yaml", "ref": "main",
+                "blob_sha": root_model_file.get("sha"),
+                "url": f"https://github.com/{ORG}/{ROOT_MODEL_REPO}/blob/main/model/opendeam-model.yaml",
+            } if root_model_file else None),
             "portal_readme_claim": readme_claim,
-            "relationship_count_discrepancy": ({"viewer_graph": len(graph.get("relationships", [])),
+            "relationship_count_discrepancy": ({"viewer_graph": len(relationships),
                 "portal_readme": readme_claim["relationship_count"],
-                "difference": readme_claim["relationship_count"] - len(graph.get("relationships", []))}
+                "difference": readme_claim["relationship_count"] - len(relationships)}
                 if readme_claim else None),
             "metamodel_version": graph.get("metamodel_version"),
             "entity_count": len(entities),
-            "relationship_count": len(graph.get("relationships", [])),
-            "catalog_pointer_sources_scanned": len(sources),
+            "relationship_count": len(relationships),
+            "catalog_pointer_sources_scanned": len(catalog_names),
+            "catalog_pointer_files_found": sum(s["status"] != "missing" for s in sources),
+            "catalog_pointer_files_parsed": sum(s["status"] == "parsed" for s in sources),
+            "catalog_pointer_files_missing": sum(s["status"] == "missing" for s in sources),
+            "catalog_pointer_parse_failures": sum(s["status"] == "parse_error" for s in sources),
             "catalog_repositories_discovered_in_org": len(catalog_names),
         },
         "summary": summary,
         "catalogs": catalogs,
         "pointer_sources": [{"repository": s["repository"], "path": s["path"],
                              "ref": s["ref"], "blob_sha": s.get("blob_sha"),
-                             "url": s.get("url"), "parse_error": s.get("parse_error")}
+                             "url": s.get("url"), "status": s["status"],
+                             "parse_error": s.get("parse_error")}
                             for s in sources],
     }
 
@@ -343,8 +397,9 @@ def markdown_report(data):
         f"- Canonical repositories not found in public inventory: **{s['canonical_repositories_missing']}**",
         f"- Legacy candidates: **{s['legacy_candidates']}**",
         f"- Pointer files parsed: **{s['pointers_parsed']}**",
-        f"- Allocation pins equal viewer root pin: **{s['allocation_pin_matches_viewer_root']}**",
+        f"- Allocation pins equal viewer root pin: **{s['allocation_pin_matches_viewer']}**",
         f"- Allocation pins differ from viewer root pin: **{s['allocation_pin_differs_from_viewer']}**",
+        f"- Allocation pin comparisons unavailable: **{s['allocation_pin_comparisons_unavailable']}**",
         "- Semantic conformance checks run: **0** (not performed by this inventory pipeline)", "",
         "## Inventory", "",
         "| Catalog repository | Catalog | Entity | Catalog state | Root pin | Identity | Portal state |",
@@ -389,10 +444,12 @@ def main():
     parser.add_argument("--output-dir", default="data/reconciliation")
     args = parser.parse_args()
     inventory = build_inventory(GitHubClient())
+    inventory_json = json.dumps(inventory, indent=2, ensure_ascii=False) + "\n"
+    report_markdown = markdown_report(inventory)
     out = Path(args.output_dir)
     out.mkdir(parents=True, exist_ok=True)
-    (out / "repository-inventory.json").write_text(json.dumps(inventory, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    (out / "repository-reconciliation.md").write_text(markdown_report(inventory), encoding="utf-8")
+    (out / "repository-inventory.json").write_text(inventory_json, encoding="utf-8")
+    (out / "repository-reconciliation.md").write_text(report_markdown, encoding="utf-8")
     print(json.dumps(inventory["summary"], indent=2))
     return 0
 
