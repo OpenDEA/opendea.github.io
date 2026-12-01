@@ -88,6 +88,14 @@ def allocation_entities(pointer):
     primary = pointer.get("metamodel")
     if isinstance(primary, dict):
         result.append(primary)
+    # Some core entities have a canonical metamodel identifier plus explicit
+    # legacy OpenDEAM allocation IDs. Preserve those as identity aliases.
+    for allocation in list(result):
+        legacy_ids = allocation.get("legacy_ids")
+        if isinstance(legacy_ids, list):
+            result.extend({"entity_id": value, "class_alias": allocation.get("class_alias"),
+                           "version": allocation.get("version"), "legacy_identity": True}
+                          for value in legacy_ids if isinstance(value, str))
     if isinstance(pointer.get("entities"), list):
         result.extend(x for x in pointer["entities"] if isinstance(x, dict))
     migration = pointer.get("migration")
@@ -124,7 +132,7 @@ def classify_record(canonical_exists, legacy_candidates, pointer_found,
                     entity_match, allocation_pin, viewer_pin):
     issues = []
     if not canonical_exists:
-        issues.append("canonical_repository_missing")
+        issues.append("canonical_repository_not_found_in_public_inventory")
         if legacy_candidates:
             issues.append("legacy_repository_candidate_found")
     if not pointer_found:
@@ -315,7 +323,7 @@ def markdown_report(data):
         "## Summary", "",
         f"- Catalog references: **{s['catalog_references']}**",
         f"- Canonical repositories present: **{s['canonical_repositories_present']}**",
-        f"- Canonical repositories missing: **{s['canonical_repositories_missing']}**",
+        f"- Canonical repositories not found in public inventory: **{s['canonical_repositories_missing']}**",
         f"- Legacy candidates: **{s['legacy_candidates']}**",
         f"- Pointer files parsed: **{s['pointers_parsed']}**",
         f"- Allocation pins equal viewer root pin: **{s['allocation_pin_matches_viewer_root']}**",
