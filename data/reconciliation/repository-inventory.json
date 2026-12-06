@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T14:39:48Z",
+  "generated_at": "2026-12-06T13:48:12Z",
   "source": {
     "viewer_graph": {
       "repository": "technehub-labs/dea-web-viewer",
@@ -44,9 +44,9 @@
     "entity_count": 81,
     "relationship_count": 118,
     "catalog_pointer_sources_scanned": 52,
-    "catalog_pointer_files_found": 47,
-    "catalog_pointer_files_parsed": 47,
-    "catalog_pointer_files_missing": 5,
+    "catalog_pointer_files_found": 48,
+    "catalog_pointer_files_parsed": 48,
+    "catalog_pointer_files_missing": 4,
     "catalog_pointer_parse_failures": 0,
     "catalog_repositories_discovered_in_org": 52
   },
@@ -302,7 +302,7 @@
         "name": "technehub-labs/dea-catalog-application-components",
         "default_branch": "main",
         "updated_at": "2026-11-12T07:20:36Z",
-        "pushed_at": "2026-11-12T06:20:22Z",
+        "pushed_at": "2026-12-06T08:58:59Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-application-components"
       },
@@ -362,7 +362,7 @@
         "name": "technehub-labs/dea-catalog-blueprints",
         "default_branch": "main",
         "updated_at": "2026-10-16T02:47:04Z",
-        "pushed_at": "2026-10-16T02:47:01Z",
+        "pushed_at": "2026-12-06T07:20:03Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-blueprints"
       },
@@ -624,7 +624,7 @@
         "name": "technehub-labs/dea-catalog-concepts",
         "default_branch": "main",
         "updated_at": "2026-11-30T08:32:18Z",
-        "pushed_at": "2026-10-28T11:09:12Z",
+        "pushed_at": "2026-12-06T07:20:12Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-concepts"
       },
@@ -959,7 +959,7 @@
         "name": "technehub-labs/dea-catalog-digital-identities",
         "default_branch": "main",
         "updated_at": "2026-10-30T13:29:33Z",
-        "pushed_at": "2026-10-30T13:29:29Z",
+        "pushed_at": "2026-12-06T07:19:39Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-digital-identities"
       },
@@ -1363,7 +1363,7 @@
         "name": "technehub-labs/dea-catalog-information-assets",
         "default_branch": "main",
         "updated_at": "2026-11-02T21:11:08Z",
-        "pushed_at": "2026-12-01T08:08:27Z",
+        "pushed_at": "2026-12-06T13:46:06Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-information-assets"
       },
@@ -1710,7 +1710,7 @@
         "name": "technehub-labs/dea-catalog-information-system-services",
         "default_branch": "main",
         "updated_at": "2026-12-01T08:10:14Z",
-        "pushed_at": "2026-12-01T08:10:50Z",
+        "pushed_at": "2026-12-06T06:11:47Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-information-system-services"
       },
@@ -1901,7 +1901,7 @@
         "name": "technehub-labs/dea-catalog-journey-touchpoints",
         "default_branch": "main",
         "updated_at": "2026-10-30T12:56:01Z",
-        "pushed_at": "2026-10-30T12:55:58Z",
+        "pushed_at": "2026-12-06T05:31:48Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-journey-touchpoints"
       },
@@ -2030,7 +2030,7 @@
         "name": "technehub-labs/dea-catalog-metrics",
         "default_branch": "main",
         "updated_at": "2026-11-09T00:26:02Z",
-        "pushed_at": "2026-11-09T00:25:40Z",
+        "pushed_at": "2026-12-06T05:05:10Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-metrics"
       },
@@ -2165,7 +2165,7 @@
         "name": "technehub-labs/dea-catalog-organizational-units",
         "default_branch": "main",
         "updated_at": "2026-10-26T16:55:45Z",
-        "pushed_at": "2026-10-16T02:46:47Z",
+        "pushed_at": "2026-12-06T07:24:13Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-organizational-units"
       },
@@ -2302,7 +2302,7 @@
         "name": "technehub-labs/dea-catalog-physical-resources",
         "default_branch": "main",
         "updated_at": "2026-11-08T15:07:17Z",
-        "pushed_at": "2026-10-30T13:43:13Z",
+        "pushed_at": "2026-12-06T07:42:58Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-physical-resources"
       },
@@ -2362,7 +2362,7 @@
         "name": "technehub-labs/dea-catalog-platform-services",
         "default_branch": "main",
         "updated_at": "2026-10-30T13:35:41Z",
-        "pushed_at": "2026-11-15T05:29:11Z",
+        "pushed_at": "2026-12-03T15:52:08Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-platform-services"
       },
@@ -2644,7 +2644,7 @@
         "name": "technehub-labs/dea-catalog-roles",
         "default_branch": "main",
         "updated_at": "2026-10-28T11:10:03Z",
-        "pushed_at": "2026-11-12T18:06:11Z",
+        "pushed_at": "2026-12-06T05:03:40Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-roles"
       },
@@ -2704,7 +2704,7 @@
         "name": "technehub-labs/dea-catalog-signals",
         "default_branch": "main",
         "updated_at": "2026-10-30T13:29:23Z",
-        "pushed_at": "2026-10-30T13:29:19Z",
+        "pushed_at": "2026-12-06T07:19:47Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-signals"
       },
@@ -2775,7 +2775,7 @@
         "name": "technehub-labs/dea-catalog-skills",
         "default_branch": "main",
         "updated_at": "2026-11-12T17:01:49Z",
-        "pushed_at": "2026-11-15T17:39:43Z",
+        "pushed_at": "2026-12-06T05:03:27Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-skills"
       },
@@ -2971,7 +2971,7 @@
         "name": "technehub-labs/dea-catalog-system-functions",
         "default_branch": "main",
         "updated_at": "2026-11-12T08:43:10Z",
-        "pushed_at": "2026-11-12T07:43:05Z",
+        "pushed_at": "2026-12-06T13:46:28Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-system-functions"
       },
@@ -3102,7 +3102,7 @@
         "name": "technehub-labs/dea-catalog-tenets",
         "default_branch": "main",
         "updated_at": "2026-11-08T15:07:03Z",
-        "pushed_at": "2026-10-30T12:56:23Z",
+        "pushed_at": "2026-12-06T07:19:55Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-tenets"
       },
@@ -3416,9 +3416,9 @@
       "repository": "technehub-labs/dea-catalog-infrastructure-components",
       "path": "metamodel-pointer.yaml",
       "ref": "main",
-      "blob_sha": null,
+      "blob_sha": "1ccc981edf23835b38894bdba0a5cbf3eca80c9f",
       "url": "https://github.com/technehub-labs/dea-catalog-infrastructure-components/blob/main/metamodel-pointer.yaml",
-      "status": "missing",
+      "status": "parsed",
       "parse_error": null
     },
     {
