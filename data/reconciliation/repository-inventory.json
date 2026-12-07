@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-06T13:48:12Z",
+  "generated_at": "2026-12-07T19:06:32Z",
   "source": {
     "viewer_graph": {
       "repository": "technehub-labs/dea-web-viewer",
@@ -1363,7 +1363,7 @@
         "name": "technehub-labs/dea-catalog-information-assets",
         "default_branch": "main",
         "updated_at": "2026-11-02T21:11:08Z",
-        "pushed_at": "2026-12-06T13:46:06Z",
+        "pushed_at": "2026-12-07T03:57:28Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-information-assets"
       },
