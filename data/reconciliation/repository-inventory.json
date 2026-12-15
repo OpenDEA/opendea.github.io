@@ -1,29 +1,29 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-07T19:06:32Z",
+  "generated_at": "2026-12-15T01:26:20Z",
   "source": {
     "viewer_graph": {
       "repository": "technehub-labs/dea-web-viewer",
       "path": "public/data/entity-graph.json",
       "ref": "main",
-      "blob_sha": "1a6f0509396c7612d099a1513a613ce1ff9a86d0",
+      "blob_sha": "8672c1c90d72ebaa58b5511490ee59729ec5eed6",
       "url": "https://github.com/technehub-labs/dea-web-viewer/blob/main/public/data/entity-graph.json"
     },
-    "viewer_root_model_pin": "v0.9.1",
+    "viewer_root_model_pin": "v0.9.3",
     "root_model_repository": "technehub-labs/dea-architecture-framework",
     "root_model_version_file": {
       "repository": "technehub-labs/dea-architecture-framework",
       "path": "VERSION",
       "ref": "main",
-      "blob_sha": "f374f6662e9a1983e9b8a534a3295df618772ffe",
-      "declared_version": "0.9.1",
+      "blob_sha": "965065db5b84c28a60e0e932153c4f59ac44c4da",
+      "declared_version": "0.9.3",
       "url": "https://github.com/technehub-labs/dea-architecture-framework/blob/main/VERSION"
     },
     "root_model_definition": {
       "repository": "technehub-labs/dea-architecture-framework",
       "path": "model/opendeam-model.yaml",
       "ref": "main",
-      "blob_sha": "07dd30cfdb9a6e2199ec80a2e268aaa8585aec9c",
+      "blob_sha": "2a6f4814250fcc41a6790e7142fd87ec8f3e1aaa",
       "url": "https://github.com/technehub-labs/dea-architecture-framework/blob/main/model/opendeam-model.yaml"
     },
     "portal_readme_claim": {
@@ -56,12 +56,13 @@
     "canonical_repositories_missing": 5,
     "legacy_candidates": 4,
     "pointers_parsed": 47,
-    "allocation_pin_matches_viewer": 0,
-    "allocation_pin_differs_from_viewer": 45,
+    "allocation_pin_matches_viewer": 5,
+    "allocation_pin_differs_from_viewer": 40,
     "allocation_pin_comparisons_unavailable": 3,
     "portal_states": {
       "blocked": 7,
-      "warning": 41
+      "unknown": 5,
+      "warning": 36
     }
   },
   "catalogs": [
@@ -84,12 +85,12 @@
       "catalog_name": "Actor",
       "catalog_status": "scaffold",
       "catalog_version": null,
-      "metamodel_version": "^0.2.1",
+      "metamodel_version": "^0.3.0",
       "conformance_status": "draft",
       "allocation_entity_ids": [
         "dea:entity-actor"
       ],
-      "allocation_root_model_version": "v0.2.1",
+      "allocation_root_model_version": "v0.9.3",
       "allocation_class_aliases": [
         "AC"
       ],
@@ -102,7 +103,7 @@
         "name": "technehub-labs/dea-catalog-actors",
         "default_branch": "main",
         "updated_at": "2026-11-28T02:08:53Z",
-        "pushed_at": "2026-10-28T11:26:03Z",
+        "pushed_at": "2026-12-14T10:36:07Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-actors"
       },
@@ -113,16 +114,16 @@
         "repository": "technehub-labs/dea-catalog-actors",
         "path": "metamodel-pointer.yaml",
         "ref": "main",
-        "blob_sha": "400af31e2faef0f4cebeed92291289c722b3caba",
+        "blob_sha": "0b5752014627dee0db52ab52419f0be01a149b3a",
         "url": "https://github.com/technehub-labs/dea-catalog-actors/blob/main/metamodel-pointer.yaml",
         "status": "parsed",
         "parse_error": null
       },
       "catalog_summary_projection": null,
-      "portal_state": "warning",
+      "portal_state": "unknown",
       "semantic_conformance": "not_run",
       "issues": [
-        "allocation_pin_differs_from_viewer_root_pin"
+        "semantic_conformance_not_run"
       ]
     },
     {
@@ -179,16 +180,16 @@
         "parse_error": null
       },
       "catalog_summary_projection": {
-        "entity_count": 0,
-        "canonical": 0,
+        "entity_count": 1000,
+        "canonical": 1000,
         "candidates": 0,
         "retired": 0,
         "research_files": 0,
-        "latest_modified": null,
+        "latest_modified": "2026-11-15",
         "metamodel_version": "1.0.0",
         "abbreviation": "AIM",
         "catalog_name": "AI/ML Model",
-        "generated_at": "2026-11-08T12:48:54Z"
+        "generated_at": "2026-12-14T06:56:01Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -250,16 +251,16 @@
         "parse_error": null
       },
       "catalog_summary_projection": {
-        "entity_count": 0,
-        "canonical": 0,
+        "entity_count": 627,
+        "canonical": 627,
         "candidates": 0,
         "retired": 0,
         "research_files": 0,
-        "latest_modified": null,
+        "latest_modified": "2026-11-12",
         "metamodel_version": "1.0.0",
         "abbreviation": "API",
         "catalog_name": "API",
-        "generated_at": "2026-11-08T12:48:53Z"
+        "generated_at": "2026-12-14T06:55:58Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -361,8 +362,8 @@
       "canonical_repository": {
         "name": "technehub-labs/dea-catalog-blueprints",
         "default_branch": "main",
-        "updated_at": "2026-10-16T02:47:04Z",
-        "pushed_at": "2026-12-06T07:20:03Z",
+        "updated_at": "2026-12-08T03:20:43Z",
+        "pushed_at": "2026-12-08T15:39:32Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-blueprints"
       },
@@ -422,7 +423,7 @@
         "name": "technehub-labs/dea-catalog-business-capabilities",
         "default_branch": "main",
         "updated_at": "2026-11-02T21:32:27Z",
-        "pushed_at": "2026-11-30T15:40:41Z",
+        "pushed_at": "2026-12-14T17:05:20Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-business-capabilities"
       },
@@ -448,7 +449,7 @@
         "metamodel_version": "1.0.0",
         "abbreviation": "BC",
         "catalog_name": "Business Capability",
-        "generated_at": "2026-11-08T12:48:50Z"
+        "generated_at": "2026-12-14T06:55:46Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -570,16 +571,16 @@
         "parse_error": null
       },
       "catalog_summary_projection": {
-        "entity_count": 0,
-        "canonical": 0,
+        "entity_count": 999,
+        "canonical": 999,
         "candidates": 0,
         "retired": 0,
         "research_files": 0,
-        "latest_modified": null,
+        "latest_modified": "2026-11-15",
         "metamodel_version": "1.0.0",
         "abbreviation": "CHI",
         "catalog_name": "Change Initiative",
-        "generated_at": "2026-11-08T12:48:52Z"
+        "generated_at": "2026-12-14T06:55:54Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -710,7 +711,7 @@
         "metamodel_version": "1.0.0",
         "abbreviation": "CTL",
         "catalog_name": "Control",
-        "generated_at": "2026-11-08T12:48:51Z"
+        "generated_at": "2026-12-14T06:55:49Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -781,7 +782,7 @@
         "metamodel_version": "1.0.0",
         "abbreviation": "DE",
         "catalog_name": "Data Entity",
-        "generated_at": "2026-11-08T12:48:51Z"
+        "generated_at": "2026-12-14T06:55:49Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -843,16 +844,16 @@
         "parse_error": null
       },
       "catalog_summary_projection": {
-        "entity_count": 0,
-        "canonical": 0,
+        "entity_count": 2557,
+        "canonical": 2557,
         "candidates": 0,
         "retired": 0,
         "research_files": 0,
-        "latest_modified": null,
+        "latest_modified": "2026-11-15",
         "metamodel_version": "1.0.0",
         "abbreviation": "DP",
         "catalog_name": "Data Product",
-        "generated_at": "2026-11-08T12:48:55Z"
+        "generated_at": "2026-12-14T06:56:05Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -912,7 +913,18 @@
         "status": "parsed",
         "parse_error": null
       },
-      "catalog_summary_projection": null,
+      "catalog_summary_projection": {
+        "entity_count": 535,
+        "canonical": 535,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": "2026-11-09",
+        "metamodel_version": "^0.2.1",
+        "abbreviation": "DBSF",
+        "catalog_name": "Digital Business Service Factory",
+        "generated_at": "2026-12-14T06:55:46Z"
+      },
       "portal_state": "blocked",
       "semantic_conformance": "not_run",
       "issues": [
@@ -985,7 +997,7 @@
         "metamodel_version": "1.0.0",
         "abbreviation": "DI",
         "catalog_name": "Digital Identity",
-        "generated_at": "2026-11-08T12:48:55Z"
+        "generated_at": "2026-12-14T06:56:04Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -1047,16 +1059,16 @@
         "parse_error": null
       },
       "catalog_summary_projection": {
-        "entity_count": 0,
-        "canonical": 0,
+        "entity_count": 103,
+        "canonical": 103,
         "candidates": 0,
         "retired": 0,
         "research_files": 0,
-        "latest_modified": null,
+        "latest_modified": "2026-11-15",
         "metamodel_version": "1.0.0",
         "abbreviation": "EP",
         "catalog_name": "Ecosystem Platform",
-        "generated_at": "2026-11-08T12:48:53Z"
+        "generated_at": "2026-12-14T06:55:55Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -1118,16 +1130,16 @@
         "parse_error": null
       },
       "catalog_summary_projection": {
-        "entity_count": 0,
-        "canonical": 0,
+        "entity_count": 1026,
+        "canonical": 1026,
         "candidates": 0,
         "retired": 0,
         "research_files": 0,
-        "latest_modified": null,
+        "latest_modified": "2026-11-15",
         "metamodel_version": "1.0.0",
         "abbreviation": "EVT",
         "catalog_name": "Event",
-        "generated_at": "2026-11-08T12:48:52Z"
+        "generated_at": "2026-12-14T06:55:53Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -1189,16 +1201,16 @@
         "parse_error": null
       },
       "catalog_summary_projection": {
-        "entity_count": 0,
-        "canonical": 0,
+        "entity_count": 1200,
+        "canonical": 1200,
         "candidates": 0,
         "retired": 0,
         "research_files": 0,
-        "latest_modified": null,
+        "latest_modified": "2026-11-15",
         "metamodel_version": "1.0.0",
         "abbreviation": "EXP",
         "catalog_name": "Experiment",
-        "generated_at": "2026-11-08T12:48:54Z"
+        "generated_at": "2026-12-14T06:56:02Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -1259,7 +1271,18 @@
         "status": "parsed",
         "parse_error": null
       },
-      "catalog_summary_projection": null,
+      "catalog_summary_projection": {
+        "entity_count": 1500,
+        "canonical": 1500,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": "2026-11-15",
+        "metamodel_version": "1.0.0",
+        "abbreviation": "FR",
+        "catalog_name": "Financial Resource",
+        "generated_at": "2026-12-14T06:56:06Z"
+      },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
       "issues": [
@@ -1319,7 +1342,18 @@
         "status": "parsed",
         "parse_error": null
       },
-      "catalog_summary_projection": null,
+      "catalog_summary_projection": {
+        "entity_count": 1196,
+        "canonical": 1196,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": "2026-11-15",
+        "metamodel_version": "1.0.0",
+        "abbreviation": "GRD",
+        "catalog_name": "Guardrail",
+        "generated_at": "2026-12-14T06:55:50Z"
+      },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
       "issues": [
@@ -1350,7 +1384,7 @@
       "allocation_entity_ids": [
         "dea:entity-information-asset"
       ],
-      "allocation_root_model_version": "v0.8.0",
+      "allocation_root_model_version": "v0.9.3",
       "allocation_class_aliases": [
         "IA"
       ],
@@ -1363,7 +1397,7 @@
         "name": "technehub-labs/dea-catalog-information-assets",
         "default_branch": "main",
         "updated_at": "2026-11-02T21:11:08Z",
-        "pushed_at": "2026-12-07T03:57:28Z",
+        "pushed_at": "2026-12-14T11:25:18Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-information-assets"
       },
@@ -1374,27 +1408,27 @@
         "repository": "technehub-labs/dea-catalog-information-assets",
         "path": "metamodel-pointer.yaml",
         "ref": "main",
-        "blob_sha": "5eae7d81c7ecf9d2c5eb73855ff9de0b079934a7",
+        "blob_sha": "55aefe7f33829582a4d1aa7aba93697ae89f39d7",
         "url": "https://github.com/technehub-labs/dea-catalog-information-assets/blob/main/metamodel-pointer.yaml",
         "status": "parsed",
         "parse_error": null
       },
       "catalog_summary_projection": {
-        "entity_count": 25,
-        "canonical": 25,
+        "entity_count": 4198,
+        "canonical": 4198,
         "candidates": 0,
         "retired": 0,
         "research_files": 0,
-        "latest_modified": "2026-11-02",
+        "latest_modified": "2026-12-06",
         "metamodel_version": "1.0.0",
         "abbreviation": "IA",
         "catalog_name": "Information Asset",
-        "generated_at": "2026-11-08T12:48:51Z"
+        "generated_at": "2026-12-14T06:55:49Z"
       },
-      "portal_state": "warning",
+      "portal_state": "unknown",
       "semantic_conformance": "not_run",
       "issues": [
-        "allocation_pin_differs_from_viewer_root_pin"
+        "semantic_conformance_not_run"
       ]
     },
     {
@@ -1710,7 +1744,7 @@
         "name": "technehub-labs/dea-catalog-information-system-services",
         "default_branch": "main",
         "updated_at": "2026-12-01T08:10:14Z",
-        "pushed_at": "2026-12-06T06:11:47Z",
+        "pushed_at": "2026-12-10T10:51:27Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-information-system-services"
       },
@@ -1786,7 +1820,18 @@
         "status": "parsed",
         "parse_error": null
       },
-      "catalog_summary_projection": null,
+      "catalog_summary_projection": {
+        "entity_count": 740,
+        "canonical": 740,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": "2026-11-15",
+        "metamodel_version": "1.0.0",
+        "abbreviation": "INR",
+        "catalog_name": "Intangible Resource",
+        "generated_at": "2026-12-14T06:56:07Z"
+      },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
       "issues": [
@@ -1847,16 +1892,16 @@
         "parse_error": null
       },
       "catalog_summary_projection": {
-        "entity_count": 0,
-        "canonical": 0,
+        "entity_count": 999,
+        "canonical": 999,
         "candidates": 0,
         "retired": 0,
         "research_files": 0,
-        "latest_modified": null,
+        "latest_modified": "2026-11-15",
         "metamodel_version": "1.0.0",
         "abbreviation": "II",
         "catalog_name": "Investment Initiative",
-        "generated_at": "2026-11-08T12:48:53Z"
+        "generated_at": "2026-12-14T06:55:55Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -1918,16 +1963,16 @@
         "parse_error": null
       },
       "catalog_summary_projection": {
-        "entity_count": 0,
-        "canonical": 0,
+        "entity_count": 142,
+        "canonical": 142,
         "candidates": 0,
         "retired": 0,
         "research_files": 0,
-        "latest_modified": null,
+        "latest_modified": "2026-12-06",
         "metamodel_version": "1.0.0",
         "abbreviation": "JT",
         "catalog_name": "Journey Touchpoint",
-        "generated_at": "2026-11-08T12:48:53Z"
+        "generated_at": "2026-12-14T06:55:55Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -1988,7 +2033,18 @@
         "status": "parsed",
         "parse_error": null
       },
-      "catalog_summary_projection": null,
+      "catalog_summary_projection": {
+        "entity_count": 8,
+        "canonical": 8,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": "2026-10-30",
+        "metamodel_version": "1.0.0",
+        "abbreviation": "KA",
+        "catalog_name": "Knowledge Asset",
+        "generated_at": "2026-12-14T06:55:50Z"
+      },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
       "issues": [
@@ -2111,16 +2167,16 @@
         "parse_error": null
       },
       "catalog_summary_projection": {
-        "entity_count": 0,
-        "canonical": 0,
+        "entity_count": 1000,
+        "canonical": 1000,
         "candidates": 0,
         "retired": 0,
         "research_files": 0,
-        "latest_modified": null,
+        "latest_modified": "2026-11-15",
         "metamodel_version": "1.0.0",
         "abbreviation": "MDP",
         "catalog_name": "Model Deployment",
-        "generated_at": "2026-11-08T12:48:54Z"
+        "generated_at": "2026-12-14T06:56:03Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -2216,7 +2272,7 @@
         "dea:entity-architecture-pattern",
         "dea:entity-technology"
       ],
-      "allocation_root_model_version": "v0.8.0",
+      "allocation_root_model_version": "v0.9.3",
       "allocation_class_aliases": [
         "AP",
         "TEC"
@@ -2231,7 +2287,7 @@
         "name": "technehub-labs/dea-catalog-patterns",
         "default_branch": "main",
         "updated_at": "2026-10-30T13:35:57Z",
-        "pushed_at": "2026-11-15T04:54:05Z",
+        "pushed_at": "2026-12-14T10:48:30Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-patterns"
       },
@@ -2242,27 +2298,27 @@
         "repository": "technehub-labs/dea-catalog-patterns",
         "path": "metamodel-pointer.yaml",
         "ref": "main",
-        "blob_sha": "8bdbbe1b32769105f652cd9fb43f1b25f2fd3207",
+        "blob_sha": "1a69afeec04c5ecf17d9c268d4ed75be6c05b942",
         "url": "https://github.com/technehub-labs/dea-catalog-patterns/blob/main/metamodel-pointer.yaml",
         "status": "parsed",
         "parse_error": null
       },
       "catalog_summary_projection": {
-        "entity_count": 0,
-        "canonical": 0,
+        "entity_count": 2282,
+        "canonical": 2282,
         "candidates": 0,
         "retired": 0,
         "research_files": 0,
-        "latest_modified": null,
+        "latest_modified": "2026-11-15",
         "metamodel_version": "1.0.0",
         "abbreviation": "AP",
         "catalog_name": "Architecture Pattern",
-        "generated_at": "2026-11-08T12:48:53Z"
+        "generated_at": "2026-12-14T06:55:59Z"
       },
-      "portal_state": "warning",
+      "portal_state": "unknown",
       "semantic_conformance": "not_run",
       "issues": [
-        "allocation_pin_differs_from_viewer_root_pin"
+        "semantic_conformance_not_run"
       ]
     },
     {
@@ -2318,7 +2374,18 @@
         "status": "parsed",
         "parse_error": null
       },
-      "catalog_summary_projection": null,
+      "catalog_summary_projection": {
+        "entity_count": 2137,
+        "canonical": 2137,
+        "candidates": 0,
+        "retired": 0,
+        "research_files": 0,
+        "latest_modified": "2026-12-06",
+        "metamodel_version": "1.0.0",
+        "abbreviation": "PHR",
+        "catalog_name": "Physical Resource",
+        "generated_at": "2026-12-14T06:56:08Z"
+      },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
       "issues": [
@@ -2379,16 +2446,16 @@
         "parse_error": null
       },
       "catalog_summary_projection": {
-        "entity_count": 0,
-        "canonical": 0,
+        "entity_count": 3025,
+        "canonical": 3025,
         "candidates": 0,
         "retired": 0,
         "research_files": 0,
-        "latest_modified": null,
+        "latest_modified": "2026-11-15",
         "metamodel_version": "1.0.0",
-        "abbreviation": "ISS",
-        "catalog_name": "Information System Service",
-        "generated_at": "2026-11-08T12:48:53Z"
+        "abbreviation": "PS",
+        "catalog_name": "Platform Service",
+        "generated_at": "2026-12-14T06:55:57Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -2450,11 +2517,11 @@
         "candidates": 0,
         "retired": 1,
         "research_files": 339,
-        "latest_modified": "2026-11-06",
+        "latest_modified": "2026-11-27",
         "metamodel_version": "1.0.0",
         "abbreviation": "BP",
         "catalog_name": "Business Process",
-        "generated_at": "2026-11-08T12:48:50Z"
+        "generated_at": "2026-12-14T06:55:46Z"
       },
       "portal_state": "blocked",
       "semantic_conformance": "not_run",
@@ -2528,7 +2595,7 @@
         "metamodel_version": "1.0.0",
         "abbreviation": "REG",
         "catalog_name": "Regulation",
-        "generated_at": "2026-11-08T12:48:51Z"
+        "generated_at": "2026-12-14T06:55:49Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -2590,16 +2657,16 @@
         "parse_error": null
       },
       "catalog_summary_projection": {
-        "entity_count": 0,
-        "canonical": 0,
+        "entity_count": 2716,
+        "canonical": 2716,
         "candidates": 0,
         "retired": 0,
         "research_files": 0,
-        "latest_modified": null,
+        "latest_modified": "2026-11-15",
         "metamodel_version": "1.0.0",
         "abbreviation": "RSK",
         "catalog_name": "Risk",
-        "generated_at": "2026-11-08T12:48:52Z"
+        "generated_at": "2026-12-14T06:55:52Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -2621,7 +2688,7 @@
       ],
       "graph_dimensions": [],
       "graph_allocation_statuses": [
-        "planned"
+        "existing"
       ],
       "catalog_name": "Role",
       "catalog_status": "proposed",
@@ -2631,7 +2698,7 @@
       "allocation_entity_ids": [
         "dea:entity-role"
       ],
-      "allocation_root_model_version": "v0.3.0",
+      "allocation_root_model_version": "v0.9.3",
       "allocation_class_aliases": [
         "ROL"
       ],
@@ -2643,8 +2710,8 @@
       "canonical_repository": {
         "name": "technehub-labs/dea-catalog-roles",
         "default_branch": "main",
-        "updated_at": "2026-10-28T11:10:03Z",
-        "pushed_at": "2026-12-06T05:03:40Z",
+        "updated_at": "2026-12-14T04:09:00Z",
+        "pushed_at": "2026-12-14T09:44:51Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-roles"
       },
@@ -2655,16 +2722,16 @@
         "repository": "technehub-labs/dea-catalog-roles",
         "path": "metamodel-pointer.yaml",
         "ref": "main",
-        "blob_sha": "87360e6385666f12a4e25cf9974b6640665c811a",
+        "blob_sha": "f181086faf02e8f2ddbb280c6e5815ebb706f41e",
         "url": "https://github.com/technehub-labs/dea-catalog-roles/blob/main/metamodel-pointer.yaml",
         "status": "parsed",
         "parse_error": null
       },
       "catalog_summary_projection": null,
-      "portal_state": "warning",
+      "portal_state": "unknown",
       "semantic_conformance": "not_run",
       "issues": [
-        "allocation_pin_differs_from_viewer_root_pin"
+        "semantic_conformance_not_run"
       ]
     },
     {
@@ -2730,7 +2797,7 @@
         "metamodel_version": "1.0.0",
         "abbreviation": "SIG",
         "catalog_name": "Signal",
-        "generated_at": "2026-11-08T12:48:54Z"
+        "generated_at": "2026-12-14T06:56:03Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -2822,7 +2889,7 @@
       "allocation_entity_ids": [
         "dea:entity-stakeholder"
       ],
-      "allocation_root_model_version": "v0.9.0",
+      "allocation_root_model_version": "v0.9.3",
       "allocation_class_aliases": [
         "SH"
       ],
@@ -2835,7 +2902,7 @@
         "name": "technehub-labs/dea-catalog-stakeholders",
         "default_branch": "main",
         "updated_at": "2026-11-11T16:47:41Z",
-        "pushed_at": "2026-11-10T23:47:20Z",
+        "pushed_at": "2026-12-14T10:34:04Z",
         "archived": false,
         "html_url": "https://github.com/technehub-labs/dea-catalog-stakeholders"
       },
@@ -2846,27 +2913,27 @@
         "repository": "technehub-labs/dea-catalog-stakeholders",
         "path": "metamodel-pointer.yaml",
         "ref": "main",
-        "blob_sha": "aea7148c512b44510c451cd329ad253cdc9ad69b",
+        "blob_sha": "46ba3179996c20480a520bf09815ba28e11a8d2e",
         "url": "https://github.com/technehub-labs/dea-catalog-stakeholders/blob/main/metamodel-pointer.yaml",
         "status": "parsed",
         "parse_error": null
       },
       "catalog_summary_projection": {
-        "entity_count": 11,
-        "canonical": 11,
+        "entity_count": 23,
+        "canonical": 12,
         "candidates": 0,
-        "retired": 0,
-        "research_files": 0,
-        "latest_modified": "2026-11-08",
+        "retired": 11,
+        "research_files": 92,
+        "latest_modified": "2026-11-10",
         "metamodel_version": "1.0.0",
         "abbreviation": "SH",
         "catalog_name": "Stakeholders",
-        "generated_at": "2026-11-08T12:48:51Z"
+        "generated_at": "2026-12-14T06:55:46Z"
       },
-      "portal_state": "warning",
+      "portal_state": "unknown",
       "semantic_conformance": "not_run",
       "issues": [
-        "allocation_pin_differs_from_viewer_root_pin"
+        "semantic_conformance_not_run"
       ]
     },
     {
@@ -2923,16 +2990,16 @@
         "parse_error": null
       },
       "catalog_summary_projection": {
-        "entity_count": 0,
-        "canonical": 0,
+        "entity_count": 180,
+        "canonical": 180,
         "candidates": 0,
         "retired": 0,
         "research_files": 0,
-        "latest_modified": null,
+        "latest_modified": "2026-11-15",
         "metamodel_version": "1.0.0",
         "abbreviation": "SO",
         "catalog_name": "Strategic Objective",
-        "generated_at": "2026-11-08T12:48:52Z"
+        "generated_at": "2026-12-14T06:55:51Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -3048,16 +3115,16 @@
         "parse_error": null
       },
       "catalog_summary_projection": {
-        "entity_count": 0,
-        "canonical": 0,
+        "entity_count": 2442,
+        "canonical": 2442,
         "candidates": 0,
         "retired": 0,
         "research_files": 0,
-        "latest_modified": null,
+        "latest_modified": "2026-11-15",
         "metamodel_version": "1.0.0",
         "abbreviation": "TRE",
         "catalog_name": "Technology Radar Entry",
-        "generated_at": "2026-11-08T12:48:54Z"
+        "generated_at": "2026-12-14T06:56:01Z"
       },
       "portal_state": "warning",
       "semantic_conformance": "not_run",
@@ -3191,7 +3258,7 @@
       "repository": "technehub-labs/dea-catalog-actors",
       "path": "metamodel-pointer.yaml",
       "ref": "main",
-      "blob_sha": "400af31e2faef0f4cebeed92291289c722b3caba",
+      "blob_sha": "0b5752014627dee0db52ab52419f0be01a149b3a",
       "url": "https://github.com/technehub-labs/dea-catalog-actors/blob/main/metamodel-pointer.yaml",
       "status": "parsed",
       "parse_error": null
@@ -3380,7 +3447,7 @@
       "repository": "technehub-labs/dea-catalog-information-assets",
       "path": "metamodel-pointer.yaml",
       "ref": "main",
-      "blob_sha": "5eae7d81c7ecf9d2c5eb73855ff9de0b079934a7",
+      "blob_sha": "55aefe7f33829582a4d1aa7aba93697ae89f39d7",
       "url": "https://github.com/technehub-labs/dea-catalog-information-assets/blob/main/metamodel-pointer.yaml",
       "status": "parsed",
       "parse_error": null
@@ -3506,7 +3573,7 @@
       "repository": "technehub-labs/dea-catalog-patterns",
       "path": "metamodel-pointer.yaml",
       "ref": "main",
-      "blob_sha": "8bdbbe1b32769105f652cd9fb43f1b25f2fd3207",
+      "blob_sha": "1a69afeec04c5ecf17d9c268d4ed75be6c05b942",
       "url": "https://github.com/technehub-labs/dea-catalog-patterns/blob/main/metamodel-pointer.yaml",
       "status": "parsed",
       "parse_error": null
@@ -3569,7 +3636,7 @@
       "repository": "technehub-labs/dea-catalog-roles",
       "path": "metamodel-pointer.yaml",
       "ref": "main",
-      "blob_sha": "87360e6385666f12a4e25cf9974b6640665c811a",
+      "blob_sha": "f181086faf02e8f2ddbb280c6e5815ebb706f41e",
       "url": "https://github.com/technehub-labs/dea-catalog-roles/blob/main/metamodel-pointer.yaml",
       "status": "parsed",
       "parse_error": null
@@ -3605,7 +3672,7 @@
       "repository": "technehub-labs/dea-catalog-stakeholders",
       "path": "metamodel-pointer.yaml",
       "ref": "main",
-      "blob_sha": "aea7148c512b44510c451cd329ad253cdc9ad69b",
+      "blob_sha": "46ba3179996c20480a520bf09815ba28e11a8d2e",
       "url": "https://github.com/technehub-labs/dea-catalog-stakeholders/blob/main/metamodel-pointer.yaml",
       "status": "parsed",
       "parse_error": null
